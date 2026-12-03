@@ -1,68 +1,14 @@
 {
- "generated_at": "2026-12-03T23:08:20.367975+03:00",
+ "generated_at": "2026-12-03T23:24:09.249728+03:00",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
   "scanned": 107,
-  "analyzed": 42,
-  "eligible": 40,
-  "confident": 17,
+  "analyzed": 39,
+  "eligible": 37,
+  "confident": 14,
   "skipped": 2
  },
  "top3": [
-  {
-   "id": "401932558",
-   "home": "Ajax Amsterdam",
-   "away": "FC Den Bosch",
-   "date_utc": "2026-12-03T20:00Z",
-   "kickoff_ist": "03.12.2026 23:00",
-   "league": "2026-27 Dutch KNVB Beker, Second Round",
-   "expected_total": 11.4,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 80,
-    "9.5": 70,
-    "10.5": 58,
-    "11.5": 46
-   },
-   "pick": 9.5,
-   "pick_prob": 70,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Ajax Amsterdam 4.7 korner kazandı / 5.9 verdi; FC Den Bosch 6.3 kazandı / 5.8 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.3 → birleşik 11.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 5.2,
-     "agst5": 5.2,
-     "for10": 4.7,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.6,
-     "agst5": 5.8,
-     "for10": 6.3,
-     "agst10": 5.8,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401932558",
-   "skip": null,
-   "injury_report": {
-    "injuries": "AJAX: Mokio sakat; Marcos Leonardo ve Wijndal kadro dışı (sakat). Klaassen ve Brandt dinlendirildi/rotasyon; 17 yaşlı Abdalla ilk 11. Berghuis ilk 11'de. Kanatta Ouazane, forvet Tolu. DEN BOSCH: Önemli eksik yok; tam kadro.",
-    "impact": "Ajax B'ye yakın bir kadroyla ama kanat-kanat hücum (Berghuis, Ouazane, Gaaei) devrede; rakip de düşük ligden ve savunması zayıf (son maçta 6-2 yedi) — korner üretimi için OLUMSUZ/olumsuz etki YOK, beklenti yüksek kalır.",
-    "sources": [
-     "https://www.voetbalzone.nl/nieuws/ajax-begint-met-zeventienjarige-basisdebutant-in-knvb-beker-marcos-leonardo-ontbreekt/blt39b2400a6a9d19ee",
-     "https://globalsportsarchive.com/en/soccer/match/2026-12-03/afc-ajax-vs-fc-den-bosch/4579476/overview"
-    ]
-   }
-  },
   {
    "id": "401878319",
    "home": "Celtic",
@@ -170,52 +116,106 @@
      "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-17-games/"
     ]
    }
+  },
+  {
+   "id": "401878318",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "date_utc": "2026-12-05T15:00Z",
+   "kickoff_ist": "05.12.2026 18:00",
+   "league": " Premiership (İskoçya)",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 64,
+    "10.5": 52,
+    "11.5": 40
+   },
+   "pick": 9.5,
+   "pick_prob": 64,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Dundee 5.0 korner kazandı / 5.7 verdi; Falkirk 4.0 kazandı / 7.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 11.1 → birleşik 10.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 6.4,
+     "for10": 5.0,
+     "agst10": 5.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.6,
+     "agst5": 8.8,
+     "for10": 4.0,
+     "agst10": 7.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878318",
+   "skip": null,
+   "injury_report": {
+    "injuries": "DUNDEE: Halliday, Robertson, Wales, Murray yok; 5 maçlık yenilgi serisi (son 5 maçta 8-0 dahil ağır mağlubiyetler). FALKIRK: Spencer, Strain, McCann, Doherty, Nesbitt sakat.",
+    "impact": "Her iki takımda da 5'şer eksik — savunma organizasyonları bozuk. Dundee L10'da maç başına 7.5 korner yiyor (çok yüksek), Falkirk de 5.0 üretiyor. Korner beklentisi OLUMSUZ etkilenmiyor, aksine savunma zaafları üstü destekliyor.",
+    "sources": [
+     "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-17-games/",
+     "https://www.sportsmole.co.uk/football/dundee/preview/"
+    ]
+   }
   }
  ],
  "best_pick": {
-  "id": "401932558",
-  "home": "Ajax Amsterdam",
-  "away": "FC Den Bosch",
-  "date_utc": "2026-12-03T20:00Z",
-  "kickoff_ist": "03.12.2026 23:00",
-  "league": "2026-27 Dutch KNVB Beker, Second Round",
-  "expected_total": 11.4,
+  "id": "401878319",
+  "home": "Celtic",
+  "away": "St Johnstone",
+  "date_utc": "2026-12-05T15:00Z",
+  "kickoff_ist": "05.12.2026 18:00",
+  "league": " Premiership (İskoçya)",
+  "expected_total": 11.2,
   "expected_range": "11-12",
   "probs": {
-   "8.5": 80,
-   "9.5": 70,
-   "10.5": 58,
-   "11.5": 46
+   "8.5": 79,
+   "9.5": 68,
+   "10.5": 57,
+   "11.5": 45
   },
   "pick": 9.5,
-  "pick_prob": 70,
+  "pick_prob": 68,
   "confidence": "Yüksek",
   "reasons": [
-   "Son 10: Ajax Amsterdam 4.7 korner kazandı / 5.9 verdi; FC Den Bosch 6.3 kazandı / 5.8 verdi",
-   "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.3 → birleşik 11.4",
+   "Son 10: Celtic 7.1 korner kazandı / 3.5 verdi; St Johnstone 4.1 kazandı / 8.3 verdi",
+   "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 11.5 → birleşik 11.2",
    "Veri derinliği: 10 maç (min takımda)"
   ],
   "min_data_matches": 10,
-  "form_tension": 0.1,
+  "form_tension": 0.7,
   "rates": {
    "home": {
-    "for5": 5.2,
-    "agst5": 5.2,
-    "for10": 4.7,
-    "agst10": 5.9,
+    "for5": 6.2,
+    "agst5": 3.0,
+    "for10": 7.1,
+    "agst10": 3.5,
     "n10": 10,
     "n5": 5
    },
    "away": {
-    "for5": 6.6,
-    "agst5": 5.8,
-    "for10": 6.3,
-    "agst10": 5.8,
+    "for5": 5.6,
+    "agst5": 6.8,
+    "for10": 4.1,
+    "agst10": 8.3,
     "n10": 10,
     "n5": 5
    }
   },
-  "url": "https://www.espn.com/soccer/match/_/gameId/401932558",
+  "url": "https://www.espn.com/soccer/match/_/gameId/401878319",
   "skip": null
  },
  "all_eligible": [
@@ -312,60 +312,6 @@
    "skip": null
   },
   {
-   "id": "401932558",
-   "home": "Ajax Amsterdam",
-   "away": "FC Den Bosch",
-   "date_utc": "2026-12-03T20:00Z",
-   "kickoff_ist": "03.12.2026 23:00",
-   "league": "2026-27 Dutch KNVB Beker, Second Round",
-   "expected_total": 11.4,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 80,
-    "9.5": 70,
-    "10.5": 58,
-    "11.5": 46
-   },
-   "pick": 9.5,
-   "pick_prob": 70,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Ajax Amsterdam 4.7 korner kazandı / 5.9 verdi; FC Den Bosch 6.3 kazandı / 5.8 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.3 → birleşik 11.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 5.2,
-     "agst5": 5.2,
-     "for10": 4.7,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.6,
-     "agst5": 5.8,
-     "for10": 6.3,
-     "agst10": 5.8,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401932558",
-   "skip": null,
-   "injury_report": {
-    "injuries": "AJAX: Mokio sakat; Marcos Leonardo ve Wijndal kadro dışı (sakat). Klaassen ve Brandt dinlendirildi/rotasyon; 17 yaşlı Abdalla ilk 11. Berghuis ilk 11'de. Kanatta Ouazane, forvet Tolu. DEN BOSCH: Önemli eksik yok; tam kadro.",
-    "impact": "Ajax B'ye yakın bir kadroyla ama kanat-kanat hücum (Berghuis, Ouazane, Gaaei) devrede; rakip de düşük ligden ve savunması zayıf (son maçta 6-2 yedi) — korner üretimi için OLUMSUZ/olumsuz etki YOK, beklenti yüksek kalır.",
-    "sources": [
-     "https://www.voetbalzone.nl/nieuws/ajax-begint-met-zeventienjarige-basisdebutant-in-knvb-beker-marcos-leonardo-ontbreekt/blt39b2400a6a9d19ee",
-     "https://globalsportsarchive.com/en/soccer/match/2026-12-03/afc-ajax-vs-fc-den-bosch/4579476/overview"
-    ]
-   }
-  },
-  {
    "id": "401882786",
    "home": "Alavés",
    "away": "Espanyol",
@@ -455,52 +401,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401885031",
-   "skip": null
-  },
-  {
-   "id": "401912261",
-   "home": "Juventus",
-   "away": "Sassuolo",
-   "date_utc": "2026-12-03T20:00Z",
-   "kickoff_ist": "03.12.2026 23:00",
-   "league": "2026-27 Coppa Italia, Round of 16",
-   "expected_total": 10.1,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 68,
-    "9.5": 56,
-    "10.5": 43,
-    "11.5": 32
-   },
-   "pick": 8.5,
-   "pick_prob": 68,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Juventus 6.4 korner kazandı / 5.2 verdi; Sassuolo 3.3 kazandı / 6.2 verdi",
-    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 10.6 → birleşik 10.1",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 1.1,
-   "rates": {
-    "home": {
-     "for5": 5.4,
-     "agst5": 5.0,
-     "for10": 6.4,
-     "agst10": 5.2,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 2.8,
-     "agst5": 5.8,
-     "for10": 3.3,
-     "agst10": 6.2,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401912261",
    "skip": null
   },
   {
@@ -1069,53 +969,15 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401878318",
-   "skip": null
-  },
-  {
-   "id": "401878749",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "date_utc": "2026-12-03T20:00Z",
-   "kickoff_ist": "03.12.2026 23:00",
-   "league": "Premier League (İngiltere)",
-   "expected_total": 10.8,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 75,
-    "9.5": 63,
-    "10.5": 51,
-    "11.5": 39
-   },
-   "pick": 9.5,
-   "pick_prob": 63,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Tottenham Hotspur 7.6 korner kazandı / 3.7 verdi; Fulham 5.6 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 10.8 → birleşik 10.8",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 8.6,
-     "agst5": 3.4,
-     "for10": 7.6,
-     "agst10": 3.7,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.6,
-     "agst5": 4.0,
-     "for10": 5.6,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878749",
-   "skip": null
+   "skip": null,
+   "injury_report": {
+    "injuries": "DUNDEE: Halliday, Robertson, Wales, Murray yok; 5 maçlık yenilgi serisi (son 5 maçta 8-0 dahil ağır mağlubiyetler). FALKIRK: Spencer, Strain, McCann, Doherty, Nesbitt sakat.",
+    "impact": "Her iki takımda da 5'şer eksik — savunma organizasyonları bozuk. Dundee L10'da maç başına 7.5 korner yiyor (çok yüksek), Falkirk de 5.0 üretiyor. Korner beklentisi OLUMSUZ etkilenmiyor, aksine savunma zaafları üstü destekliyor.",
+    "sources": [
+     "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-17-games/",
+     "https://www.sportsmole.co.uk/football/dundee/preview/"
+    ]
+   }
   },
   {
    "id": "401843502",

@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-03T20:00:42.957788+00:00",
+ "fetched_at": "2026-12-03T20:18:35.271861+00:00",
  "matches": [
   {
    "id": "401878749",
    "name": "Fulham at Tottenham Hotspur",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "367",
@@ -26,6 +26,11 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
+    },
+    {
+     "details": "TOT +105",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -504,7 +509,7 @@
    "id": "401936418",
    "name": "Osasuna at Amorebieta",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "12587",
@@ -520,6 +525,16 @@
      "details": "OSA -220",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "OSA -245",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -645,7 +660,7 @@
    "id": "401936407",
    "name": "Málaga at Coria",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "20821",
@@ -656,7 +671,23 @@
     "name": "Málaga"
    },
    "corners_final": null,
-   "odds": null,
+   "odds": [
+    {
+     "details": "MCF +100",
+     "overUnder": 2.5,
+     "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "MCF -110",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
+    }
+   ],
    "corner_history": {
     "home": {
      "team": "Coria",
@@ -780,7 +811,7 @@
    "id": "401936410",
    "name": "Valencia at Real Jaen CF",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "5401",
@@ -794,6 +825,16 @@
    "odds": [
     {
      "details": "VAL -150",
+     "overUnder": 3.5,
+     "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "VAL -165",
      "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
@@ -921,7 +962,7 @@
    "id": "401936419",
    "name": "Burgos at Real Zaragoza",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "91",
@@ -934,9 +975,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ZAR +130",
+     "details": "ZAR +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ZAR +120",
+     "overUnder": 1.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -1062,7 +1113,7 @@
    "id": "401912261",
    "name": "Sassuolo at Juventus",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "111",
@@ -1075,9 +1126,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "JUV -350",
+     "details": "JUV -330",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "JUV -1000",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -1463,11 +1524,6 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    },
-    {
-     "details": "RJC -120",
-     "overUnder": 3.5,
-     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -1593,7 +1649,7 @@
    "id": "401932558",
    "name": "FC Den Bosch at Ajax Amsterdam",
    "date": "2026-12-03T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "139",
@@ -1604,7 +1660,23 @@
     "name": "FC Den Bosch"
    },
    "corners_final": null,
-   "odds": null,
+   "odds": [
+    {
+     "details": "AJA -1200",
+     "overUnder": 4.5,
+     "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "AJA -1200",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
+    }
+   ],
    "corner_history": {
     "home": {
      "team": "Ajax Amsterdam",
@@ -2191,7 +2263,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "COQ +150",
+     "details": "UDC +160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -3064,7 +3136,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DSP -155",
+     "details": "DSP -160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7454,7 +7526,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SCP -750",
+     "details": "SCP -700",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },

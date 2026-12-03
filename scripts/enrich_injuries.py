@@ -61,6 +61,22 @@ INJ_BY_MATCH = {
             "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-17-games/",
         ],
     },
+    "Dundee - Falkirk": {
+        "injuries": (
+            "DUNDEE: Halliday, Robertson, Wales, Murray yok; 5 maçlık yenilgi serisi "
+            "(son 5 maçta 8-0 dahil ağır mağlubiyetler). "
+            "FALKIRK: Spencer, Strain, McCann, Doherty, Nesbitt sakat."
+        ),
+        "impact": (
+            "Her iki takımda da 5'şer eksik — savunma organizasyonları bozuk. "
+            "Dundee L10'da maç başına 7.5 korner yiyor (çok yüksek), Falkirk de 5.0 üretiyor. "
+            "Korner beklentisi OLUMSUZ etkilenmiyor, aksine savunma zaafları üstü destekliyor."
+        ),
+        "sources": [
+            "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-6-matchday-17-games/",
+            "https://www.sportsmole.co.uk/football/dundee/preview/",
+        ],
+    },
 }
 
 
