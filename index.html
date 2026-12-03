@@ -37,15 +37,27 @@
     </div>
   </section>
 
+  <!-- GÜNÜN TEK MAÇ SEÇİMİ -->
+  <section id="tek-mac" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Günün Tek Maç Seçimi</h2>
+      <p class="section__desc">Tüm maçlar arasında istatistiksel olarak en güçlü korner üst seçeneği.</p>
+      <div class="best-wrap" id="best-pick">
+        <p class="empty-note">Yükleniyor…</p>
+      </div>
+    </div>
+  </section>
+
   <!-- TAHMİNLER -->
   <section id="tahminler" class="section">
     <div class="container">
       <h2 class="section__title">Günün Tahminleri</h2>
-      <p class="section__desc">Bugün için hazırlanan korner tahminleri aşağıdadır.</p>
+      <p class="section__desc">Yalnızca istatistiksel olarak güvenli toplam korner ÜST seçenekleri. <span id="generated-at"></span></p>
       <div class="predictions" id="predictions-list">
         <!-- JS ile doldurulacak -->
       </div>
       <p class="empty-note" id="empty-note" hidden>Henüz tahmin yayınlanmadı. Yakında burada olacak!</p>
+      <p class="disclaimer">⚠️ Tahminler istatistiksel model çıktısıdır, garanti değildir. 18+ sorumlu oyun.</p>
     </div>
   </section>
 
