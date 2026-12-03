@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T21:03:12.475558+00:00",
+ "fetched_at": "2026-12-03T21:42:19.157685+00:00",
  "matches": [
   {
    "id": "401878749",
@@ -28,7 +28,7 @@
      "provider": "Bet 365"
     },
     {
-     "details": "FUL -115",
+     "details": "TOT +400",
      "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
@@ -532,8 +532,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "OSA -1200",
-     "overUnder": 2.5,
+     "details": "OSA -3.5",
+     "overUnder": 3.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -681,11 +681,6 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    },
-    {
-     "details": "MCF +140",
-     "overUnder": 1.5,
-     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -834,8 +829,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "VAL -105",
-     "overUnder": 1.5,
+     "details": "VAL -2.5",
+     "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -985,8 +980,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "ZAR -3.5",
-     "overUnder": 4.5,
+     "details": "ZAR -5.5",
+     "overUnder": 5.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -1136,8 +1131,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "JUV -650",
-     "overUnder": 4.5,
+     "details": "JUV -1200",
+     "overUnder": 3.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -1670,11 +1665,6 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    },
-    {
-     "details": null,
-     "overUnder": 6.5,
-     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -2250,7 +2240,7 @@
    "id": "401936514",
    "name": "Universidad de Chile at Coquimbo Unido",
    "date": "2026-12-03T21:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "8186",
@@ -2273,7 +2263,7 @@
      "provider": "Bet 365"
     },
     {
-     "details": "UDC +135",
+     "details": "UDC -255",
      "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
@@ -2527,7 +2517,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CPT -205",
+     "details": "CPT -195",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -2976,7 +2966,7 @@
    "id": "401937448",
    "name": "Deportivo Mixco at Deportivo San Pedro",
    "date": "2026-12-03T21:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "131835",
@@ -2987,7 +2977,18 @@
     "name": "Deportivo Mixco"
    },
    "corners_final": null,
-   "odds": null,
+   "odds": [
+    {
+     "details": "DSP -165",
+     "overUnder": 2.5,
+     "provider": "DraftKings"
+    },
+    {
+     "details": "DSP -450",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
+    }
+   ],
    "corner_history": {
     "home": {
      "team": "Deportivo San Pedro",
@@ -4780,7 +4781,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PIS -125",
+     "details": "PIS -120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5601,7 +5602,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PSG -210",
+     "details": "PSG -220",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },

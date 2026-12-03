@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T00:07:24.620075+03:00",
+ "generated_at": "2026-12-04T00:44:05.615527+03:00",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
   "scanned": 107,
-  "analyzed": 39,
-  "eligible": 37,
+  "analyzed": 38,
+  "eligible": 36,
   "confident": 14,
   "skipped": 2
  },
@@ -401,52 +401,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401885031",
-   "skip": null
-  },
-  {
-   "id": "401936514",
-   "home": "Coquimbo Unido",
-   "away": "Universidad de Chile",
-   "date_utc": "2026-12-03T21:00Z",
-   "kickoff_ist": "04.12.2026 00:00",
-   "league": "2026 Copa Chile, Semifinals",
-   "expected_total": 10.1,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 68,
-    "9.5": 55,
-    "10.5": 43,
-    "11.5": 31
-   },
-   "pick": 8.5,
-   "pick_prob": 68,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Coquimbo Unido 5.3 korner kazandı / 5.3 verdi; Universidad de Chile 6.5 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 10.6 → birleşik 10.1",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 1.3,
-   "rates": {
-    "home": {
-     "for5": 5.2,
-     "agst5": 4.2,
-     "for10": 5.3,
-     "agst10": 5.3,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.8,
-     "agst5": 3.4,
-     "for10": 6.5,
-     "agst10": 4.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401936514",
    "skip": null
   },
   {
