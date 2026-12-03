@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Korner Tahmin — Günün korner bahis tahminleri, istatistikler ve analizler.">
+  <title>Korner Tahmin | Günlük Korner Tahminleri</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="logo">
+        <span class="logo__icon">⚽</span>
+        <span class="logo__text">Korner<strong>Tahmin</strong></span>
+      </a>
+      <nav class="nav">
+        <a href="#tahminler" class="nav__link">Tahminler</a>
+        <a href="#nasil-calisir" class="nav__link">Nasıl Çalışır?</a>
+        <a href="#istatistik" class="nav__link">İstatistik</a>
+        <a href="#iletisim" class="nav__link">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title">Bugünün <span>Korner</span> Tahminleri</h1>
+      <p class="hero__subtitle">İstatistiksel analiz ve form verilerine dayalı günlük korner tahminleri.</p>
+      <div class="hero__actions">
+        <a href="#tahminler" class="btn btn--primary">Tahminleri Gör</a>
+        <a href="#nasil-calisir" class="btn btn--ghost">Nasıl Çalışır?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAHMİNLER -->
+  <section id="tahminler" class="section">
+    <div class="container">
+      <h2 class="section__title">Günün Tahminleri</h2>
+      <p class="section__desc">Bugün için hazırlanan korner tahminleri aşağıdadır.</p>
+      <div class="predictions" id="predictions-list">
+        <!-- JS ile doldurulacak -->
+      </div>
+      <p class="empty-note" id="empty-note" hidden>Henüz tahmin yayınlanmadı. Yakında burada olacak!</p>
+    </div>
+  </section>
+
+  <!-- NASIL ÇALIŞIR -->
+  <section id="nasil-calisir" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Nasıl Çalışır?</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <h3 class="step__title">Maç Analizi</h3>
+          <p class="step__desc">Takımların korner istatistikleri, form durumu ve maç koşulları incelenir.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <h3 class="step__title">Model Hesabı</h3>
+          <p class="step__desc">Geçmiş veriler ve oranlar değerlendirilerek tahmin aralığı belirlenir.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <h3 class="step__title">Yayın</h3>
+          <p class="step__desc">Günlük tahminler sayfada yayınlanır ve anlık olarak güncellenir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- İSTATİSTİK -->
+  <section id="istatistik" class="section">
+    <div class="container">
+      <h2 class="section__title">Performansımız</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__value" id="stat-total">0</div>
+          <div class="stat__label">Toplam Tahmin</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" id="stat-hit">0</div>
+          <div class="stat__label">İsabetli</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" id="stat-rate">%0</div>
+          <div class="stat__label">İsabet Oranı</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="section section--alt">
+    <div class="container contact">
+      <h2 class="section__title">İletişim</h2>
+      <p class="section__desc">Öneri ve iş birlikleri için:</p>
+      <a class="contact__mail" href="mailto:Kornertahminix@gmail.com">Kornertahminix@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> KornerTahmin — Tüm hakları saklıdır.</p>
+      <p class="footer__note">18+ sorumlu oyun. Tahminler yatırım tavsiyesi değildir.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
