@@ -43,26 +43,6 @@
    "note": "Güncelleme",
    "picks": [
     {
-     "home": "Celtic",
-     "away": "St Johnstone",
-     "kickoff_ist": "05.12.2026 18:00",
-     "league": "Premiership (İskoçya)",
-     "pick": 9.5,
-     "pick_prob": 68,
-     "confidence": "Yüksek",
-     "expected_range": "11-12"
-    },
-    {
-     "home": "Aberdeen",
-     "away": "Dundee United",
-     "kickoff_ist": "05.12.2026 18:00",
-     "league": "Premiership (İskoçya)",
-     "pick": 11.5,
-     "pick_prob": 66,
-     "confidence": "Yüksek",
-     "expected_range": "13-14"
-    },
-    {
      "home": "Dundee",
      "away": "Falkirk",
      "kickoff_ist": "05.12.2026 18:00",
@@ -96,6 +76,6 @@
   "won": 0,
   "lost": 1,
   "rate": 0,
-  "updated_at": "2026-12-03T23:44:41.291563+03:00"
+  "updated_at": "2026-12-04T00:02:58.612068+03:00"
  }
 }

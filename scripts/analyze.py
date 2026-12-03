@@ -265,10 +265,10 @@ def main():
             "confidence": t["confidence"], "expected_range": t["expected_range"],
             "url": t["url"],
         })
-    # Aynı gün aynı maçlar zaten kayıtlıysa tekrarlama
-    existing = {(p.get("id") or f"{p.get('home')}-{p.get('away')}")
+    # Aynı maç (isimle) zaten kayıtlıysa tekrarlama — id'li/id'siz kayıt karışmasın
+    existing = {f"{p.get('home')} - {p.get('away')}"
                 for y in hist.get("published", []) for p in y.get("picks", [])}
-    fresh = [p for p in new_picks if (p["id"] or f"{p['home']}-{p['away']}") not in existing]
+    fresh = [p for p in new_picks if f"{p['home']} - {p['away']}" not in existing]
     if fresh:
         hist.setdefault("published", []).append({
             "published_at": datetime.now(IST).isoformat(),

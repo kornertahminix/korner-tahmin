@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T20:18:35.271861+00:00",
+ "fetched_at": "2026-12-03T21:03:12.475558+00:00",
  "matches": [
   {
    "id": "401878749",
@@ -28,7 +28,7 @@
      "provider": "Bet 365"
     },
     {
-     "details": "TOT +105",
+     "details": "FUL -115",
      "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
@@ -532,7 +532,7 @@
      "provider": "Bet 365"
     },
     {
-     "details": "OSA -245",
+     "details": "OSA -1200",
      "overUnder": 2.5,
      "provider": "DraftKings - Live Odds"
     }
@@ -683,8 +683,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "MCF -110",
-     "overUnder": 2.5,
+     "details": "MCF +140",
+     "overUnder": 1.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -834,8 +834,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "VAL -165",
-     "overUnder": 2.5,
+     "details": "VAL -105",
+     "overUnder": 1.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -985,8 +985,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "ZAR +120",
-     "overUnder": 1.5,
+     "details": "ZAR -3.5",
+     "overUnder": 4.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -1136,8 +1136,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "JUV -1000",
-     "overUnder": 3.5,
+     "details": "JUV -650",
+     "overUnder": 4.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -1672,8 +1672,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "AJA -1200",
-     "overUnder": 3.5,
+     "details": null,
+     "overUnder": 6.5,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -2263,9 +2263,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "UDC +160",
+     "details": "UDC +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "UDC +135",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -2482,7 +2492,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PEN +145",
+     "details": "PEN +150",
      "overUnder": 1.5,
      "provider": "DraftKings"
     }
@@ -2517,7 +2527,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CPT -195",
+     "details": "CPT -205",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -2723,7 +2733,7 @@
    "id": "401930031",
    "name": "GV San José at San Antonio Bulo Bulo",
    "date": "2026-12-03T19:00Z",
-   "state": "in",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "22137",
@@ -2733,7 +2743,10 @@
     "id": "22174",
     "name": "GV San José"
    },
-   "corners_final": null,
+   "corners_final": {
+    "San Antonio Bulo Bulo": 4,
+    "GV San José": 10
+   },
    "odds": [
     {
      "details": "BULO -360",
@@ -2745,167 +2758,7 @@
      "overUnder": null,
      "provider": "Bet 365"
     }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "San Antonio Bulo Bulo",
-     "last5": [
-      {
-       "match": "San Antonio Bulo Bulo at Blooming",
-       "date": "2026-11-29T23:30Z",
-       "for": 1,
-       "against": 4
-      },
-      {
-       "match": "Always Ready at San Antonio Bulo Bulo",
-       "date": "2026-11-22T23:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "San Antonio Bulo Bulo at Guabirá",
-       "date": "2026-11-07T23:30Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "San Antonio Bulo Bulo at ABB",
-       "date": "2026-10-31T21:15Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Real Potosí at San Antonio Bulo Bulo",
-       "date": "2026-10-24T21:15Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "San Antonio Bulo Bulo at Blooming",
-       "date": "2026-11-29T23:30Z",
-       "for": 1,
-       "against": 4
-      },
-      {
-       "match": "Always Ready at San Antonio Bulo Bulo",
-       "date": "2026-11-22T23:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "San Antonio Bulo Bulo at Guabirá",
-       "date": "2026-11-07T23:30Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "San Antonio Bulo Bulo at ABB",
-       "date": "2026-10-31T21:15Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Real Potosí at San Antonio Bulo Bulo",
-       "date": "2026-10-24T21:15Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "San Antonio Bulo Bulo at Universitario de Vinto",
-       "date": "2026-10-17T21:15Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Real Tomayapo at San Antonio Bulo Bulo",
-       "date": "2026-10-09T19:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
-    },
-    "away": {
-     "team": "GV San José",
-     "last5": [
-      {
-       "match": "Real Potosí at GV San José",
-       "date": "2026-11-28T19:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "GV San José at Universitario de Vinto",
-       "date": "2026-11-23T21:15Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Real Oruro at GV San José",
-       "date": "2026-11-07T19:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "GV San José at The Strongest",
-       "date": "2026-11-01T19:00Z",
-       "for": 16,
-       "against": 3
-      },
-      {
-       "match": "Blooming at GV San José",
-       "date": "2026-10-24T20:20Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Real Potosí at GV San José",
-       "date": "2026-11-28T19:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "GV San José at Universitario de Vinto",
-       "date": "2026-11-23T21:15Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Real Oruro at GV San José",
-       "date": "2026-11-07T19:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "GV San José at The Strongest",
-       "date": "2026-11-01T19:00Z",
-       "for": 16,
-       "against": 3
-      },
-      {
-       "match": "Blooming at GV San José",
-       "date": "2026-10-24T20:20Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "GV San José at Real Tomayapo",
-       "date": "2026-10-17T00:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Guabirá at GV San José",
-       "date": "2026-10-12T19:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
-    }
-   }
+   ]
   },
   {
    "id": "401930042",
@@ -3134,13 +2987,7 @@
     "name": "Deportivo Mixco"
    },
    "corners_final": null,
-   "odds": [
-    {
-     "details": "DSP -160",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
-    }
-   ],
+   "odds": null,
    "corner_history": {
     "home": {
      "team": "Deportivo San Pedro",
@@ -3171,7 +3018,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WHU +130",
+     "details": "WHU +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4933,7 +4780,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PIS -115",
+     "details": "PIS -125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5358,7 +5205,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DSC -115",
+     "details": "DSC -125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
