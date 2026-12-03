@@ -450,6 +450,66 @@ body {
   opacity: 0.8;
 }
 
+/* ===== Sonuç Listesi ===== */
+.results-list {
+  max-width: 720px;
+  margin: 36px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.result-won {
+  border-left: 4px solid var(--primary);
+}
+
+.result-lost {
+  border-left: 4px solid #ef4444;
+}
+
+.result-icon {
+  font-size: 1.3rem;
+}
+
+.result-info {
+  flex: 1;
+}
+
+.result-info strong {
+  display: block;
+  font-size: 0.98rem;
+}
+
+.result-info small,
+.result-pick small {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.result-pick {
+  text-align: right;
+}
+
+.result-pick strong {
+  display: block;
+  color: var(--primary);
+  font-size: 0.95rem;
+}
+
+.result-lost .result-pick strong {
+  color: #ef4444;
+}
+
 /* ===== İletişim ===== */
 .contact {
   text-align: center;

@@ -89,20 +89,26 @@
   <section id="istatistik" class="section">
     <div class="container">
       <h2 class="section__title">Performansımız</h2>
+      <p class="section__desc">Yayınlanan tahminlerin gerçek maç sonuçlarıyla karşılaştırması. <span id="stats-updated"></span></p>
       <div class="stats">
         <div class="stat">
           <div class="stat__value" id="stat-total">0</div>
-          <div class="stat__label">Toplam Tahmin</div>
+          <div class="stat__label">Biten Tahmin</div>
         </div>
         <div class="stat">
           <div class="stat__value" id="stat-hit">0</div>
-          <div class="stat__label">İsabetli</div>
+          <div class="stat__label">Kazanan (ÜST)</div>
         </div>
         <div class="stat">
           <div class="stat__value" id="stat-rate">%0</div>
           <div class="stat__label">İsabet Oranı</div>
         </div>
+        <div class="stat">
+          <div class="stat__value" id="stat-pending">0</div>
+          <div class="stat__label">Bekleyen</div>
+        </div>
       </div>
+      <div class="results-list" id="results-list"></div>
     </div>
   </section>
 

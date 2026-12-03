@@ -107,11 +107,52 @@ function renderPredictions() {
     </article>`).join("");
 }
 
-function renderStats() {
-  document.getElementById("stat-total").textContent = stats.total ?? 0;
-  document.getElementById("stat-hit").textContent = stats.hit ?? "—";
-  const rateEl = document.getElementById("stat-rate");
-  rateEl.textContent = stats.hit == null ? "—" : `%${stats.total ? Math.round((stats.hit / stats.total) * 100) : 0}`;
+async function loadHistory() {
+  try {
+    const res = await fetch("data/history.json");
+    if (!res.ok) throw new Error("yok");
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
+function renderStats(hist) {
+  if (!hist || !hist.stats) return;
+  const st = hist.stats;
+  document.getElementById("stat-total").textContent = st.total ?? 0;
+  document.getElementById("stat-hit").textContent = st.won ?? 0;
+  document.getElementById("stat-rate").textContent = st.rate != null ? `%${st.rate}` : "—";
+  // bekleyen = benzersiz yayınlanan tahmin - biten
+  const all = (hist.published || []).flatMap(y => y.picks || []);
+  const doneKeys = new Set((hist.results || []).map(r => r.id || `${r.home}-${r.away}`));
+  const pending = all.filter(p => !doneKeys.has(p.id || `${p.home}-${p.away}`)).length;
+  document.getElementById("stat-pending").textContent = pending;
+  const up = document.getElementById("stats-updated");
+  if (up && st.updated_at) {
+    up.textContent = "Son kontrol: " + new Date(st.updated_at).toLocaleString("tr-TR");
+  }
+
+  // sonuç listesi
+  const list = document.getElementById("results-list");
+  if (!list) return;
+  const results = [...(hist.results || [])].reverse();
+  if (!results.length) {
+    list.innerHTML = `<p class="empty-note">Henüz biten tahmin yok — maçlar oynandıkça buraya eklenecek.</p>`;
+    return;
+  }
+  list.innerHTML = results.map(r => `
+    <div class="result-row ${r.won ? "result-won" : "result-lost"}">
+      <span class="result-icon">${r.won ? "✅" : "❌"}</span>
+      <div class="result-info">
+        <strong>${r.home} - ${r.away}</strong>
+        <small>${r.score ? `Skor ${r.score} · ` : ""}Toplam korner: ${r.total} (${Object.entries(r.final_corners).map(([k,v]) => `${k.split(" ")[0]} ${v}`).join(", ")})</small>
+      </div>
+      <div class="result-pick">
+        <strong>${r.pick} ÜST</strong>
+        <small>${r.won ? "Kazandı" : "Kaybetti"}${r.pick_prob ? ` · tahmin %${r.pick_prob}` : ""}</small>
+      </div>
+    </div>`).join("");
 }
 
 function setYear() {
@@ -120,8 +161,8 @@ function setYear() {
 
 document.addEventListener("DOMContentLoaded", async () => {
   setYear();
-  await loadPredictions();
+  const [hist] = await Promise.all([loadHistory(), loadPredictions()]);
   renderBestPick();
   renderPredictions();
-  renderStats();
+  renderStats(hist);
 });

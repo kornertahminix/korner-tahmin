@@ -250,6 +250,35 @@ def main():
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"Kaydedildi: {OUT}")
 
+    # Yayınlanan tahminleri geçmişe otomatik ekle (sonuç takibi için)
+    HIST = "/home/user/korner-tahmin/data/history.json"
+    try:
+        hist = json.load(open(HIST))
+    except FileNotFoundError:
+        hist = {"published": [], "results": []}
+    new_picks = []
+    for t in top3:
+        new_picks.append({
+            "id": t["id"], "home": t["home"], "away": t["away"],
+            "kickoff_ist": t["kickoff_ist"], "league": t["league"],
+            "pick": t["pick"], "pick_prob": t["pick_prob"],
+            "confidence": t["confidence"], "expected_range": t["expected_range"],
+            "url": t["url"],
+        })
+    # Aynı gün aynı maçlar zaten kayıtlıysa tekrarlama
+    existing = {(p.get("id") or f"{p.get('home')}-{p.get('away')}")
+                for y in hist.get("published", []) for p in y.get("picks", [])}
+    fresh = [p for p in new_picks if (p["id"] or f"{p['home']}-{p['away']}") not in existing]
+    if fresh:
+        hist.setdefault("published", []).append({
+            "published_at": datetime.now(IST).isoformat(),
+            "note": f"Analiz: {len(fresh)} tahmin",
+            "picks": fresh,
+        })
+        with open(HIST, "w") as f:
+            json.dump(hist, f, ensure_ascii=False, indent=1)
+        print(f"Geçmişe {len(fresh)} tahmin kaydedildi")
+
     print(f"\nTaranan: {out['counts']['scanned']} | Analiz: {out['counts']['eligible']} | "
           f"Güvenli: {out['counts']['confident']} | Ele: {out['counts']['skipped']}")
     print("\n=== EN GÜVENİLİR 3 ===")

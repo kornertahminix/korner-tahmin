@@ -1,0 +1,101 @@
+{
+ "published": [
+  {
+   "published_at": "2026-12-03T20:50:00+03:00",
+   "note": "İlk yayın",
+   "picks": [
+    {
+     "id": "401932558",
+     "home": "Ajax Amsterdam",
+     "away": "FC Den Bosch",
+     "kickoff_ist": "03.12.2026 23:00",
+     "league": "KNVB Beker",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932558"
+    },
+    {
+     "home": "Celtic",
+     "away": "St Johnstone",
+     "kickoff_ist": "05.12.2026 18:00",
+     "league": "Premiership (İskoçya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12"
+    },
+    {
+     "home": "Aberdeen",
+     "away": "Dundee United",
+     "kickoff_ist": "05.12.2026 18:00",
+     "league": "Premiership (İskoçya)",
+     "pick": 11.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "13-14"
+    }
+   ]
+  },
+  {
+   "published_at": "2026-12-03T23:24:00+03:00",
+   "note": "Güncelleme",
+   "picks": [
+    {
+     "home": "Celtic",
+     "away": "St Johnstone",
+     "kickoff_ist": "05.12.2026 18:00",
+     "league": "Premiership (İskoçya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12"
+    },
+    {
+     "home": "Aberdeen",
+     "away": "Dundee United",
+     "kickoff_ist": "05.12.2026 18:00",
+     "league": "Premiership (İskoçya)",
+     "pick": 11.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "13-14"
+    },
+    {
+     "home": "Dundee",
+     "away": "Falkirk",
+     "kickoff_ist": "05.12.2026 18:00",
+     "league": "Premiership (İskoçya)",
+     "pick": 9.5,
+     "pick_prob": 64,
+     "confidence": "Yüksek",
+     "expected_range": "10-11"
+    }
+   ]
+  }
+ ],
+ "results": [
+  {
+   "id": "401932558",
+   "home": "Ajax Amsterdam",
+   "away": "FC Den Bosch",
+   "pick": 9.5,
+   "final_corners": {
+    "Ajax Amsterdam": 7,
+    "FC Den Bosch": 1
+   },
+   "total": 8,
+   "won": false,
+   "checked_at": "2026-12-03T23:40:00+03:00",
+   "score": "3-1"
+  }
+ ],
+ "stats": {
+  "total": 1,
+  "won": 0,
+  "lost": 1,
+  "rate": 0,
+  "updated_at": "2026-12-03T23:44:41.291563+03:00"
+ }
+}
