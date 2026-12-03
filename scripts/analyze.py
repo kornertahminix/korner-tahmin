@@ -6,12 +6,13 @@ Model: İki takımın L5/L10 korner üretimi + rakibe verdiği kornerlerden
        beklenen toplam korner → Poisson dağılımı → 8.5/9.5/10.5/11.5 üst olasılıkları.
 """
 import json
+import os
 import math
 from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=3))
-RAW = "/home/user/korner-tahmin/data/raw_matches.json"
-OUT = "/home/user/korner-tahmin/data/predictions.json"
+RAW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "raw_matches.json")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "predictions.json")
 
 LEAGUE_NAMES = {
     "all": "Çoklu Lig", "eng.1": "Premier League (İngiltere)", "eng.2": "Championship (İngiltere)",
@@ -251,7 +252,7 @@ def main():
     print(f"Kaydedildi: {OUT}")
 
     # Yayınlanan tahminleri geçmişe otomatik ekle (sonuç takibi için)
-    HIST = "/home/user/korner-tahmin/data/history.json"
+    HIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "history.json")
     try:
         hist = json.load(open(HIST))
     except FileNotFoundError:

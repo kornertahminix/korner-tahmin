@@ -5,11 +5,12 @@ Biten maçları data/history.json -> results listesine işler.
 Çalıştır: python3 scripts/check_results.py
 """
 import json
+import os
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=3))
-HIST = "/home/user/korner-tahmin/data/history.json"
+HIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "history.json")
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -34,7 +35,7 @@ def find_event_id(home, away, raw):
 
 def main():
     hist = json.load(open(HIST))
-    raw = json.load(open("/home/user/korner-tahmin/data/raw_matches.json"))
+    raw = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "raw_matches.json")))
 
     # Benzersiz tahminleri topla (id veya isim anahtarı)
     checked = {}

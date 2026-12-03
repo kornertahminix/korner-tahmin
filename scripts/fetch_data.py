@@ -7,6 +7,7 @@ Korner Tahmin — Veri çekici (ESPN açık API)
 4. JSON olarak kaydeder
 """
 import json
+import os
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
@@ -211,7 +212,8 @@ def main():
         rec["corner_history"] = hist
         out["matches"].append(rec)
 
-    with open("/home/user/korner-tahmin/data/raw_matches.json", "w") as f:
+    os.makedirs(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"), exist_ok=True)
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "raw_matches.json"), "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"\nKaydedildi: data/raw_matches.json ({len(out['matches'])} maç)")
 

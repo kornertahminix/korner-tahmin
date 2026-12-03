@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Üst 3 maç için manuel araştırılan sakat/cezalı bilgilerini predictions.json'a işler."""
 import json
+import os
 
-P = "/home/user/korner-tahmin/data/predictions.json"
+P = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "predictions.json")
 
 INJURIES = {
     "401878749": None,  # yer tutucu (Fulham-TOT bugün, gerekirse)
