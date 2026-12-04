@@ -53,6 +53,36 @@
      "expected_range": "10-11"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-04T13:12:18.899149+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401876066",
+     "home": "Vitesse",
+     "away": "VVV-Venlo",
+     "kickoff_ist": "04.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876066"
+    },
+    {
+     "id": "401933818",
+     "home": "Wycombe Wanderers",
+     "away": "Milton Keynes Dons",
+     "kickoff_ist": "04.12.2026 22:45",
+     "league": "2026-27 English FA Cup, Second Round",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401933818"
+    }
+   ]
   }
  ],
  "results": [
@@ -76,6 +106,6 @@
   "won": 0,
   "lost": 1,
   "rate": 0,
-  "updated_at": "2026-12-04T00:44:05.939255+03:00"
+  "updated_at": "2026-12-04T13:12:19.573128+03:00"
  }
 }
