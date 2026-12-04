@@ -53,6 +53,24 @@
      "expected_range": "10-11"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-05T00:45:16.040016+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401879213",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "kickoff_ist": "05.12.2026 15:30",
+     "league": "Premier League (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879213"
+    }
+   ]
   }
  ],
  "results": [
@@ -76,6 +94,6 @@
   "won": 0,
   "lost": 1,
   "rate": 0,
-  "updated_at": "2026-12-04T00:02:58.612068+03:00"
+  "updated_at": "2026-12-05T00:45:16.638678+03:00"
  }
 }
