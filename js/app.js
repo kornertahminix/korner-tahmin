@@ -60,6 +60,7 @@ function renderBestPick() {
       </div>
       <div class="pred-card__meta">Beklenen toplam: <strong>${p.expected_range} korner</strong> (orta: ${p.expected_total})</div>
       ${confBadge(p.confidence)}
+      ${crossBadge(p)}
       ${p.injury_report ? `<details class="inj"><summary>Sakat/cezalı etkisi</summary>
         <p><strong>Eksikler:</strong> ${p.injury_report.injuries}</p>
         <p><strong>Etki:</strong> ${p.injury_report.impact}</p></details>` : ""}
@@ -100,6 +101,7 @@ function renderPredictions() {
       </div>
       <div class="pred-card__meta">Beklenen: <strong>${p.expected_range} korner</strong></div>
       ${confBadge(p.confidence)}
+      ${crossBadge(p)}
       ${p.injury_report ? `<details class="inj"><summary>Sakat/cezalı etkisi</summary>
         <p><strong>Eksikler:</strong> ${p.injury_report.injuries}</p>
         <p><strong>Etki:</strong> ${p.injury_report.impact}</p></details>` : ""}
@@ -115,6 +117,31 @@ async function loadHistory() {
   } catch {
     return null;
   }
+}
+
+let vcross = null;
+async function loadVcross() {
+  try {
+    const res = await fetch("data/vcross.json");
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
+function crossBadge(p) {
+  // p: prediction kartı; vcross'tan eşleşmeyi bul
+  if (!vcross) return "";
+  const m = (vcross.matches || []).find(x => x.id === p.id);
+  if (!m || !m.cross) return "";
+  if (m.cross.double_approved) {
+    return `<span class="cross-badge cross-yes">✅ ÇİFTE ONAYLI (Biz + VectaScore)</span>`;
+  }
+  if (m.cross.agrees) {
+    return `<span class="cross-badge cross-mid">🤝 VectaScore da üst diyor</span>`;
+  }
+  return `<span class="cross-badge cross-no">⚠️ VectaScore farklı düşünüyor</span>`;
 }
 
 function renderStats(hist) {
@@ -161,7 +188,13 @@ function setYear() {
 
 document.addEventListener("DOMContentLoaded", async () => {
   setYear();
-  const [hist] = await Promise.all([loadHistory(), loadPredictions()]);
+  const [hist, vc] = await Promise.all([loadHistory(), loadVcross(), loadPredictions()]);
+  vcross = vc;
+  // çapraz kontrol özetini sayfaya yaz
+  const cc = document.getElementById("cross-summary");
+  if (cc && vc) {
+    cc.textContent = `Çapraz kontrol: VectaScore ${vc.vectascore_count} tahmin havuzu · ${vc.matched} eşleşme · ✅ ${vc.double_approved} çifte onaylı`;
+  }
   renderBestPick();
   renderPredictions();
   renderStats(hist);

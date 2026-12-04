@@ -31,7 +31,13 @@ jobs:
       - name: 3) Biten maclarin sonuclarini kontrol et
         run: python3 scripts/check_results.py
 
-      - name: 4) Sakat raporu isle (bilinen maclar)
+      - name: 4) VectaScore korner tahminlerini cek
+        run: python3 scripts/fetch_vectascore.py || true
+
+      - name: 5) Capraz kontrol (biz + VectaScore)
+        run: python3 scripts/cross_check.py || true
+
+      - name: 6) Sakat raporu isle (bilinen maclar)
         run: python3 scripts/enrich_injuries.py || true
 
       - name: Degisiklikleri yukle

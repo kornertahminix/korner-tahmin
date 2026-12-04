@@ -1,0 +1,807 @@
+{
+ "fetched_at": "2026-12-04T17:25:53.337633+03:00",
+ "source": "https://vectascore.com/corners-football-predictions/",
+ "count": 80,
+ "predictions": [
+  {
+   "utc": "00:00",
+   "home": "Aurora",
+   "away": "Independiente Petrolero",
+   "league": "Primera División",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": "Miss",
+   "past_score": "1-1"
+  },
+  {
+   "utc": "01:00",
+   "home": "Estrella Roja",
+   "away": "Real Espana",
+   "league": "Liga Nacional",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": "Hit",
+   "past_score": "2-1"
+  },
+  {
+   "utc": "03:00",
+   "home": "Monterrey",
+   "away": "Guadalajara Chivas",
+   "league": "Liga MX",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "04:00",
+   "home": "New Zealand Women",
+   "away": "Philippines Women",
+   "league": "Friendlies Women",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "07:00",
+   "home": "Albania Women",
+   "away": "Thailand Women",
+   "league": "Friendlies Women",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:00",
+   "home": "Persibangga Purbalingga",
+   "away": "Persika Karanganyar",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Putra Sang Fajar",
+   "away": "Persegres Gresik United",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Persitara",
+   "away": "Nusantara United",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Persipa Pati",
+   "away": "Pesinga Ngawi",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Persikota Tangerang",
+   "away": "Batavia",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Persibo",
+   "away": "Persiba Bantul",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Pekanbaru",
+   "away": "Persekat",
+   "league": "Liga Nusantara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Mohammedan Dhaka",
+   "away": "Bangladesh Police",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Persik Kediri",
+   "away": "Adhyaksa",
+   "league": "Liga 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Bali United",
+   "away": "PSM Makassar",
+   "league": "Liga 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "08:30",
+   "home": "Preston Lions",
+   "away": "Sydney United",
+   "league": "Australian Championship",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "league": "J1 League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Meshakhte",
+   "away": "Gagra",
+   "league": "Erovnuli Liga",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Dila",
+   "away": "Spaeri",
+   "league": "Erovnuli Liga",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Telavi",
+   "away": "Odishi 1919",
+   "league": "Erovnuli Liga 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Merani Martvili",
+   "away": "Samtredia",
+   "league": "Erovnuli Liga 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Kolkheti Poti",
+   "away": "Gori",
+   "league": "Erovnuli Liga 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Gareji",
+   "away": "Shturmi",
+   "league": "Erovnuli Liga 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "09:30",
+   "home": "Aragvi Dusheti",
+   "away": "Sioni Bolnisi",
+   "league": "Erovnuli Liga 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "Metal Kharkiv",
+   "away": "Kulykiv",
+   "league": "Persha Liga",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "Galatasaray U19",
+   "away": "Rizespor U19",
+   "league": "U19 league",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "England U19 Women",
+   "away": "Denmark U19 Women",
+   "league": "Friendlies Women",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "Nordia Jerusalem",
+   "away": "Maccabi Yavne",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "Hapoel Hadera",
+   "away": "Dimona",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:00",
+   "home": "Hapoel Ironi Arraba",
+   "away": "Hapoel Beit Shean",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:25",
+   "home": "Ironi Beit Shemesh",
+   "away": "Hapoel Herzliya",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:30",
+   "home": "Shimshon Tel Aviv",
+   "away": "Hapoel Mahane Yehuda",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:30",
+   "home": "Syunik",
+   "away": "Sardarapat",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:30",
+   "home": "Slavia Sofia",
+   "away": "Botev Vratsa",
+   "league": "First League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:30",
+   "home": "Hapoel Ihud Bnei Jatt",
+   "away": "Hapoel Tirat HaCarmel",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:30",
+   "home": "Myanmar Women",
+   "away": "Hong Kong Women",
+   "league": "Friendlies Women",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:35",
+   "home": "Tira",
+   "away": "Ironi Baka El Garbiya",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "10:45",
+   "home": "Maccabi Ashdod",
+   "away": "Tzeirey Tira",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:00",
+   "home": "Al Shorta",
+   "away": "Duhok",
+   "league": "Iraqi League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:00",
+   "home": "Saint-luc",
+   "away": "AS New Soger",
+   "league": "Ligue 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:00",
+   "home": "Ho Chi Minh City",
+   "away": "Nam Định",
+   "league": "V.League 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:00",
+   "home": "Kitayosce",
+   "away": "Polisi Tanzania",
+   "league": "Ligi kuu Bara",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:00",
+   "home": "Maccabi Nujeidat Ahmed",
+   "away": "Hapoel Nof HaGalil",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:30",
+   "home": "Odisha",
+   "away": "Bengaluru",
+   "league": "Indian Super League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:35",
+   "home": "China Women",
+   "away": "Malawi Women",
+   "league": "Friendlies Women",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:50",
+   "home": "Al Taraji",
+   "away": "Baish",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "11:50",
+   "home": "Al Safa FC",
+   "away": "Al Nairyah",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Kom",
+   "away": "Grbalj",
+   "league": "Second League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Horriya",
+   "away": "Tishreen",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Al Taliya SC",
+   "away": "Jaish",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Al-Batin",
+   "away": "Al-Wajj",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Bhayangkara FC",
+   "away": "Persija Jakarta",
+   "league": "Liga 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Dewa United",
+   "away": "Persepam Madura Utd",
+   "league": "Liga 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Rayong FC",
+   "away": "Sukhothai FC",
+   "league": "Thai League 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Uskok Klis",
+   "away": "Križevci",
+   "league": "Second NL",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Jarun",
+   "away": "Uljanik",
+   "league": "Second NL",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Hapoel Bnei Musmus",
+   "away": "Hapoel Umm al-Fahm",
+   "league": "Liga Alef",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Mladost DG",
+   "away": "Bokelj",
+   "league": "First League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:00",
+   "home": "Hrvace",
+   "away": "HNK Cibalia",
+   "league": "First NL",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:15",
+   "home": "Shabab Al Ghazieh",
+   "away": "Tadamon Sour",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:15",
+   "home": "Al Qwarah",
+   "away": "Arar",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:20",
+   "home": "Al Rayan",
+   "away": "Hetten FC",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:20",
+   "home": "Al Qalah",
+   "away": "Mudhar Club",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:25",
+   "home": "Afif",
+   "away": "Al Gottah",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:30",
+   "home": "Nassaji Mazandaran",
+   "away": "Chadormalu SC",
+   "league": "Persian Gulf Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:30",
+   "home": "Al Batnan",
+   "away": "Al Afriqi Derna Sc",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:30",
+   "home": "Mebrat Hayl",
+   "away": "Welayta Dicha SC",
+   "league": "Premier League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:30",
+   "home": "Kustosija",
+   "away": "Sesvete",
+   "league": "First NL",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:35",
+   "home": "Al-Ain FC",
+   "away": "Al Sahel",
+   "league": "Division 2",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:40",
+   "home": "Al Suqoor",
+   "away": "Al Kholood",
+   "league": "Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:40",
+   "home": "Emirates Club",
+   "away": "Al Arabi",
+   "league": "Division 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:40",
+   "home": "Dibba Al Hisn",
+   "away": "Ittifaq",
+   "league": "Division 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:40",
+   "home": "Al Hamriyah",
+   "away": "Al Jazira Al Hamra",
+   "league": "Division 1",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:40",
+   "home": "Smail",
+   "away": "Sur",
+   "league": "Professional League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:45",
+   "home": "Persepolis",
+   "away": "Sepahan FC",
+   "league": "Persian Gulf Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:45",
+   "home": "Mes Shahr-e Babak",
+   "away": "Gol Gohar",
+   "league": "Persian Gulf Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:45",
+   "home": "Al Wasl U23",
+   "away": "Al Wahda U23",
+   "league": "Pro League U23",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:45",
+   "home": "Al Ain U23",
+   "away": "Al Jazira U23",
+   "league": "Pro League U23",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:45",
+   "home": "Ajman",
+   "away": "Dubai United",
+   "league": "Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  },
+  {
+   "utc": "12:55",
+   "home": "Al Khaleej Saihat",
+   "away": "Al-Ittihad FC",
+   "league": "Pro League",
+   "pick": "Over 8.5 corners",
+   "prob": 69,
+   "past_result": null,
+   "past_score": null
+  }
+ ]
+}
