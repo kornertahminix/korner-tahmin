@@ -71,6 +71,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401879213"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-05T12:56:37.942893+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401885036",
+     "home": "Hannover 96",
+     "away": "Hertha Berlin",
+     "kickoff_ist": "05.12.2026 22:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885036"
+    },
+    {
+     "id": "401882777",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "kickoff_ist": "05.12.2026 20:30",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882777"
+    },
+    {
+     "id": "401884716",
+     "home": "Bayer Leverkusen",
+     "away": "Borussia Mönchengladbach",
+     "kickoff_ist": "05.12.2026 17:30",
+     "league": "Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401884716"
+    }
+   ]
   }
  ],
  "results": [
@@ -94,6 +136,6 @@
   "won": 0,
   "lost": 1,
   "rate": 0,
-  "updated_at": "2026-12-05T00:45:16.638678+03:00"
+  "updated_at": "2026-12-05T12:56:39.565993+03:00"
  }
 }
