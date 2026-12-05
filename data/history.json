@@ -113,6 +113,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401884716"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-06T00:38:05.924580+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401878924",
+     "home": "Racing Genk",
+     "away": "Oud-Heverlee Leuven",
+     "kickoff_ist": "11.12.2026 22:45",
+     "league": "Pro League (Belçika)",
+     "pick": 10.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878924"
+    },
+    {
+     "id": "401931985",
+     "home": "Cruz Azul",
+     "away": "Toluca",
+     "kickoff_ist": "06.12.2026 06:00",
+     "league": "Liga MX (Meksika)",
+     "pick": 9.5,
+     "pick_prob": 63,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401931985"
+    },
+    {
+     "id": "401877512",
+     "home": "Machida Zelvia",
+     "away": "Fagiano Okayama",
+     "kickoff_ist": "06.12.2026 10:00",
+     "league": "J1 Lig (Japonya)",
+     "pick": 9.5,
+     "pick_prob": 62,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401877512"
+    }
+   ]
   }
  ],
  "results": [
@@ -129,13 +171,118 @@
    "won": false,
    "checked_at": "2026-12-03T23:40:00+03:00",
    "score": "3-1"
+  },
+  {
+   "id": "401878319",
+   "home": "Celtic",
+   "away": "St Johnstone",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Celtic": 12,
+    "St Johnstone": 2
+   },
+   "total": 14,
+   "won": true,
+   "score": "5-1",
+   "checked_at": "2026-12-06T00:38:06.223824+03:00"
+  },
+  {
+   "id": "401878320",
+   "home": "Aberdeen",
+   "away": "Dundee United",
+   "pick": 11.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Aberdeen": 9,
+    "Dundee United": 9
+   },
+   "total": 18,
+   "won": true,
+   "score": "1-2",
+   "checked_at": "2026-12-06T00:38:06.282495+03:00"
+  },
+  {
+   "id": "401878318",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "pick": 9.5,
+   "pick_prob": 64,
+   "final_corners": {
+    "Dundee": 6,
+    "Falkirk": 6
+   },
+   "total": 12,
+   "won": true,
+   "score": "1-0",
+   "checked_at": "2026-12-06T00:38:06.337640+03:00"
+  },
+  {
+   "id": "401879213",
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Chelsea": 7,
+    "Liverpool": 3
+   },
+   "total": 10,
+   "won": true,
+   "score": "3-0",
+   "checked_at": "2026-12-06T00:38:06.419426+03:00"
+  },
+  {
+   "id": "401885036",
+   "home": "Hannover 96",
+   "away": "Hertha Berlin",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Hannover 96": 6,
+    "Hertha Berlin": 2
+   },
+   "total": 8,
+   "won": false,
+   "score": "3-3",
+   "checked_at": "2026-12-06T00:38:06.472785+03:00"
+  },
+  {
+   "id": "401882777",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Villarreal": 8,
+    "Real Sociedad": 6
+   },
+   "total": 14,
+   "won": true,
+   "score": "3-1",
+   "checked_at": "2026-12-06T00:38:06.530835+03:00"
+  },
+  {
+   "id": "401884716",
+   "home": "Bayer Leverkusen",
+   "away": "Borussia Mönchengladbach",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Bayer Leverkusen": 14,
+    "Borussia Mönchengladbach": 2
+   },
+   "total": 16,
+   "won": true,
+   "score": "3-1",
+   "checked_at": "2026-12-06T00:38:06.594844+03:00"
   }
  ],
  "stats": {
-  "total": 1,
-  "won": 0,
-  "lost": 1,
-  "rate": 0,
-  "updated_at": "2026-12-05T12:56:39.565993+03:00"
+  "total": 8,
+  "won": 6,
+  "lost": 2,
+  "rate": 75,
+  "updated_at": "2026-12-06T00:38:06.847894+03:00"
  }
 }
