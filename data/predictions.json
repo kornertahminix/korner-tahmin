@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T00:38:05.923058+03:00",
+ "generated_at": "2026-12-06T12:59:04.754007+03:00",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
-  "scanned": 162,
-  "analyzed": 15,
-  "eligible": 15,
-  "confident": 5,
-  "skipped": 0
+  "scanned": 137,
+  "analyzed": 91,
+  "eligible": 85,
+  "confident": 32,
+  "skipped": 6
  },
  "top3": [
   {
@@ -56,95 +56,95 @@
    "skip": null
   },
   {
-   "id": "401931985",
-   "home": "Cruz Azul",
-   "away": "Toluca",
-   "date_utc": "2026-12-06T03:00Z",
-   "kickoff_ist": "06.12.2026 06:00",
-   "league": "Liga MX (Meksika)",
-   "expected_total": 10.7,
-   "expected_range": "10-11",
+   "id": "401876067",
+   "home": "NAC Breda",
+   "away": "FC Volendam",
+   "date_utc": "2026-12-06T15:45Z",
+   "kickoff_ist": "06.12.2026 18:45",
+   "league": "2026-27 Keuken Kampioen Divisie",
+   "expected_total": 11.1,
+   "expected_range": "11-12",
    "probs": {
-    "8.5": 74,
-    "9.5": 63,
-    "10.5": 51,
-    "11.5": 39
+    "8.5": 78,
+    "9.5": 67,
+    "10.5": 55,
+    "11.5": 43
    },
    "pick": 9.5,
-   "pick_prob": 63,
-   "confidence": "Orta",
+   "pick_prob": 67,
+   "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Cruz Azul 4.8 korner kazandı / 5.0 verdi; Toluca 7.7 kazandı / 4.8 verdi",
-    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 11.1 → birleşik 10.7",
+    "Son 10: NAC Breda 4.2 korner kazandı / 4.3 verdi; FC Volendam 5.5 kazandı / 7.9 verdi",
+    "Son 5 form ağırlığı: beklenen 11.3 vs sezon-10 ort 11.0 → birleşik 11.1",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 1.0,
+   "form_tension": 0.3,
    "rates": {
     "home": {
      "for5": 4.4,
      "agst5": 4.8,
-     "for10": 4.8,
-     "agst10": 5.0,
+     "for10": 4.2,
+     "agst10": 4.3,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.6,
-     "agst5": 5.4,
-     "for10": 7.7,
-     "agst10": 4.8,
+     "for5": 7.4,
+     "agst5": 6.0,
+     "for10": 5.5,
+     "agst10": 7.9,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401931985",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876067",
    "skip": null
   },
   {
-   "id": "401877512",
-   "home": "Machida Zelvia",
-   "away": "Fagiano Okayama",
-   "date_utc": "2026-12-06T07:00Z",
-   "kickoff_ist": "06.12.2026 10:00",
-   "league": "J1 Lig (Japonya)",
-   "expected_total": 10.6,
-   "expected_range": "10-11",
+   "id": "401843501",
+   "home": "Sarpsborg FK",
+   "away": "SK Brann",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 12.2,
+   "expected_range": "12-13",
    "probs": {
-    "8.5": 73,
-    "9.5": 62,
-    "10.5": 49,
-    "11.5": 37
+    "8.5": 86,
+    "9.5": 77,
+    "10.5": 67,
+    "11.5": 56
    },
-   "pick": 9.5,
-   "pick_prob": 62,
-   "confidence": "Orta",
+   "pick": 10.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Machida Zelvia 6.1 korner kazandı / 4.2 verdi; Fagiano Okayama 5.9 kazandı / 4.9 verdi",
-    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 10.6 → birleşik 10.6",
+    "Son 10: Sarpsborg FK 8.2 korner kazandı / 5.4 verdi; SK Brann 7.1 kazandı / 3.7 verdi",
+    "Son 5 form ağırlığı: beklenen 12.1 vs sezon-10 ort 12.2 → birleşik 12.2",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
    "form_tension": 0.1,
    "rates": {
     "home": {
-     "for5": 6.8,
-     "agst5": 3.0,
-     "for10": 6.1,
-     "agst10": 4.2,
+     "for5": 9.6,
+     "agst5": 4.6,
+     "for10": 8.2,
+     "agst10": 5.4,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.4,
-     "agst5": 6.2,
-     "for10": 5.9,
-     "agst10": 4.9,
+     "for5": 6.0,
+     "agst5": 4.0,
+     "for10": 7.1,
+     "agst10": 3.7,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877512",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843501",
    "skip": null
   }
  ],
@@ -196,6 +196,696 @@
  },
  "all_eligible": [
   {
+   "id": "401875006",
+   "home": "Juventus",
+   "away": "Udinese",
+   "date_utc": "2026-12-06T17:00Z",
+   "kickoff_ist": "06.12.2026 20:00",
+   "league": "Serie A (İtalya)",
+   "expected_total": 10.4,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 60,
+    "10.5": 47,
+    "11.5": 36
+   },
+   "pick": 8.5,
+   "pick_prob": 72,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Juventus 6.3 korner kazandı / 5.0 verdi; Udinese 5.8 kazandı / 3.9 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.5 → birleşik 10.4",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 5.2,
+     "for10": 6.3,
+     "agst10": 5.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 4.4,
+     "for10": 5.8,
+     "agst10": 3.9,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875006",
+   "skip": null
+  },
+  {
+   "id": "401931987",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "date_utc": "2026-12-07T02:07Z",
+   "kickoff_ist": "07.12.2026 05:07",
+   "league": "Liga MX (Meksika)",
+   "expected_total": 10.5,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 60,
+    "10.5": 47,
+    "11.5": 36
+   },
+   "pick": 8.5,
+   "pick_prob": 72,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Guadalajara 5.3 korner kazandı / 5.5 verdi; Monterrey 5.8 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 10.9 → birleşik 10.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 5.0,
+     "for10": 5.3,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 6.2,
+     "for10": 5.8,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401931987",
+   "skip": null
+  },
+  {
+   "id": "401937600",
+   "home": "FC Dallas",
+   "away": "St. Louis CITY SC",
+   "date_utc": "2026-12-06T20:30Z",
+   "kickoff_ist": "06.12.2026 23:30",
+   "league": "MLS (ABD)",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 58,
+    "10.5": 46,
+    "11.5": 34
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: FC Dallas 5.8 korner kazandı / 5.2 verdi; St. Louis CITY SC 4.8 kazandı / 5.1 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 10.4 → birleşik 10.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 7.0,
+     "agst5": 3.8,
+     "for10": 5.8,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 3.8,
+     "for10": 4.8,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937600",
+   "skip": null
+  },
+  {
+   "id": "401875528",
+   "home": "Ajax Amsterdam",
+   "away": "FC Utrecht",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "Eredivisie (Hollanda)",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 58,
+    "10.5": 46,
+    "11.5": 34
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Ajax Amsterdam 5.4 korner kazandı / 5.6 verdi; FC Utrecht 5.6 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.2 vs sezon-10 ort 10.4 → birleşik 10.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 6.0,
+     "agst5": 5.2,
+     "for10": 5.4,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 3.8,
+     "for10": 5.6,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875528",
+   "skip": null
+  },
+  {
+   "id": "401843504",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "date_utc": "2026-12-06T16:00Z",
+   "kickoff_ist": "06.12.2026 19:00",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 58,
+    "10.5": 45,
+    "11.5": 34
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: KFUM Oslo 3.4 korner kazandı / 6.6 verdi; Fredrikstad 5.6 kazandı / 5.0 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 10.3 → birleşik 10.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 5.8,
+     "for10": 3.4,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 5.0,
+     "for10": 5.6,
+     "agst10": 5.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843504",
+   "skip": null
+  },
+  {
+   "id": "401937614",
+   "home": "Once Caldas",
+   "away": "Independiente Santa Fe",
+   "date_utc": "2026-12-06T23:30Z",
+   "kickoff_ist": "07.12.2026 02:30",
+   "league": "2026 Liga BetPlay, Playoffs - Semifinals",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 58,
+    "10.5": 46,
+    "11.5": 34
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Once Caldas 6.6 korner kazandı / 4.6 verdi; Independiente Santa Fe 4.4 kazandı / 4.3 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.0 → birleşik 10.3",
+    "Veri derinliği: 7 maç (min takımda)"
+   ],
+   "min_data_matches": 7,
+   "form_tension": 0.9,
+   "rates": {
+    "home": {
+     "for5": 6.0,
+     "agst5": 5.0,
+     "for10": 6.6,
+     "agst10": 4.6,
+     "n10": 7,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 6.0,
+     "for10": 4.4,
+     "agst10": 4.3,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937614",
+   "skip": null
+  },
+  {
+   "id": "401879212",
+   "home": "Everton",
+   "away": "Fulham",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Premier League (İngiltere)",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 69,
+    "9.5": 57,
+    "10.5": 44,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 69,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Everton 4.3 korner kazandı / 7.0 verdi; Fulham 5.3 kazandı / 4.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 10.6 → birleşik 10.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 4.2,
+     "agst5": 6.0,
+     "for10": 4.3,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.0,
+     "agst5": 5.0,
+     "for10": 5.3,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879212",
+   "skip": null
+  },
+  {
+   "id": "401879209",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "date_utc": "2026-12-06T16:30Z",
+   "kickoff_ist": "06.12.2026 19:30",
+   "league": "Premier League (İngiltere)",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 69,
+    "9.5": 57,
+    "10.5": 45,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 69,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Tottenham Hotspur 7.6 korner kazandı / 3.2 verdi; Arsenal 5.5 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.1 → birleşik 10.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 8.4,
+     "agst5": 2.8,
+     "for10": 7.6,
+     "agst10": 3.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 4.2,
+     "for10": 5.5,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879209",
+   "skip": null
+  },
+  {
+   "id": "401899510",
+   "home": "Virtus Entella",
+   "away": "Empoli",
+   "date_utc": "2026-12-06T18:30Z",
+   "kickoff_ist": "06.12.2026 21:30",
+   "league": "Serie B (İtalya)",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 69,
+    "9.5": 57,
+    "10.5": 45,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 69,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Virtus Entella 3.9 korner kazandı / 4.7 verdi; Empoli 4.7 kazandı / 6.1 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 9.7 → birleşik 10.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 1.4,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 6.0,
+     "for10": 3.9,
+     "agst10": 4.7,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 7.2,
+     "for10": 4.7,
+     "agst10": 6.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401899510",
+   "skip": null
+  },
+  {
+   "id": "401843505",
+   "home": "Hamarkameratene",
+   "away": "Sandefjord",
+   "date_utc": "2026-12-06T18:15Z",
+   "kickoff_ist": "06.12.2026 21:15",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 69,
+    "9.5": 57,
+    "10.5": 44,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 69,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Hamarkameratene 3.7 korner kazandı / 5.1 verdi; Sandefjord 4.6 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 9.8 → birleşik 10.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 5.2,
+     "for10": 3.7,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 6.6,
+     "for10": 4.6,
+     "agst10": 6.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843505",
+   "skip": null
+  },
+  {
+   "id": "401882782",
+   "home": "Getafe",
+   "away": "Valencia",
+   "date_utc": "2026-12-06T17:30Z",
+   "kickoff_ist": "06.12.2026 20:30",
+   "league": "La Liga (İspanya)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 55,
+    "10.5": 43,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Getafe 5.9 korner kazandı / 3.9 verdi; Valencia 4.3 kazandı / 6.1 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 10.1 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 5.2,
+     "for10": 5.9,
+     "agst10": 3.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 5.4,
+     "for10": 4.3,
+     "agst10": 6.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882782",
+   "skip": null
+  },
+  {
+   "id": "401875029",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Serie A (İtalya)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 44,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Lazio 6.0 korner kazandı / 3.8 verdi; Atalanta 5.3 kazandı / 6.1 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 10.6 → birleşik 10.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 3.2,
+     "for10": 6.0,
+     "agst10": 3.8,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 5.8,
+     "for10": 5.3,
+     "agst10": 6.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875029",
+   "skip": null
+  },
+  {
+   "id": "401885038",
+   "home": "VfL Wolfsburg",
+   "away": "1. FC Magdeburg",
+   "date_utc": "2026-12-06T12:30Z",
+   "kickoff_ist": "06.12.2026 15:30",
+   "league": "2. Bundesliga (Almanya)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 55,
+    "10.5": 43,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: VfL Wolfsburg 6.0 korner kazandı / 5.8 verdi; 1. FC Magdeburg 3.5 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 10.2 → birleşik 10.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 5.4,
+     "for10": 6.0,
+     "agst10": 5.8,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.6,
+     "agst5": 6.4,
+     "for10": 3.5,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885038",
+   "skip": null
+  },
+  {
+   "id": "401850711",
+   "home": "Universidad de Concepción",
+   "away": "Universidad Católica",
+   "date_utc": "2026-12-06T15:00Z",
+   "kickoff_ist": "06.12.2026 18:00",
+   "league": "2026 Primera División de Chile",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Universidad de Concepción 4.5 korner kazandı / 7.1 verdi; Universidad Católica 4.8 kazandı / 4.9 verdi",
+    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 10.6 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.3,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 3.8,
+     "for10": 4.5,
+     "agst10": 7.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 4.8,
+     "for10": 4.8,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401850711",
+   "skip": null
+  },
+  {
+   "id": "401850714",
+   "home": "Universidad de Chile",
+   "away": "Unión La Calera",
+   "date_utc": "2026-12-06T21:00Z",
+   "kickoff_ist": "07.12.2026 00:00",
+   "league": "2026 Primera División de Chile",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 44,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Universidad de Chile 6.1 korner kazandı / 4.1 verdi; Unión La Calera 5.2 kazandı / 4.7 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 10.1 → birleşik 10.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 4.0,
+     "for10": 6.1,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 5.4,
+     "for10": 5.2,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401850714",
+   "skip": null
+  },
+  {
    "id": "401878924",
    "home": "Racing Genk",
    "away": "Oud-Heverlee Leuven",
@@ -242,17 +932,431 @@
    "skip": null
   },
   {
-   "id": "401937601",
-   "home": "New England Revolution",
-   "away": "Columbus Crew",
-   "date_utc": "2026-12-06T00:30Z",
-   "kickoff_ist": "06.12.2026 03:30",
+   "id": "401882785",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "date_utc": "2026-12-06T15:15Z",
+   "kickoff_ist": "06.12.2026 18:15",
+   "league": "La Liga (İspanya)",
+   "expected_total": 10.0,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 67,
+    "9.5": 55,
+    "10.5": 42,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Athletic Club 5.8 korner kazandı / 3.8 verdi; Real Madrid 6.9 kazandı / 2.4 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 9.4 → birleşik 10.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.5,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 5.4,
+     "for10": 5.8,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.4,
+     "agst5": 2.2,
+     "for10": 6.9,
+     "agst10": 2.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882785",
+   "skip": null
+  },
+  {
+   "id": "401899517",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Serie B (İtalya)",
+   "expected_total": 10.0,
+   "expected_range": "10-10",
+   "probs": {
+    "8.5": 67,
+    "9.5": 54,
+    "10.5": 42,
+    "11.5": 30
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Cremonese 4.3 korner kazandı / 5.6 verdi; Catanzaro 4.7 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 10.0 vs sezon-10 ort 10.0 → birleşik 10.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 5.8,
+     "for10": 4.3,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 3.4,
+     "for10": 4.7,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401899517",
+   "skip": null
+  },
+  {
+   "id": "401876067",
+   "home": "NAC Breda",
+   "away": "FC Volendam",
+   "date_utc": "2026-12-06T15:45Z",
+   "kickoff_ist": "06.12.2026 18:45",
+   "league": "2026-27 Keuken Kampioen Divisie",
+   "expected_total": 11.1,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 67,
+    "10.5": 55,
+    "11.5": 43
+   },
+   "pick": 9.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: NAC Breda 4.2 korner kazandı / 4.3 verdi; FC Volendam 5.5 kazandı / 7.9 verdi",
+    "Son 5 form ağırlığı: beklenen 11.3 vs sezon-10 ort 11.0 → birleşik 11.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 4.8,
+     "for10": 4.2,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.4,
+     "agst5": 6.0,
+     "for10": 5.5,
+     "agst10": 7.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876067",
+   "skip": null
+  },
+  {
+   "id": "401843501",
+   "home": "Sarpsborg FK",
+   "away": "SK Brann",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 12.2,
+   "expected_range": "12-13",
+   "probs": {
+    "8.5": 86,
+    "9.5": 77,
+    "10.5": 67,
+    "11.5": 56
+   },
+   "pick": 10.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Sarpsborg FK 8.2 korner kazandı / 5.4 verdi; SK Brann 7.1 kazandı / 3.7 verdi",
+    "Son 5 form ağırlığı: beklenen 12.1 vs sezon-10 ort 12.2 → birleşik 12.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 9.6,
+     "agst5": 4.6,
+     "for10": 8.2,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.0,
+     "agst5": 4.0,
+     "for10": 7.1,
+     "agst10": 3.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843501",
+   "skip": null
+  },
+  {
+   "id": "401850708",
+   "home": "Cobresal",
+   "away": "Colo Colo",
+   "date_utc": "2026-12-06T21:00Z",
+   "kickoff_ist": "07.12.2026 00:00",
+   "league": "2026 Primera División de Chile",
+   "expected_total": 11.1,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 67,
+    "10.5": 56,
+    "11.5": 44
+   },
+   "pick": 9.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Cobresal 5.1 korner kazandı / 7.0 verdi; Colo Colo 7.0 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 11.3 → birleşik 11.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 7.0,
+     "for10": 5.1,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.4,
+     "agst5": 3.8,
+     "for10": 7.0,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401850708",
+   "skip": null
+  },
+  {
+   "id": "401876675",
+   "home": "Rodez Aveyron",
+   "away": "Stade de Reims",
+   "date_utc": "2026-12-07T19:45Z",
+   "kickoff_ist": "07.12.2026 22:45",
+   "league": "Ligue 2 (Fransa)",
+   "expected_total": 10.0,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 67,
+    "9.5": 55,
+    "10.5": 42,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Rodez Aveyron 6.0 korner kazandı / 4.2 verdi; Stade de Reims 4.9 kazandı / 4.9 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 10.0 → birleşik 10.0",
+    "Veri derinliği: 7 maç (min takımda)"
+   ],
+   "min_data_matches": 7,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 5.4,
+     "for10": 6.0,
+     "agst10": 4.2,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 4.6,
+     "for10": 4.9,
+     "agst10": 4.9,
+     "n10": 7,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876675",
+   "skip": null
+  },
+  {
+   "id": "401878317",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "date_utc": "2026-12-07T20:00Z",
+   "kickoff_ist": "07.12.2026 23:00",
+   "league": " Premiership (İskoçya)",
+   "expected_total": 10.0,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 67,
+    "9.5": 55,
+    "10.5": 42,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Hibernian 4.3 korner kazandı / 4.9 verdi; Rangers 7.6 kazandı / 3.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 10.0 → birleşik 10.0",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 4.8,
+     "for10": 4.3,
+     "agst10": 4.9,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.4,
+     "agst5": 3.4,
+     "for10": 7.6,
+     "agst10": 3.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878317",
+   "skip": null
+  },
+  {
+   "id": "401937455",
+   "home": "Charlotte FC",
+   "away": "FC Cincinnati",
+   "date_utc": "2026-12-06T17:00Z",
+   "kickoff_ist": "06.12.2026 20:00",
    "league": "MLS (ABD)",
-   "expected_total": 9.9,
+   "expected_total": 11.0,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 77,
+    "9.5": 66,
+    "10.5": 54,
+    "11.5": 42
+   },
+   "pick": 9.5,
+   "pick_prob": 66,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Charlotte FC 5.2 korner kazandı / 6.2 verdi; FC Cincinnati 4.6 kazandı / 6.3 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 11.2 → birleşik 11.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 5.4,
+     "for10": 5.2,
+     "agst10": 6.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.0,
+     "agst5": 7.0,
+     "for10": 4.6,
+     "agst10": 6.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937455",
+   "skip": null
+  },
+  {
+   "id": "401884710",
+   "home": "SV Elversberg",
+   "away": "VfB Stuttgart",
+   "date_utc": "2026-12-06T16:30Z",
+   "kickoff_ist": "06.12.2026 19:30",
+   "league": "Bundesliga (Almanya)",
+   "expected_total": 13.1,
+   "expected_range": "13-14",
+   "probs": {
+    "8.5": 90,
+    "9.5": 84,
+    "10.5": 76,
+    "11.5": 66
+   },
+   "pick": 11.5,
+   "pick_prob": 66,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: SV Elversberg 7.1 korner kazandı / 6.2 verdi; VfB Stuttgart 5.8 kazandı / 6.5 verdi",
+    "Son 5 form ağırlığı: beklenen 13.5 vs sezon-10 ort 12.8 → birleşik 13.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 8.8,
+     "agst5": 5.4,
+     "for10": 7.1,
+     "agst10": 6.2,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.0,
+     "agst5": 6.8,
+     "for10": 5.8,
+     "agst10": 6.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884710",
+   "skip": null
+  },
+  {
+   "id": "401899516",
+   "home": "Hellas Verona",
+   "away": "Palermo",
+   "date_utc": "2026-12-06T16:15Z",
+   "kickoff_ist": "06.12.2026 19:15",
+   "league": "Serie B (İtalya)",
+   "expected_total": 10.0,
    "expected_range": "9-10",
    "probs": {
     "8.5": 66,
-    "9.5": 53,
+    "9.5": 54,
     "10.5": 41,
     "11.5": 30
    },
@@ -260,169 +1364,905 @@
    "pick_prob": 66,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: New England Revolution 4.4 korner kazandı / 6.2 verdi; Columbus Crew 5.3 kazandı / 4.3 verdi",
-    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 10.1 → birleşik 9.9",
-    "Veri derinliği: 10 maç (min takımda)"
+    "Son 10: Hellas Verona 6.9 korner kazandı / 4.3 verdi; Palermo 4.6 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 10.2 → birleşik 10.0",
+    "Veri derinliği: 9 maç (min takımda)"
    ],
-   "min_data_matches": 10,
-   "form_tension": 0.4,
+   "min_data_matches": 9,
+   "form_tension": 0.5,
    "rates": {
     "home": {
-     "for5": 4.6,
-     "agst5": 5.0,
-     "for10": 4.4,
-     "agst10": 6.2,
-     "n10": 10,
+     "for5": 6.6,
+     "agst5": 4.6,
+     "for10": 6.9,
+     "agst10": 4.3,
+     "n10": 9,
      "n5": 5
     },
     "away": {
-     "for5": 4.2,
-     "agst5": 5.6,
-     "for10": 5.3,
-     "agst10": 4.3,
+     "for5": 4.6,
+     "agst5": 3.6,
+     "for10": 4.6,
+     "agst10": 4.5,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401937601",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401899516",
    "skip": null
   },
   {
-   "id": "401877511",
-   "home": "Gamba Osaka",
-   "away": "Yokohama F. Marinos",
-   "date_utc": "2026-12-06T06:00Z",
-   "kickoff_ist": "06.12.2026 09:00",
-   "league": "J1 Lig (Japonya)",
+   "id": "401875827",
+   "home": "FC Den Bosch",
+   "away": "Jong Ajax",
+   "date_utc": "2026-12-06T15:45Z",
+   "kickoff_ist": "06.12.2026 18:45",
+   "league": "2026-27 Keuken Kampioen Divisie",
+   "expected_total": 12.1,
+   "expected_range": "12-13",
+   "probs": {
+    "8.5": 85,
+    "9.5": 76,
+    "10.5": 66,
+    "11.5": 55
+   },
+   "pick": 10.5,
+   "pick_prob": 66,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: FC Den Bosch 5.8 korner kazandı / 6.7 verdi; Jong Ajax 5.8 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.8 → birleşik 12.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 7.4,
+     "for10": 5.8,
+     "agst10": 6.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.4,
+     "agst5": 5.4,
+     "for10": 5.8,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875827",
+   "skip": null
+  },
+  {
+   "id": "401937447",
+   "home": "Vancouver Whitecaps",
+   "away": "San Jose Earthquakes",
+   "date_utc": "2026-12-06T23:30Z",
+   "kickoff_ist": "07.12.2026 02:30",
+   "league": "MLS (ABD)",
    "expected_total": 9.9,
    "expected_range": "9-10",
    "probs": {
-    "8.5": 66,
+    "8.5": 65,
     "9.5": 53,
-    "10.5": 41,
+    "10.5": 40,
     "11.5": 29
    },
    "pick": 8.5,
-   "pick_prob": 66,
+   "pick_prob": 65,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Gamba Osaka 6.3 korner kazandı / 3.4 verdi; Yokohama F. Marinos 4.3 kazandı / 5.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 9.8 → birleşik 9.9",
+    "Son 10: Vancouver Whitecaps 5.7 korner kazandı / 4.7 verdi; San Jose Earthquakes 4.1 kazandı / 5.1 verdi",
+    "Son 5 form ağırlığı: beklenen 10.0 vs sezon-10 ort 9.8 → birleşik 9.9",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 0.3,
+   "form_tension": 0.2,
    "rates": {
     "home": {
-     "for5": 6.8,
-     "agst5": 3.8,
-     "for10": 6.3,
-     "agst10": 3.4,
+     "for5": 5.6,
+     "agst5": 5.2,
+     "for10": 5.7,
+     "agst10": 4.7,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 4.6,
-     "agst5": 5.0,
-     "for10": 4.3,
-     "agst10": 5.6,
+     "for5": 3.4,
+     "agst5": 5.8,
+     "for10": 4.1,
+     "agst10": 5.1,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877511",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937447",
    "skip": null
   },
   {
-   "id": "401931985",
-   "home": "Cruz Azul",
-   "away": "Toluca",
-   "date_utc": "2026-12-06T03:00Z",
-   "kickoff_ist": "06.12.2026 06:00",
-   "league": "Liga MX (Meksika)",
-   "expected_total": 10.7,
+   "id": "401875529",
+   "home": "ADO Den Haag",
+   "away": "Excelsior",
+   "date_utc": "2026-12-06T15:45Z",
+   "kickoff_ist": "06.12.2026 18:45",
+   "league": "Eredivisie (Hollanda)",
+   "expected_total": 10.9,
    "expected_range": "10-11",
    "probs": {
-    "8.5": 74,
-    "9.5": 63,
-    "10.5": 51,
-    "11.5": 39
+    "8.5": 76,
+    "9.5": 65,
+    "10.5": 52,
+    "11.5": 41
    },
    "pick": 9.5,
-   "pick_prob": 63,
+   "pick_prob": 65,
    "confidence": "Orta",
    "reasons": [
-    "Son 10: Cruz Azul 4.8 korner kazandı / 5.0 verdi; Toluca 7.7 kazandı / 4.8 verdi",
-    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 11.1 → birleşik 10.7",
+    "Son 10: ADO Den Haag 5.1 korner kazandı / 6.0 verdi; Excelsior 3.9 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 11.8 vs sezon-10 ort 10.2 → birleşik 10.9",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 1.0,
+   "form_tension": 1.6,
    "rates": {
     "home": {
-     "for5": 4.4,
-     "agst5": 4.8,
-     "for10": 4.8,
-     "agst10": 5.0,
+     "for5": 6.4,
+     "agst5": 6.6,
+     "for10": 5.1,
+     "agst10": 6.0,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.6,
-     "agst5": 5.4,
-     "for10": 7.7,
+     "for5": 6.0,
+     "agst5": 4.6,
+     "for10": 3.9,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875529",
+   "skip": null
+  },
+  {
+   "id": "401885378",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "date_utc": "2026-12-06T15:30Z",
+   "kickoff_ist": "06.12.2026 18:30",
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 65,
+    "10.5": 53,
+    "11.5": 41
+   },
+   "pick": 9.5,
+   "pick_prob": 65,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Rio Ave 3.9 korner kazandı / 6.1 verdi; Casa Pia 3.5 kazandı / 9.1 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 11.3 → birleşik 10.9",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.9,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 5.6,
+     "for10": 3.9,
+     "agst10": 6.1,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.0,
+     "agst5": 7.8,
+     "for10": 3.5,
+     "agst10": 9.1,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885378",
+   "skip": null
+  },
+  {
+   "id": "401885381",
+   "home": "Estoril",
+   "away": "Vitória de Guimaraes",
+   "date_utc": "2026-12-06T18:00Z",
+   "kickoff_ist": "06.12.2026 21:00",
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 9.9,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 65,
+    "9.5": 53,
+    "10.5": 40,
+    "11.5": 29
+   },
+   "pick": 8.5,
+   "pick_prob": 65,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Estoril 4.2 korner kazandı / 4.5 verdi; Vitória de Guimaraes 6.9 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.9 → birleşik 9.9",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 4.2,
+     "for10": 4.2,
+     "agst10": 4.5,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 5.2,
+     "for10": 6.9,
+     "agst10": 4.2,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885381",
+   "skip": null
+  },
+  {
+   "id": "401885035",
+   "home": "SV Darmstadt 98",
+   "away": "TSV Eintracht Braunschweig",
+   "date_utc": "2026-12-06T12:30Z",
+   "kickoff_ist": "06.12.2026 15:30",
+   "league": "2. Bundesliga (Almanya)",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 65,
+    "10.5": 53,
+    "11.5": 41
+   },
+   "pick": 9.5,
+   "pick_prob": 65,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: SV Darmstadt 98 4.4 korner kazandı / 7.9 verdi; TSV Eintracht Braunschweig 5.1 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.6 vs sezon-10 ort 11.1 → birleşik 10.9",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 7.0,
+     "for10": 4.4,
+     "agst10": 7.9,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.2,
+     "for10": 5.1,
+     "agst10": 4.8,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885035",
+   "skip": null
+  },
+  {
+   "id": "401921314",
+   "home": "Barcelona SC",
+   "away": "Macará",
+   "date_utc": "2026-12-06T21:30Z",
+   "kickoff_ist": "07.12.2026 00:30",
+   "league": "2026 LigaPro Ecuador, Final Stage",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Barcelona SC 4.6 korner kazandı / 3.7 verdi; Macará 4.7 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 9.2 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.2,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 4.8,
+     "for10": 4.6,
+     "agst10": 3.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 6.4,
+     "for10": 4.7,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401921314",
+   "skip": null
+  },
+  {
+   "id": "401885380",
+   "home": "FC Famalicao",
+   "away": "Académico de Viseu",
+   "date_utc": "2026-12-06T20:30Z",
+   "kickoff_ist": "06.12.2026 23:30",
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 9.7,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 63,
+    "9.5": 50,
+    "10.5": 38,
+    "11.5": 27
+   },
+   "pick": 8.5,
+   "pick_prob": 63,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: FC Famalicao 4.6 korner kazandı / 4.9 verdi; Académico de Viseu 3.4 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.2 vs sezon-10 ort 9.3 → birleşik 9.7",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.9,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 5.0,
+     "for10": 4.6,
+     "agst10": 4.9,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 6.2,
+     "for10": 3.4,
+     "agst10": 5.8,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885380",
+   "skip": null
+  },
+  {
+   "id": "401875823",
+   "home": "FC Eindhoven",
+   "away": "Roda JC Kerkrade",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "2026-27 Keuken Kampioen Divisie",
+   "expected_total": 11.8,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 83,
+    "9.5": 74,
+    "10.5": 63,
+    "11.5": 51
+   },
+   "pick": 10.5,
+   "pick_prob": 63,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: FC Eindhoven 4.1 korner kazandı / 7.0 verdi; Roda JC Kerkrade 8.0 kazandı / 4.6 verdi",
+    "Son 5 form ağırlığı: beklenen 11.7 vs sezon-10 ort 11.8 → birleşik 11.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 7.8,
+     "for10": 4.1,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.4,
+     "agst5": 5.6,
+     "for10": 8.0,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875823",
+   "skip": null
+  },
+  {
+   "id": "401921358",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "date_utc": "2026-12-06T19:00Z",
+   "kickoff_ist": "06.12.2026 22:00",
+   "league": "2026 LigaPro Ecuador, Final Stage",
+   "expected_total": 9.7,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 63,
+    "9.5": 51,
+    "10.5": 38,
+    "11.5": 27
+   },
+   "pick": 8.5,
+   "pick_prob": 63,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Deportivo Cuenca 6.2 korner kazandı / 4.0 verdi; Delfín 5.7 kazandı / 4.6 verdi",
+    "Son 5 form ağırlığı: beklenen 8.9 vs sezon-10 ort 10.2 → birleşik 9.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.3,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 4.0,
+     "for10": 6.2,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.2,
+     "agst5": 3.2,
+     "for10": 5.7,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401921358",
+   "skip": null
+  },
+  {
+   "id": "401884711",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "date_utc": "2026-12-06T14:30Z",
+   "kickoff_ist": "06.12.2026 17:30",
+   "league": "Bundesliga (Almanya)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 62,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Schalke 04 3.6 korner kazandı / 4.5 verdi; Borussia Dortmund 5.9 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 9.4 → birleşik 9.6",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 4.4,
+     "for10": 3.6,
+     "agst10": 4.5,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.8,
+     "agst5": 6.0,
+     "for10": 5.9,
      "agst10": 4.8,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401931985",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884711",
    "skip": null
   },
   {
-   "id": "401877512",
-   "home": "Machida Zelvia",
-   "away": "Fagiano Okayama",
-   "date_utc": "2026-12-06T07:00Z",
-   "kickoff_ist": "06.12.2026 10:00",
-   "league": "J1 Lig (Japonya)",
-   "expected_total": 10.6,
-   "expected_range": "10-11",
+   "id": "401876377",
+   "home": "Troyes",
+   "away": "Lyon",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Ligue 1 (Fransa)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
    "probs": {
-    "8.5": 73,
-    "9.5": 62,
-    "10.5": 49,
-    "11.5": 37
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
    },
-   "pick": 9.5,
+   "pick": 8.5,
    "pick_prob": 62,
-   "confidence": "Orta",
+   "confidence": "Düşük",
    "reasons": [
-    "Son 10: Machida Zelvia 6.1 korner kazandı / 4.2 verdi; Fagiano Okayama 5.9 kazandı / 4.9 verdi",
-    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 10.6 → birleşik 10.6",
+    "Son 10: Troyes 5.4 korner kazandı / 3.3 verdi; Lyon 5.4 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.8 → birleşik 9.6",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.2,
+     "agst5": 3.8,
+     "for10": 5.4,
+     "agst10": 3.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.2,
+     "agst5": 4.4,
+     "for10": 5.4,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876377",
+   "skip": null
+  },
+  {
+   "id": "401875525",
+   "home": "Go Ahead Eagles",
+   "away": "FC Twente",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "Eredivisie (Hollanda)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 62,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Go Ahead Eagles 6.1 korner kazandı / 4.6 verdi; FC Twente 6.6 kazandı / 2.0 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 9.6 → birleşik 9.6",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
    "form_tension": 0.1,
    "rates": {
     "home": {
-     "for5": 6.8,
-     "agst5": 3.0,
+     "for5": 5.6,
+     "agst5": 5.4,
      "for10": 6.1,
-     "agst10": 4.2,
+     "agst10": 4.6,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.4,
-     "agst5": 6.2,
-     "for10": 5.9,
-     "agst10": 4.9,
+     "for5": 5.8,
+     "agst5": 2.2,
+     "for10": 6.6,
+     "agst10": 2.0,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877512",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875525",
+   "skip": null
+  },
+  {
+   "id": "401880122",
+   "home": "Burnley",
+   "away": "Preston North End",
+   "date_utc": "2026-12-06T12:00Z",
+   "kickoff_ist": "06.12.2026 15:00",
+   "league": "Championship (İngiltere)",
+   "expected_total": 11.7,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 82,
+    "9.5": 73,
+    "10.5": 62,
+    "11.5": 50
+   },
+   "pick": 10.5,
+   "pick_prob": 62,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Burnley 4.8 korner kazandı / 5.5 verdi; Preston North End 4.0 kazandı / 8.3 verdi",
+    "Son 5 form ağırlığı: beklenen 12.3 vs sezon-10 ort 11.3 → birleşik 11.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 6.4,
+     "for10": 4.8,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 9.4,
+     "for10": 4.0,
+     "agst10": 8.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880122",
+   "skip": null
+  },
+  {
+   "id": "401875825",
+   "home": "Heracles Almelo",
+   "away": "FC Emmen",
+   "date_utc": "2026-12-06T13:30Z",
+   "kickoff_ist": "06.12.2026 16:30",
+   "league": "2026-27 Keuken Kampioen Divisie",
+   "expected_total": 12.7,
+   "expected_range": "12-13",
+   "probs": {
+    "8.5": 89,
+    "9.5": 81,
+    "10.5": 72,
+    "11.5": 62
+   },
+   "pick": 11.5,
+   "pick_prob": 62,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Heracles Almelo 9.8 korner kazandı / 3.5 verdi; FC Emmen 5.1 kazandı / 6.6 verdi",
+    "Son 5 form ağırlığı: beklenen 13.0 vs sezon-10 ort 12.5 → birleşik 12.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 10.6,
+     "agst5": 2.8,
+     "for10": 9.8,
+     "agst10": 3.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 8.0,
+     "for10": 5.1,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875825",
+   "skip": null
+  },
+  {
+   "id": "401843503",
+   "home": "Kristiansund BK",
+   "away": "Lillestrom",
+   "date_utc": "2026-12-06T16:00Z",
+   "kickoff_ist": "06.12.2026 19:00",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 62,
+    "10.5": 50,
+    "11.5": 38
+   },
+   "pick": 9.5,
+   "pick_prob": 62,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Kristiansund BK 3.6 korner kazandı / 6.3 verdi; Lillestrom 4.9 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 11.3 vs sezon-10 ort 10.2 → birleşik 10.6",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 3.8,
+     "agst5": 6.2,
+     "for10": 3.6,
+     "agst10": 6.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.8,
+     "agst5": 5.8,
+     "for10": 4.9,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843503",
+   "skip": null
+  },
+  {
+   "id": "401937613",
+   "home": "Independiente Medellín",
+   "away": "Atlético Nacional",
+   "date_utc": "2026-12-06T23:30Z",
+   "kickoff_ist": "07.12.2026 02:30",
+   "league": "2026 Liga BetPlay, Playoffs - Semifinals",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 62,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Independiente Medellín 5.6 korner kazandı / 5.1 verdi; Atlético Nacional 4.6 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 9.7 → birleşik 9.6",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 3.8,
+     "agst5": 6.0,
+     "for10": 5.6,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.2,
+     "for10": 4.6,
+     "agst10": 4.0,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937613",
+   "skip": null
+  },
+  {
+   "id": "401875017",
+   "home": "Genoa",
+   "away": "Torino",
+   "date_utc": "2026-12-06T11:30Z",
+   "kickoff_ist": "06.12.2026 14:30",
+   "league": "Serie A (İtalya)",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 61,
+    "9.5": 48,
+    "10.5": 36,
+    "11.5": 25
+   },
+   "pick": 8.5,
+   "pick_prob": 61,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Genoa 3.8 korner kazandı / 5.3 verdi; Torino 4.0 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.4 → birleşik 9.5",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 4.0,
+     "for10": 3.8,
+     "agst10": 5.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 6.8,
+     "for10": 4.0,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875017",
+   "skip": null
+  },
+  {
+   "id": "401933794",
+   "home": "Crewe Alexandra",
+   "away": "Plymouth Argyle",
+   "date_utc": "2026-12-06T15:15Z",
+   "kickoff_ist": "06.12.2026 18:15",
+   "league": "2026-27 English FA Cup, Second Round",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Crewe Alexandra 3.9 korner kazandı / 5.9 verdi; Plymouth Argyle 4.2 kazandı / 6.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 10.4 → birleşik 10.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 6.4,
+     "for10": 3.9,
+     "agst10": 5.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 6.2,
+     "for10": 4.2,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401933794",
    "skip": null
   },
   {
@@ -472,6 +2312,52 @@
    "skip": null
   },
   {
+   "id": "401874543",
+   "home": "Brøndby IF",
+   "away": "Odense Boldklub",
+   "date_utc": "2026-12-06T15:00Z",
+   "kickoff_ist": "06.12.2026 18:00",
+   "league": "2026-27 Danish Superliga, Regular Season",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Brøndby IF 5.3 korner kazandı / 4.3 verdi; Odense Boldklub 5.0 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 10.5 → birleşik 10.6",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 4.6,
+     "for10": 5.3,
+     "agst10": 4.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.2,
+     "agst5": 6.0,
+     "for10": 5.0,
+     "agst10": 6.2,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874543",
+   "skip": null
+  },
+  {
    "id": "401937453",
    "home": "River Plate",
    "away": "Independiente",
@@ -518,49 +2404,141 @@
    "skip": null
   },
   {
-   "id": "401892131",
-   "home": "Wellington Phoenix",
-   "away": "Adelaide United FC",
-   "date_utc": "2026-12-06T02:00Z",
-   "kickoff_ist": "06.12.2026 05:00",
-   "league": "2026-27 Australian A-League Men, Regular Season",
+   "id": "401913106",
+   "home": "Grêmio",
+   "away": "Palmeiras",
+   "date_utc": "2026-12-06T19:00Z",
+   "kickoff_ist": "06.12.2026 22:00",
+   "league": "2026 Copa do Brasil, Final",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Grêmio 5.0 korner kazandı / 6.7 verdi; Palmeiras 6.1 kazandı / 4.7 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 11.2 → birleşik 10.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.8,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 4.8,
+     "for10": 5.0,
+     "agst10": 6.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 5.8,
+     "for10": 6.1,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401913106",
+   "skip": null
+  },
+  {
+   "id": "401874995",
+   "home": "AC Milan",
+   "away": "Parma",
+   "date_utc": "2026-12-06T19:45Z",
+   "kickoff_ist": "06.12.2026 22:45",
+   "league": "Serie A (İtalya)",
    "expected_total": 9.5,
    "expected_range": "9-10",
    "probs": {
     "8.5": 60,
     "9.5": 47,
     "10.5": 35,
-    "11.5": 24
+    "11.5": 25
    },
    "pick": 8.5,
    "pick_prob": 60,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Wellington Phoenix 3.8 korner kazandı / 5.2 verdi; Adelaide United FC 5.6 kazandı / 4.3 verdi",
-    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 9.4 → birleşik 9.5",
-    "Veri derinliği: 5 maç (min takımda)"
+    "Son 10: AC Milan 2.7 korner kazandı / 5.1 verdi; Parma 3.2 kazandı / 7.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.0 vs sezon-10 ort 9.1 → birleşik 9.5",
+    "Veri derinliği: 9 maç (min takımda)"
    ],
-   "min_data_matches": 5,
-   "form_tension": 0.1,
+   "min_data_matches": 9,
+   "form_tension": 0.9,
    "rates": {
     "home": {
-     "for5": 3.8,
-     "agst5": 5.2,
-     "for10": 3.8,
-     "agst10": 5.2,
-     "n10": 5,
+     "for5": 2.4,
+     "agst5": 4.8,
+     "for10": 2.7,
+     "agst10": 5.1,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 6.4,
-     "agst5": 3.6,
-     "for10": 5.6,
-     "agst10": 4.3,
+     "for5": 3.4,
+     "agst5": 9.4,
+     "for10": 3.2,
+     "agst10": 7.2,
      "n10": 9,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401892131",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874995",
+   "skip": null
+  },
+  {
+   "id": "401885037",
+   "home": "St. Pauli",
+   "away": "1. FC Heidenheim 1846",
+   "date_utc": "2026-12-06T12:30Z",
+   "kickoff_ist": "06.12.2026 15:30",
+   "league": "2. Bundesliga (Almanya)",
+   "expected_total": 11.5,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 81,
+    "9.5": 71,
+    "10.5": 60,
+    "11.5": 48
+   },
+   "pick": 10.5,
+   "pick_prob": 60,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: St. Pauli 6.4 korner kazandı / 4.3 verdi; 1. FC Heidenheim 1846 7.1 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 11.8 → birleşik 11.5",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 7.2,
+     "agst5": 2.8,
+     "for10": 6.4,
+     "agst10": 4.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.2,
+     "agst5": 5.0,
+     "for10": 7.1,
+     "agst10": 5.8,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885037",
    "skip": null
   },
   {
@@ -607,6 +2585,926 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401937487",
+   "skip": null
+  },
+  {
+   "id": "401878748",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Premier League (İngiltere)",
+   "expected_total": 8.5,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 48,
+    "9.5": 35,
+    "10.5": 24,
+    "11.5": 15
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Newcastle United 5.0 korner kazandı / 4.2 verdi; Sunderland 3.4 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 8.2 vs sezon-10 ort 8.7 → birleşik 8.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 3.4,
+     "for10": 5.0,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.0,
+     "agst5": 5.6,
+     "for10": 3.4,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878748",
+   "skip": null
+  },
+  {
+   "id": "401882781",
+   "home": "Osasuna",
+   "away": "Elche",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "La Liga (İspanya)",
+   "expected_total": 9.3,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 58,
+    "9.5": 45,
+    "10.5": 33,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Osasuna 4.8 korner kazandı / 4.4 verdi; Elche 5.5 kazandı / 3.9 verdi",
+    "Son 5 form ağırlığı: beklenen 9.2 vs sezon-10 ort 9.3 → birleşik 9.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 4.0,
+     "for10": 4.8,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.8,
+     "agst5": 4.2,
+     "for10": 5.5,
+     "agst10": 3.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882781",
+   "skip": null
+  },
+  {
+   "id": "401882784",
+   "home": "Atlético Madrid",
+   "away": "Real Betis",
+   "date_utc": "2026-12-06T20:00Z",
+   "kickoff_ist": "06.12.2026 23:00",
+   "league": "La Liga (İspanya)",
+   "expected_total": 9.3,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 58,
+    "9.5": 45,
+    "10.5": 33,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Atlético Madrid 5.1 korner kazandı / 4.1 verdi; Real Betis 6.3 kazandı / 3.7 verdi",
+    "Son 5 form ağırlığı: beklenen 8.8 vs sezon-10 ort 9.6 → birleşik 9.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 3.0,
+     "for10": 5.1,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.4,
+     "agst5": 3.2,
+     "for10": 6.3,
+     "agst10": 3.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882784",
+   "skip": null
+  },
+  {
+   "id": "401876380",
+   "home": "Stade Rennais",
+   "away": "Brest",
+   "date_utc": "2026-12-06T16:15Z",
+   "kickoff_ist": "06.12.2026 19:15",
+   "league": "Ligue 1 (Fransa)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Stade Rennais 6.1 korner kazandı / 3.7 verdi; Brest 2.4 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.1 vs sezon-10 ort 9.2 → birleşik 9.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 6.0,
+     "agst5": 3.0,
+     "for10": 6.1,
+     "agst10": 3.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.0,
+     "agst5": 7.2,
+     "for10": 2.4,
+     "agst10": 6.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876380",
+   "skip": null
+  },
+  {
+   "id": "401876383",
+   "home": "Marseille",
+   "away": "Nice",
+   "date_utc": "2026-12-06T19:45Z",
+   "kickoff_ist": "06.12.2026 22:45",
+   "league": "Ligue 1 (Fransa)",
+   "expected_total": 9.1,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 55,
+    "9.5": 42,
+    "10.5": 30,
+    "11.5": 20
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Marseille 4.6 korner kazandı / 3.5 verdi; Nice 5.0 kazandı / 4.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 8.8 → birleşik 9.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 4.8,
+     "for10": 4.6,
+     "agst10": 3.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 5.6,
+     "for10": 5.0,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876383",
+   "skip": null
+  },
+  {
+   "id": "401875524",
+   "home": "Heerenveen",
+   "away": "SC Cambuur",
+   "date_utc": "2026-12-06T11:15Z",
+   "kickoff_ist": "06.12.2026 14:15",
+   "league": "Eredivisie (Hollanda)",
+   "expected_total": 8.7,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 51,
+    "9.5": 38,
+    "10.5": 26,
+    "11.5": 17
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Heerenveen 5.4 korner kazandı / 3.8 verdi; SC Cambuur 4.3 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 8.3 vs sezon-10 ort 9.0 → birleşik 8.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 6.6,
+     "agst5": 3.6,
+     "for10": 5.4,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.2,
+     "agst5": 2.2,
+     "for10": 4.3,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875524",
+   "skip": null
+  },
+  {
+   "id": "401885383",
+   "home": "Estrela",
+   "away": "Gil Vicente",
+   "date_utc": "2026-12-06T15:30Z",
+   "kickoff_ist": "06.12.2026 18:30",
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Estrela 4.4 korner kazandı / 5.8 verdi; Gil Vicente 3.1 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.1 vs sezon-10 ort 9.3 → birleşik 9.2",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 6.2,
+     "for10": 4.4,
+     "agst10": 5.8,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 4.4,
+     "for10": 3.1,
+     "agst10": 5.4,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885383",
+   "skip": null
+  },
+  {
+   "id": "401888229",
+   "home": "Erzurum BB",
+   "away": "Kocaelispor",
+   "date_utc": "2026-12-06T10:30Z",
+   "kickoff_ist": "06.12.2026 13:30",
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Erzurum BB 3.1 korner kazandı / 5.6 verdi; Kocaelispor 4.1 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.4 vs sezon-10 ort 9.1 → birleşik 9.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 5.8,
+     "for10": 3.1,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.2,
+     "agst5": 5.4,
+     "for10": 4.1,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888229",
+   "skip": null
+  },
+  {
+   "id": "401888230",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 8.8,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 52,
+    "9.5": 39,
+    "10.5": 27,
+    "11.5": 18
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Besiktas 4.7 korner kazandı / 3.4 verdi; Samsunspor 5.1 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 8.5 vs sezon-10 ort 9.0 → birleşik 8.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 2.6,
+     "for10": 4.7,
+     "agst10": 3.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 5.0,
+     "for10": 5.1,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888230",
+   "skip": null
+  },
+  {
+   "id": "401888233",
+   "home": "Genclerbirligi",
+   "away": "Eyupspor",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Genclerbirligi 4.2 korner kazandı / 5.3 verdi; Eyupspor 4.3 kazandı / 5.9 verdi",
+    "Son 5 form ağırlığı: beklenen 8.3 vs sezon-10 ort 9.9 → birleşik 9.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.6,
+   "rates": {
+    "home": {
+     "for5": 1.8,
+     "agst5": 4.4,
+     "for10": 4.2,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.2,
+     "agst5": 6.2,
+     "for10": 4.3,
+     "agst10": 5.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888233",
+   "skip": null
+  },
+  {
+   "id": "401888366",
+   "home": "Trabzonspor",
+   "away": "Çorum FK",
+   "date_utc": "2026-12-06T16:00Z",
+   "kickoff_ist": "06.12.2026 19:00",
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 9.0,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 41,
+    "10.5": 29,
+    "11.5": 20
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Trabzonspor 5.0 korner kazandı / 4.6 verdi; Çorum FK 3.8 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 8.8 vs sezon-10 ort 9.1 → birleşik 9.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 5.8,
+     "for10": 5.0,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 3.2,
+     "for10": 3.8,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888366",
+   "skip": null
+  },
+  {
+   "id": "401879784",
+   "home": "Fakel Voronezh",
+   "away": "Rostov",
+   "date_utc": "2026-12-06T11:30Z",
+   "kickoff_ist": "06.12.2026 14:30",
+   "league": "Premier Lig (Rusya)",
+   "expected_total": 7.7,
+   "expected_range": "7-8",
+   "probs": {
+    "8.5": 36,
+    "9.5": 25,
+    "10.5": 15,
+    "11.5": 9
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Fakel Voronezh 4.4 korner kazandı / 4.6 verdi; Rostov 3.9 kazandı / 3.7 verdi",
+    "Son 5 form ağırlığı: beklenen 6.8 vs sezon-10 ort 8.3 → birleşik 7.7",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 1.5,
+   "rates": {
+    "home": {
+     "for5": 3.8,
+     "agst5": 2.8,
+     "for10": 4.4,
+     "agst10": 4.6,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 3.4,
+     "for10": 3.9,
+     "agst10": 3.7,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879784",
+   "skip": null
+  },
+  {
+   "id": "401879791",
+   "home": "Spartak Moscow",
+   "away": "Dinamo Moscow",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Premier Lig (Rusya)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Spartak Moscow 5.8 korner kazandı / 4.3 verdi; Dinamo Moscow 4.4 kazandı / 3.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 9.0 → birleşik 9.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 4.8,
+     "for10": 5.8,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.2,
+     "agst5": 4.2,
+     "for10": 4.4,
+     "agst10": 3.4,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879791",
+   "skip": null
+  },
+  {
+   "id": "401879789",
+   "home": "Krasnodar",
+   "away": "Rubin Kazan",
+   "date_utc": "2026-12-06T16:30Z",
+   "kickoff_ist": "06.12.2026 19:30",
+   "league": "Premier Lig (Rusya)",
+   "expected_total": 8.1,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 42,
+    "9.5": 29,
+    "10.5": 19,
+    "11.5": 12
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Krasnodar 3.4 korner kazandı / 3.5 verdi; Rubin Kazan 4.7 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 7.9 vs sezon-10 ort 8.2 → birleşik 8.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 3.0,
+     "agst5": 4.0,
+     "for10": 3.4,
+     "agst10": 3.5,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.2,
+     "agst5": 3.6,
+     "for10": 4.7,
+     "agst10": 4.8,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879789",
+   "skip": null
+  },
+  {
+   "id": "401883302",
+   "home": "RC Celta Fortuna",
+   "away": "Mallorca",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: RC Celta Fortuna 4.0 korner kazandı / 7.0 verdi; Mallorca 5.0 kazandı / 3.5 verdi",
+    "Son 5 form ağırlığı: beklenen 8.8 vs sezon-10 ort 9.8 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 7.2,
+     "for10": 4.0,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.0,
+     "agst5": 2.8,
+     "for10": 5.0,
+     "agst10": 3.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883302",
+   "skip": null
+  },
+  {
+   "id": "401883099",
+   "home": "Castellón",
+   "away": "Almería",
+   "date_utc": "2026-12-06T15:15Z",
+   "kickoff_ist": "06.12.2026 18:15",
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 6.6,
+   "expected_range": "6-7",
+   "probs": {
+    "8.5": 23,
+    "9.5": 14,
+    "10.5": 8,
+    "11.5": 4
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Castellón 4.0 korner kazandı / 2.4 verdi; Almería 2.4 kazandı / 5.1 verdi",
+    "Son 5 form ağırlığı: beklenen 6.2 vs sezon-10 ort 6.9 → birleşik 6.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 1.4,
+     "for10": 4.0,
+     "agst10": 2.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 1.4,
+     "agst5": 5.2,
+     "for10": 2.4,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883099",
+   "skip": null
+  },
+  {
+   "id": "401882292",
+   "home": "Ceuta",
+   "away": "Albacete",
+   "date_utc": "2026-12-06T17:30Z",
+   "kickoff_ist": "06.12.2026 20:30",
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 9.0,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 41,
+    "10.5": 29,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Ceuta 5.8 korner kazandı / 3.0 verdi; Albacete 5.2 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 8.3 vs sezon-10 ort 9.4 → birleşik 9.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 3.8,
+     "for10": 5.8,
+     "agst10": 3.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.0,
+     "agst5": 3.8,
+     "for10": 5.2,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882292",
+   "skip": null
+  },
+  {
+   "id": "401882290",
+   "home": "Sporting Gijón",
+   "away": "Granada",
+   "date_utc": "2026-12-06T17:30Z",
+   "kickoff_ist": "06.12.2026 20:30",
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 7.0,
+   "expected_range": "6-7",
+   "probs": {
+    "8.5": 27,
+    "9.5": 17,
+    "10.5": 10,
+    "11.5": 5
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Sporting Gijón 3.7 korner kazandı / 4.0 verdi; Granada 2.0 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 7.2 vs sezon-10 ort 6.8 → birleşik 7.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 3.8,
+     "for10": 3.7,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 1.2,
+     "agst5": 5.0,
+     "for10": 2.0,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882290",
+   "skip": null
+  },
+  {
+   "id": "401883097",
+   "home": "Girona",
+   "away": "Real Valladolid",
+   "date_utc": "2026-12-06T20:00Z",
+   "kickoff_ist": "06.12.2026 23:00",
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 8.1,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 42,
+    "9.5": 29,
+    "10.5": 19,
+    "11.5": 12
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Girona 3.1 korner kazandı / 3.4 verdi; Real Valladolid 5.2 kazandı / 3.9 verdi",
+    "Son 5 form ağırlığı: beklenen 8.5 vs sezon-10 ort 7.8 → birleşik 8.1",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 3.4,
+     "for10": 3.1,
+     "agst10": 3.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 5.2,
+     "for10": 5.2,
+     "agst10": 3.9,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883097",
+   "skip": null
+  },
+  {
+   "id": "401899519",
+   "home": "US Avellino",
+   "away": "Sudtirol",
+   "date_utc": "2026-12-06T14:00Z",
+   "kickoff_ist": "06.12.2026 17:00",
+   "league": "Serie B (İtalya)",
+   "expected_total": 9.3,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 58,
+    "9.5": 45,
+    "10.5": 33,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: US Avellino 4.6 korner kazandı / 4.9 verdi; Sudtirol 3.2 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.0 → birleşik 9.3",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 5.6,
+     "for10": 4.6,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.6,
+     "agst5": 6.4,
+     "for10": 3.2,
+     "agst10": 5.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401899519",
    "skip": null
   },
   {
@@ -794,12 +3692,288 @@
    "skip": null
   },
   {
-   "id": "401877510",
-   "home": "Sanfrecce Hiroshima",
-   "away": "Vissel Kobe",
-   "date_utc": "2026-12-06T05:00Z",
-   "kickoff_ist": "06.12.2026 08:00",
-   "league": "J1 Lig (Japonya)",
+   "id": "401874733",
+   "home": "FC Midtjylland",
+   "away": "Silkeborg IF",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "2026-27 Danish Superliga, Regular Season",
+   "expected_total": 8.6,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 49,
+    "9.5": 36,
+    "10.5": 25,
+    "11.5": 16
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: FC Midtjylland 4.1 korner kazandı / 4.9 verdi; Silkeborg IF 2.6 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 8.5 vs sezon-10 ort 8.7 → birleşik 8.6",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 3.8,
+     "agst5": 5.8,
+     "for10": 4.1,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.2,
+     "agst5": 5.2,
+     "for10": 2.6,
+     "agst10": 5.8,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874733",
+   "skip": null
+  },
+  {
+   "id": "401874497",
+   "home": "FC Nordsjælland",
+   "away": "Lyngby Boldklub",
+   "date_utc": "2026-12-06T13:00Z",
+   "kickoff_ist": "06.12.2026 16:00",
+   "league": "2026-27 Danish Superliga, Regular Season",
+   "expected_total": 7.8,
+   "expected_range": "7-8",
+   "probs": {
+    "8.5": 38,
+    "9.5": 26,
+    "10.5": 17,
+    "11.5": 10
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: FC Nordsjælland 5.2 korner kazandı / 2.9 verdi; Lyngby Boldklub 4.0 kazandı / 4.3 verdi",
+    "Son 5 form ağırlığı: beklenen 7.2 vs sezon-10 ort 8.2 → birleşik 7.8",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 3.4,
+     "for10": 5.2,
+     "agst10": 2.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 3.4,
+     "for10": 4.0,
+     "agst10": 4.3,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874497",
+   "skip": null
+  },
+  {
+   "id": "401874560",
+   "home": "AC Horsens",
+   "away": "F.C. København",
+   "date_utc": "2026-12-06T17:00Z",
+   "kickoff_ist": "06.12.2026 20:00",
+   "league": "2026-27 Danish Superliga, Regular Season",
+   "expected_total": 8.0,
+   "expected_range": "7-8",
+   "probs": {
+    "8.5": 40,
+    "9.5": 28,
+    "10.5": 18,
+    "11.5": 11
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: AC Horsens 3.4 korner kazandı / 5.3 verdi; F.C. København 5.2 kazandı / 2.3 verdi",
+    "Son 5 form ağırlığı: beklenen 7.7 vs sezon-10 ort 8.1 → birleşik 8.0",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 5.2,
+     "for10": 3.4,
+     "agst10": 5.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 2.4,
+     "for10": 5.2,
+     "agst10": 2.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874560",
+   "skip": null
+  },
+  {
+   "id": "401843499",
+   "home": "Tromso",
+   "away": "IK Start",
+   "date_utc": "2026-12-06T16:00Z",
+   "kickoff_ist": "06.12.2026 19:00",
+   "league": "Eliteserien (Norveç)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Tromso 3.8 korner kazandı / 4.1 verdi; IK Start 5.6 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.0 vs sezon-10 ort 9.3 → birleşik 9.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 4.4,
+     "for10": 3.8,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.2,
+     "agst5": 5.0,
+     "for10": 5.6,
+     "agst10": 5.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401843499",
+   "skip": null
+  },
+  {
+   "id": "401850712",
+   "home": "O'Higgins",
+   "away": "Coquimbo Unido",
+   "date_utc": "2026-12-06T21:00Z",
+   "kickoff_ist": "07.12.2026 00:00",
+   "league": "2026 Primera División de Chile",
+   "expected_total": 8.9,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 41,
+    "10.5": 29,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: O'Higgins 3.6 korner kazandı / 4.4 verdi; Coquimbo Unido 5.2 kazandı / 5.3 verdi",
+    "Son 5 form ağırlığı: beklenen 8.5 vs sezon-10 ort 9.2 → birleşik 8.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 3.0,
+     "agst5": 4.0,
+     "for10": 3.6,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.2,
+     "agst5": 4.8,
+     "for10": 5.2,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401850712",
+   "skip": null
+  },
+  {
+   "id": "401921359",
+   "home": "Técnico Universitario",
+   "away": "Orense",
+   "date_utc": "2026-12-06T19:00Z",
+   "kickoff_ist": "06.12.2026 22:00",
+   "league": "2026 LigaPro Ecuador, Final Stage",
+   "expected_total": 9.3,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 58,
+    "9.5": 45,
+    "10.5": 33,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Técnico Universitario 4.2 korner kazandı / 6.8 verdi; Orense 4.7 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 8.5 vs sezon-10 ort 9.8 → birleşik 9.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.3,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 5.0,
+     "for10": 4.2,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 3.8,
+     "for10": 4.7,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401921359",
+   "skip": null
+  },
+  {
+   "id": "401936944",
+   "home": "Always Ready",
+   "away": "GV San José",
+   "date_utc": "2026-12-06T20:00Z",
+   "kickoff_ist": "06.12.2026 23:00",
+   "league": "2026 Bolivian Liga Profesional",
    "expected_total": 8.5,
    "expected_range": "8-9",
    "probs": {
@@ -812,81 +3986,152 @@
    "pick_prob": null,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Sanfrecce Hiroshima 7.3 korner kazandı / 2.3 verdi; Vissel Kobe 4.4 kazandı / 4.3 verdi",
-    "Son 5 form ağırlığı: beklenen 7.5 vs sezon-10 ort 9.2 → birleşik 8.5",
-    "Veri derinliği: 10 maç (min takımda)"
+    "Son 10: Always Ready 4.6 korner kazandı / 3.4 verdi; GV San José 4.9 kazandı / 2.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 7.6 → birleşik 8.5",
+    "Veri derinliği: 5 maç (min takımda)"
    ],
-   "min_data_matches": 10,
-   "form_tension": 1.7,
+   "min_data_matches": 5,
+   "form_tension": 2.2,
    "rates": {
     "home": {
-     "for5": 5.4,
-     "agst5": 2.2,
-     "for10": 7.3,
-     "agst10": 2.3,
-     "n10": 10,
+     "for5": 4.6,
+     "agst5": 3.4,
+     "for10": 4.6,
+     "agst10": 3.4,
+     "n10": 5,
      "n5": 5
     },
     "away": {
-     "for5": 3.4,
-     "agst5": 4.0,
-     "for10": 4.4,
-     "agst10": 4.3,
-     "n10": 10,
+     "for5": 7.8,
+     "agst5": 3.8,
+     "for10": 4.9,
+     "agst10": 2.4,
+     "n10": 8,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877510",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401936944",
    "skip": null
   },
   {
-   "id": "401877521",
-   "home": "Kashiwa Reysol",
-   "away": "Avispa Fukuoka",
-   "date_utc": "2026-12-06T07:00Z",
-   "kickoff_ist": "06.12.2026 10:00",
-   "league": "J1 Lig (Japonya)",
-   "expected_total": 9.0,
-   "expected_range": "8-9",
+   "id": "401936943",
+   "home": "Guabirá",
+   "away": "ABB",
+   "date_utc": "2026-12-06T20:00Z",
+   "kickoff_ist": "06.12.2026 23:00",
+   "league": "2026 Bolivian Liga Profesional",
+   "expected_total": 7.1,
+   "expected_range": "7-8",
    "probs": {
-    "8.5": 54,
-    "9.5": 41,
-    "10.5": 29,
-    "11.5": 20
+    "8.5": 28,
+    "9.5": 17,
+    "10.5": 10,
+    "11.5": 6
    },
    "pick": null,
    "pick_prob": null,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Kashiwa Reysol 6.2 korner kazandı / 4.0 verdi; Avispa Fukuoka 3.2 kazandı / 5.5 verdi",
-    "Son 5 form ağırlığı: beklenen 8.3 vs sezon-10 ort 9.4 → birleşik 9.0",
+    "Son 10: Guabirá 3.5 korner kazandı / 2.9 verdi; ABB 2.5 kazandı / 2.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.1 vs sezon-10 ort 5.7 → birleşik 7.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 3.4,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 4.6,
+     "for10": 3.5,
+     "agst10": 2.9,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.0,
+     "agst5": 4.0,
+     "for10": 2.5,
+     "agst10": 2.5,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401936943",
+   "skip": null
+  },
+  {
+   "id": "401900898",
+   "home": "Abha",
+   "away": "Al Kholood",
+   "date_utc": "2026-12-07T13:40Z",
+   "kickoff_ist": "07.12.2026 16:40",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 8.3,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 45,
+    "9.5": 33,
+    "10.5": 22,
+    "11.5": 14
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Abha 3.2 korner kazandı / 4.3 verdi; Al Kholood 4.9 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 8.4 vs sezon-10 ort 8.3 → birleşik 8.3",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 1.1,
+   "form_tension": 0.1,
    "rates": {
     "home": {
-     "for5": 6.2,
-     "agst5": 2.6,
-     "for10": 6.2,
-     "agst10": 4.0,
+     "for5": 4.8,
+     "agst5": 4.4,
+     "for10": 3.2,
+     "agst10": 4.3,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 3.0,
+     "for5": 2.8,
      "agst5": 4.8,
-     "for10": 3.2,
-     "agst10": 5.5,
+     "for10": 4.9,
+     "agst10": 4.2,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877521",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900898",
    "skip": null
   }
  ],
- "skipped": [],
+ "skipped": [
+  {
+   "name": "WSG Swarovski Tirol at SV Josko Ried",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Austria Lustenau at Wolfsberger",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Austria Vienna at SK Sturm Graz",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Deportivo Madryn at Atlanta",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Colón (Santa Fe) at Tristán Suárez",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Aurora at Bolívar",
+   "reason": "Beklenen toplam model dışı (5.3)"
+  }
+ ],
  "limitations": [
   "Korner verileri ESPN açık API'sinden; bazı liglerde eksik kayıt olabilir (bu maçlar elendi).",
   "H2H (karşılıklı maç) korner geçmişi bu veri setinde YOK — modül hesaba katılmadı.",

@@ -155,6 +155,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401877512"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-06T12:59:04.758125+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401876067",
+     "home": "NAC Breda",
+     "away": "FC Volendam",
+     "kickoff_ist": "06.12.2026 18:45",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876067"
+    },
+    {
+     "id": "401843501",
+     "home": "Sarpsborg FK",
+     "away": "SK Brann",
+     "kickoff_ist": "06.12.2026 16:30",
+     "league": "Eliteserien (Norveç)",
+     "pick": 10.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401843501"
+    }
+   ]
   }
  ],
  "results": [
@@ -276,13 +306,43 @@
    "won": true,
    "score": "3-1",
    "checked_at": "2026-12-06T00:38:06.594844+03:00"
+  },
+  {
+   "id": "401931985",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "pick": 9.5,
+   "pick_prob": 63,
+   "final_corners": {
+    "Cruz Azul": 1,
+    "Toluca": 2
+   },
+   "total": 3,
+   "won": false,
+   "score": "2-0",
+   "checked_at": "2026-12-06T12:59:05.064696+03:00"
+  },
+  {
+   "id": "401877512",
+   "home": "Machida Zelvia",
+   "away": "Fagiano Okayama",
+   "pick": 9.5,
+   "pick_prob": 62,
+   "final_corners": {
+    "Machida Zelvia": 9,
+    "Fagiano Okayama": 4
+   },
+   "total": 13,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-06T12:59:05.165895+03:00"
   }
  ],
  "stats": {
-  "total": 8,
-  "won": 6,
-  "lost": 2,
-  "rate": 75,
-  "updated_at": "2026-12-06T00:38:06.847894+03:00"
+  "total": 10,
+  "won": 7,
+  "lost": 3,
+  "rate": 70,
+  "updated_at": "2026-12-06T12:59:05.376829+03:00"
  }
 }
