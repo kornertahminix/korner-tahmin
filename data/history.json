@@ -215,6 +215,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401937614"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-07T13:16:56.523838+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401875832",
+     "home": "Jong AZ",
+     "away": "TOP Oss",
+     "kickoff_ist": "07.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875832"
+    },
+    {
+     "id": "401876068",
+     "home": "Jong PSV",
+     "away": "De Graafschap",
+     "kickoff_ist": "07.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876068"
+    },
+    {
+     "id": "401880107",
+     "home": "West Bromwich Albion",
+     "away": "Cardiff City",
+     "kickoff_ist": "08.12.2026 22:45",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880107"
+    }
+   ]
   }
  ],
  "results": [
@@ -396,13 +438,43 @@
    "won": false,
    "score": "3-2",
    "checked_at": "2026-12-07T00:40:11.154690+03:00"
+  },
+  {
+   "id": "401931987",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "pick": 8.5,
+   "pick_prob": 72,
+   "final_corners": {
+    "Guadalajara": 7,
+    "Monterrey": 2
+   },
+   "total": 9,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-07T13:16:56.787982+03:00"
+  },
+  {
+   "id": "401937614",
+   "home": "Once Caldas",
+   "away": "Independiente Santa Fe",
+   "pick": 8.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Once Caldas": 4,
+    "Independiente Santa Fe": 5
+   },
+   "total": 9,
+   "won": true,
+   "score": "0-1",
+   "checked_at": "2026-12-07T13:16:56.890929+03:00"
   }
  ],
  "stats": {
-  "total": 12,
-  "won": 8,
+  "total": 14,
+  "won": 10,
   "lost": 4,
-  "rate": 67,
-  "updated_at": "2026-12-07T00:40:11.511094+03:00"
+  "rate": 71,
+  "updated_at": "2026-12-07T13:16:57.058428+03:00"
  }
 }
