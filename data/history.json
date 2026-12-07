@@ -257,6 +257,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880107"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-08T00:49:13.076470+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401899506",
+     "home": "Carrarese",
+     "away": "Pisa",
+     "kickoff_ist": "08.12.2026 17:00",
+     "league": "Serie B (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401899506"
+    }
+   ]
   }
  ],
  "results": [
@@ -468,13 +486,43 @@
    "won": true,
    "score": "0-1",
    "checked_at": "2026-12-07T13:16:56.890929+03:00"
+  },
+  {
+   "id": "401875832",
+   "home": "Jong AZ",
+   "away": "TOP Oss",
+   "pick": 10.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Jong AZ": 2,
+    "TOP Oss": 9
+   },
+   "total": 11,
+   "won": true,
+   "score": "1-0",
+   "checked_at": "2026-12-08T00:49:13.383222+03:00"
+  },
+  {
+   "id": "401876068",
+   "home": "Jong PSV",
+   "away": "De Graafschap",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Jong PSV": 4,
+    "De Graafschap": 5
+   },
+   "total": 9,
+   "won": false,
+   "score": "3-1",
+   "checked_at": "2026-12-08T00:49:13.479282+03:00"
   }
  ],
  "stats": {
-  "total": 14,
-  "won": 10,
-  "lost": 4,
-  "rate": 71,
-  "updated_at": "2026-12-07T13:16:57.058428+03:00"
+  "total": 16,
+  "won": 11,
+  "lost": 5,
+  "rate": 69,
+  "updated_at": "2026-12-08T00:49:13.654887+03:00"
  }
 }
