@@ -275,6 +275,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401899506"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-08T13:09:05.561263+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401876061",
+     "home": "VVV-Venlo",
+     "away": "RKC Waalwijk",
+     "kickoff_ist": "08.12.2026 20:45",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876061"
+    },
+    {
+     "id": "401874775",
+     "home": "Udinese",
+     "away": "Frosinone",
+     "kickoff_ist": "11.12.2026 22:45",
+     "league": "Serie A (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
+    }
+   ]
   }
  ],
  "results": [
@@ -523,6 +553,6 @@
   "won": 11,
   "lost": 5,
   "rate": 69,
-  "updated_at": "2026-12-08T00:49:13.654887+03:00"
+  "updated_at": "2026-12-08T13:09:05.984502+03:00"
  }
 }
