@@ -305,6 +305,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-09T00:47:35.059415+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401885024",
+     "home": "1. FC Magdeburg",
+     "away": "1. FC Nürnberg",
+     "kickoff_ist": "11.12.2026 20:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 8.5,
+     "pick_prob": 70,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885024"
+    }
+   ]
   }
  ],
  "results": [
@@ -546,13 +564,58 @@
    "won": false,
    "score": "3-1",
    "checked_at": "2026-12-08T00:49:13.479282+03:00"
+  },
+  {
+   "id": "401880107",
+   "home": "West Bromwich Albion",
+   "away": "Cardiff City",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "West Bromwich Albion": 6,
+    "Cardiff City": 9
+   },
+   "total": 15,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-09T00:47:35.645575+03:00"
+  },
+  {
+   "id": "401899506",
+   "home": "Carrarese",
+   "away": "Pisa",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Carrarese": 6,
+    "Pisa": 4
+   },
+   "total": 10,
+   "won": true,
+   "score": "2-0",
+   "checked_at": "2026-12-09T00:47:35.849706+03:00"
+  },
+  {
+   "id": "401876061",
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "pick": 10.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "VVV-Venlo": 2,
+    "RKC Waalwijk": 10
+   },
+   "total": 12,
+   "won": true,
+   "score": "0-3",
+   "checked_at": "2026-12-09T00:47:36.300766+03:00"
   }
  ],
  "stats": {
-  "total": 16,
-  "won": 11,
+  "total": 19,
+  "won": 14,
   "lost": 5,
-  "rate": 69,
-  "updated_at": "2026-12-08T13:09:05.984502+03:00"
+  "rate": 74,
+  "updated_at": "2026-12-09T00:47:36.730072+03:00"
  }
 }
