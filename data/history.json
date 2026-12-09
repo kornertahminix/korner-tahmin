@@ -627,13 +627,28 @@
    "won": true,
    "score": "0-3",
    "checked_at": "2026-12-09T00:47:36.300766+03:00"
+  },
+  {
+   "id": "401915369",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Liverpool": 8,
+    "FC Porto": 3
+   },
+   "total": 11,
+   "won": true,
+   "score": "1-2",
+   "checked_at": "2026-12-10T00:58:18.472464+03:00"
   }
  ],
  "stats": {
-  "total": 19,
-  "won": 14,
+  "total": 20,
+  "won": 15,
   "lost": 5,
-  "rate": 74,
-  "updated_at": "2026-12-09T13:53:41.524431+03:00"
+  "rate": 75,
+  "updated_at": "2026-12-10T00:58:18.472508+03:00"
  }
 }
