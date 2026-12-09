@@ -323,6 +323,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401885024"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-09T13:53:41.028278+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401915369",
+     "home": "Liverpool",
+     "away": "FC Porto",
+     "kickoff_ist": "09.12.2026 23:00",
+     "league": "2026-27 UEFA Champions League, League Phase",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401915369"
+    }
+   ]
   }
  ],
  "results": [
@@ -616,6 +634,6 @@
   "won": 14,
   "lost": 5,
   "rate": 74,
-  "updated_at": "2026-12-09T00:47:36.730072+03:00"
+  "updated_at": "2026-12-09T13:53:41.524431+03:00"
  }
 }
