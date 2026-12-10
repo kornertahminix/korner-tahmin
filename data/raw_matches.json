@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T21:55:46.860250+00:00",
+ "fetched_at": "2026-12-10T22:05:33.208434+00:00",
  "matches": [
   {
    "id": "401915511",
@@ -360,7 +360,7 @@
    "id": "401915488",
    "name": "Viktoria Plzen at AFC Bournemouth",
    "date": "2026-12-10T20:00Z",
-   "state": "in",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "349",
@@ -370,7 +370,10 @@
     "id": "11706",
     "name": "Viktoria Plzen"
    },
-   "corners_final": null,
+   "corners_final": {
+    "AFC Bournemouth": 10,
+    "Viktoria Plzen": 2
+   },
    "odds": [
     {
      "details": "BOU -230",
@@ -387,185 +390,7 @@
      "overUnder": 5.5,
      "provider": "DraftKings - Live Odds"
     }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "AFC Bournemouth",
-     "last5": [
-      {
-       "match": "Hull City at AFC Bournemouth",
-       "date": "2026-12-05T15:00Z",
-       "for": 13,
-       "against": 2
-      },
-      {
-       "match": "Brighton & Hove Albion at AFC Bournemouth",
-       "date": "2026-12-02T20:15Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "AFC Bournemouth at Fulham",
-       "date": "2026-11-29T14:05Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "AFC Bournemouth at Celta Vigo",
-       "date": "2026-11-26T17:45Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Nottingham Forest at AFC Bournemouth",
-       "date": "2026-11-21T15:00Z",
-       "for": 6,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Hull City at AFC Bournemouth",
-       "date": "2026-12-05T15:00Z",
-       "for": 13,
-       "against": 2
-      },
-      {
-       "match": "Brighton & Hove Albion at AFC Bournemouth",
-       "date": "2026-12-02T20:15Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "AFC Bournemouth at Fulham",
-       "date": "2026-11-29T14:05Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "AFC Bournemouth at Celta Vigo",
-       "date": "2026-11-26T17:45Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Nottingham Forest at AFC Bournemouth",
-       "date": "2026-11-21T15:00Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "AFC Bournemouth at Ipswich Town",
-       "date": "2026-11-08T14:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "AFC Bournemouth at Sparta Prague",
-       "date": "2026-11-05T17:45Z",
-       "for": 10,
-       "against": 3
-      },
-      {
-       "match": "Leeds United at AFC Bournemouth",
-       "date": "2026-10-31T15:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Aston Villa at AFC Bournemouth",
-       "date": "2026-10-28T19:45Z",
-       "for": 6,
-       "against": 2
-      },
-      {
-       "match": "AFC Bournemouth at Manchester United",
-       "date": "2026-10-25T14:00Z",
-       "for": 4,
-       "against": 5
-      }
-     ]
-    },
-    "away": {
-     "team": "Viktoria Plzen",
-     "last5": [
-      {
-       "match": "Benfica at Viktoria Plzen",
-       "date": "2026-11-26T17:45Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Viktoria Plzen at Lillestrom",
-       "date": "2026-11-05T17:45Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Levski Sofia at Viktoria Plzen",
-       "date": "2026-10-22T19:00Z",
-       "for": 4,
-       "against": 1
-      },
-      {
-       "match": "Viktoria Plzen at Ferencvaros",
-       "date": "2026-10-15T19:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Union St.-Gilloise at Viktoria Plzen",
-       "date": "2026-09-17T19:00Z",
-       "for": 5,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Benfica at Viktoria Plzen",
-       "date": "2026-11-26T17:45Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Viktoria Plzen at Lillestrom",
-       "date": "2026-11-05T17:45Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Levski Sofia at Viktoria Plzen",
-       "date": "2026-10-22T19:00Z",
-       "for": 4,
-       "against": 1
-      },
-      {
-       "match": "Viktoria Plzen at Ferencvaros",
-       "date": "2026-10-15T19:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Union St.-Gilloise at Viktoria Plzen",
-       "date": "2026-09-17T19:00Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Red Star Belgrade at Viktoria Plzen",
-       "date": "2026-08-27T17:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Viktoria Plzen at Red Star Belgrade",
-       "date": "2026-08-20T18:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
-    }
-   }
+   ]
   },
   {
    "id": "401915492",
@@ -594,8 +419,8 @@
      "provider": "Bet 365"
     },
     {
-     "details": "B04 -2.5",
-     "overUnder": 2.5,
+     "details": "B04 -4.5",
+     "overUnder": null,
      "provider": "DraftKings - Live Odds"
     }
    ],
@@ -1593,7 +1418,7 @@
      "provider": "DraftKings"
     },
     {
-     "details": "PAF -700",
+     "details": "PAF -0.5",
      "overUnder": 1.5,
      "provider": "DraftKings - Live Odds"
     }
