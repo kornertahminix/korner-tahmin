@@ -341,6 +341,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401915369"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-10T13:48:18.498502+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401899493",
+     "home": "Pisa",
+     "away": "Ascoli",
+     "kickoff_ist": "12.12.2026 17:00",
+     "league": "Serie B (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401899493"
+    },
+    {
+     "id": "401937034",
+     "home": "France U17",
+     "away": "Italy U17",
+     "kickoff_ist": "10.12.2026 18:00",
+     "league": "2026 FIFA U17 World Cup, Semifinals",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401937034"
+    }
+   ]
   }
  ],
  "results": [
@@ -649,6 +679,6 @@
   "won": 15,
   "lost": 5,
   "rate": 75,
-  "updated_at": "2026-12-10T00:58:18.472508+03:00"
+  "updated_at": "2026-12-10T13:48:18.997550+03:00"
  }
 }
