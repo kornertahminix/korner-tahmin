@@ -199,8 +199,33 @@ function setYear() {
   document.getElementById("year").textContent = new Date().getFullYear();
 }
 
+// ===== Şimdi Güncelle butonu =====
+function setupUpdateButton() {
+  const btn = document.getElementById("btn-update");
+  const hint = document.getElementById("update-hint");
+  const close = document.getElementById("hint-close");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    // GitHub Actions sayfasını aç (Run workflow ile tetiklenir)
+    window.open(
+      "https://github.com/kornertahminix/korner-tahmin/actions/workflows/daily-update.yml",
+      "_blank", "noopener"
+    );
+    if (hint) hint.hidden = false;
+    btn.disabled = true;
+    btn.textContent = "⏳ Çalışma başlatıldı…";
+    // 60 sn sonra butonu geri aç
+    setTimeout(() => {
+      btn.disabled = false;
+      btn.textContent = "🔄 Şimdi Güncelle";
+    }, 60000);
+  });
+  if (close) close.addEventListener("click", () => { if (hint) hint.hidden = true; });
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
   setYear();
+  setupUpdateButton();
   const [hist, vc] = await Promise.all([loadHistory(), loadVcross(), loadPredictions()]);
   vcross = vc;
   // çapraz kontrol özetini sayfaya yaz
