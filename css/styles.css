@@ -450,6 +450,27 @@ body {
   opacity: 0.8;
 }
 
+/* ===== Tarama Çubuğu ===== */
+.scan-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin: -10px auto 26px;
+  max-width: 760px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.scan-item strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
 /* ===== Çapraz Kontrol ===== */
 .cross-summary {
   text-align: center;

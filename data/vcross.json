@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T13:48:19.524113+03:00",
- "vectascore_count": 80,
- "matched": 0,
- "double_approved": 0,
+ "generated_at": "2026-12-10T17:36:20.633140+03:00",
+ "vectascore_count": 79,
+ "matched": 1,
+ "double_approved": 1,
  "matches": [
   {
    "id": "401915490",
@@ -194,19 +194,12 @@
    "our_prob": 68,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401937034",
-   "cross": null
-  },
-  {
-   "id": "401925393",
-   "home": "Kerala Blasters FC",
-   "away": "Sporting Club Delhi",
-   "kickoff_ist": "10.12.2026 14:30",
-   "league": "2026-27 Indian Super League, Regular Season",
-   "our_pick": 9.5,
-   "our_prob": 68,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401925393",
-   "cross": null
+   "cross": {
+    "vs_pick": "Over 8.5 corners",
+    "vs_prob": 69,
+    "agrees": true,
+    "double_approved": true
+   }
   },
   {
    "id": "401885025",
@@ -869,30 +862,6 @@
    "cross": null
   },
   {
-   "id": "401900862",
-   "home": "Abha",
-   "away": "Al Riyadh",
-   "kickoff_ist": "10.12.2026 15:30",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900862",
-   "cross": null
-  },
-  {
-   "id": "401937009",
-   "home": "Spain U17",
-   "away": "Senegal U17",
-   "kickoff_ist": "10.12.2026 16:00",
-   "league": "2026 FIFA U17 World Cup, Semifinals",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401937009",
-   "cross": null
-  },
-  {
    "id": "401936533",
    "home": "Colo Colo",
    "away": "O'Higgins",
@@ -902,18 +871,6 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401936533",
-   "cross": null
-  },
-  {
-   "id": "401925392",
-   "home": "Chennaiyin FC",
-   "away": "Churchill Brothers",
-   "kickoff_ist": "10.12.2026 17:00",
-   "league": "2026-27 Indian Super League, Regular Season",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401925392",
    "cross": null
   },
   {

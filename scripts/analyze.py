@@ -129,6 +129,8 @@ def analyze_match(m, league_of):
     reasons.append(f"Veri derinliği: {min_n} maç (min takımda)")
 
     dt = datetime.fromisoformat(m["date"].replace("Z", "+00:00")).astimezone(IST)
+    today_ist = datetime.now(IST).date()
+    is_today = dt.date() == today_ist
 
     return {
         "id": m["id"],
@@ -136,6 +138,7 @@ def analyze_match(m, league_of):
         "away": hist["away"]["team"],
         "date_utc": m["date"],
         "kickoff_ist": dt.strftime("%d.%m.%Y %H:%M"),
+        "is_today": is_today,
         "league": LEAGUE_NAMES.get(league_of.get(m["id"], ""), league_of.get(m["id"], "")),
         "expected_total": round(lam, 1),
         "expected_range": f"{int(math.floor(lam))}-{int(math.ceil(lam))}",
@@ -223,22 +226,44 @@ def main():
                  if r["pick"] and r["confidence"] in ("Yüksek", "Orta")]
     confident.sort(key=lambda r: (r["confidence"] != "Yüksek", -r["pick_prob"]))
 
-    top3 = confident[:3]
+    # === GÜN FİLTRESİ: tahminler SADECE bugünün maçlarından ===
+    today_ist = datetime.now(IST).date()
+    today_all = [r for r in results if r.get("is_today")]           # bugünün analiz edilen maçları
+    today_eligible = [r for r in eligible if r.get("is_today")]
+    today_confident = [r for r in confident if r.get("is_today")]
+
+    top3 = today_confident[:3]
     best = top3[0] if top3 else None
+
+    # Günün taranan maç sayısı (ham veride bugünün tarihindeki tüm maçlar)
+    today_scanned = 0
+    for m in raw["matches"]:
+        try:
+            d = datetime.fromisoformat(m["date"].replace("Z", "+00:00")).astimezone(IST)
+            if d.date() == today_ist:
+                today_scanned += 1
+        except Exception:
+            pass
 
     out = {
         "generated_at": datetime.now(IST).isoformat(),
+        "today": today_ist.isoformat(),
         "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
         "counts": {
             "scanned": len(raw["matches"]),
+            "today_scanned": today_scanned,
             "analyzed": len(results),
             "eligible": len(eligible),
             "confident": len(confident),
             "skipped": len(skipped),
+            "today_analyzed": len(today_all),
+            "today_eligible": len(today_eligible),
+            "today_confident": len(today_confident),
         },
         "top3": top3,
         "best_pick": best,
         "all_eligible": sorted(eligible, key=lambda r: -(r["pick_prob"] or 0)),
+        "today_eligible": sorted(today_eligible, key=lambda r: -(r["pick_prob"] or 0)),
         "skipped": [{"name": r["match"]["name"], "reason": r["skip"]} for r in skipped],
         "limitations": [
             "Korner verileri ESPN açık API'sinden; bazı liglerde eksik kayıt olabilir (bu maçlar elendi).",
@@ -280,14 +305,18 @@ def main():
             json.dump(hist, f, ensure_ascii=False, indent=1)
         print(f"Geçmişe {len(fresh)} tahmin kaydedildi")
 
-    print(f"\nTaranan: {out['counts']['scanned']} | Analiz: {out['counts']['eligible']} | "
-          f"Güvenli: {out['counts']['confident']} | Ele: {out['counts']['skipped']}")
-    print("\n=== EN GÜVENİLİR 3 ===")
+    print(f"\nTüm günler: {out['counts']['scanned']} taranan | "
+          f"BUGÜN ({today_ist}): {today_scanned} maç tarandı → "
+          f"{out['counts']['today_analyzed']} analiz → "
+          f"{out['counts']['today_eligible']} uygun → "
+          f"{out['counts']['today_confident']} güvenli")
+    print(f"Elelenen: {out['counts']['skipped']}")
+    print("\n=== BUGÜNÜN EN GÜVENİLİR 3 MAÇI ===")
     for i, t in enumerate(top3, 1):
         print(f"{i}. {t['home']} - {t['away']} | {t['kickoff_ist']} | {t['league']}")
         print(f"   Tahmin: {t['pick']} ÜST | %{t['pick_prob']} | Beklenen: {t['expected_range']} | Güven: {t['confidence']}")
     if not top3:
-        print("BU MAÇI GEÇ – KORNER BAHİSİ İÇİN YETERLİ GÜVEN YOK (hiçbir maç eşik geçemedi)")
+        print("BUGÜN İÇİN YETERLİ GÜVEN YOK – bugünün maçlarında eşik geçen tahmin bulunamadı.")
 
 
 if __name__ == "__main__":

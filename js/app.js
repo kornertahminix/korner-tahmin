@@ -19,9 +19,22 @@ async function loadPredictions() {
     // istatistik: güvenli tahmin sayısı + model sayaçları
     stats.total = data.counts?.confident ?? predictions.length;
     stats.hit = null; // isabet sonradan işaretlenecek
-    document.getElementById("generated-at") &&
-      (document.getElementById("generated-at").textContent =
-        "Son analiz: " + new Date(data.generated_at).toLocaleString("tr-TR"));
+
+    // Tarama çubuğu (kaç maç tarandı)
+    const c = data.counts || {};
+    const setTxt = (id, v) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = v;
+    };
+    setTxt("scan-today-date", data.today
+      ? new Date(data.today + "T12:00:00").toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", year: "numeric" })
+      : "—");
+    setTxt("scan-today", c.today_scanned ?? "—");
+    setTxt("scan-analyzed", `${c.today_analyzed ?? "—"} / ${c.analyzed ?? "—"}`);
+    setTxt("scan-confident", `${c.today_confident ?? "—"} / ${c.confident ?? "—"}`);
+    setTxt("generated-at", data.generated_at
+      ? "Son analiz: " + new Date(data.generated_at).toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" })
+      : "");
   } catch (e) {
     console.warn("Tahmin verisi yüklenemedi:", e);
     predictions = [];

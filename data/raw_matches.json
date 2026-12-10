@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T10:44:13.120450+00:00",
+ "fetched_at": "2026-12-10T14:26:10.191685+00:00",
  "matches": [
   {
    "id": "401915511",
@@ -684,7 +684,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "JUV -380",
+     "details": "JUV -390",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -1120,7 +1120,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OLM +125",
+     "details": "OLM +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -1344,7 +1344,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OLY -195",
+     "details": "OLY -205",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2011,7 +2011,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MIL -110",
+     "details": "MIL -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2235,7 +2235,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BOU -350",
+     "details": "BOU -330",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -2441,7 +2441,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "B04 -240",
+     "details": "B04 -245",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -3331,7 +3331,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LYON +140",
+     "details": "LYON +135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3555,7 +3555,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SLZ +100",
+     "details": "SLZ -105",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -3961,7 +3961,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CRA +110",
+     "details": "CRA +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -4600,7 +4600,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "RSB -275",
+     "details": "RSB -290",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -4819,7 +4819,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CSKA -115",
+     "details": "CSKA -120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5452,7 +5452,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SCF -130",
+     "details": "SCF -155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5671,8 +5671,8 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SCB -130",
-     "overUnder": 2.5,
+     "details": "SCB -145",
+     "overUnder": 3.5,
      "provider": "DraftKings"
     }
    ],
@@ -5884,7 +5884,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TRAB -245",
+     "details": "TRAB -250",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -6103,7 +6103,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TWE +125",
+     "details": "TWE +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6322,7 +6322,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BHA -200",
+     "details": "BHA -190",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6541,7 +6541,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "EGN -130",
+     "details": "EGN -135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6754,7 +6754,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "GENT +105",
+     "details": "GENT +110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6967,7 +6967,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HAJ +150",
+     "details": "HAJ +155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7180,7 +7180,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HOM -215",
+     "details": "HOM -190",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7381,7 +7381,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MJA +140",
+     "details": "MJA +145",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7600,8 +7600,8 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AJA +105",
-     "overUnder": 2.5,
+     "details": "AJA +115",
+     "overUnder": 3.5,
      "provider": "DraftKings"
     }
    ],
@@ -8025,7 +8025,7 @@
    "id": "401900862",
    "name": "Al Riyadh at Abha",
    "date": "2026-12-10T12:30Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "21833",
@@ -8038,9 +8038,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ABH +140",
+     "details": "ABH +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ABH -0.5",
+     "overUnder": 0.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -8257,7 +8267,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ALF +140",
+     "details": "ALF +150",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -8682,7 +8692,7 @@
    "id": "401937009",
    "name": "Senegal U17 at Spain U17",
    "date": "2026-12-10T13:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "18767",
@@ -9121,7 +9131,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LEI -150",
+     "details": "LEI -165",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -9340,7 +9350,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "COL -320",
+     "details": "COL -330",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -9859,7 +9869,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SSJ +145",
+     "details": "SSJ +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -9960,7 +9970,7 @@
    "id": "401925393",
    "name": "Sporting Club Delhi at Kerala Blasters FC",
    "date": "2026-12-10T11:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "17997",
@@ -9970,174 +9980,33 @@
     "id": "131703",
     "name": "Sporting Club Delhi"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Kerala Blasters FC": 4,
+    "Sporting Club Delhi": 7
+   },
    "odds": [
     {
      "details": "KER -125",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Kerala Blasters FC",
-     "last5": [
-      {
-       "match": "Churchill Brothers at Kerala Blasters FC",
-       "date": "2026-12-06T11:30Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at Chennaiyin FC",
-       "date": "2026-10-31T11:30Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Mumbai City FC at Kerala Blasters FC",
-       "date": "2026-10-25T14:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at NorthEast United FC",
-       "date": "2026-10-18T14:00Z",
-       "for": 7,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Churchill Brothers at Kerala Blasters FC",
-       "date": "2026-12-06T11:30Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at Chennaiyin FC",
-       "date": "2026-10-31T11:30Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Mumbai City FC at Kerala Blasters FC",
-       "date": "2026-10-25T14:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at NorthEast United FC",
-       "date": "2026-10-18T14:00Z",
-       "for": 7,
-       "against": 9
-      },
-      {
-       "match": "Kerala Blasters FC at Inter Kashi",
-       "date": "2026-10-11T11:30Z",
-       "for": 2,
-       "against": 5
-      }
-     ]
     },
-    "away": {
-     "team": "Sporting Club Delhi",
-     "last5": [
-      {
-       "match": "Sporting Club Delhi at NorthEast United FC",
-       "date": "2026-11-24T14:00Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Sporting Club Delhi at East Bengal FC",
-       "date": "2026-11-20T11:30Z",
-       "for": 3,
-       "against": 9
-      },
-      {
-       "match": "Sporting Club Delhi at Inter Kashi",
-       "date": "2026-11-07T11:30Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Sporting Club Delhi at Mumbai City FC",
-       "date": "2026-11-01T11:30Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Sporting Club Delhi at FC GOA",
-       "date": "2026-10-28T14:00Z",
-       "for": 5,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Sporting Club Delhi at NorthEast United FC",
-       "date": "2026-11-24T14:00Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Sporting Club Delhi at East Bengal FC",
-       "date": "2026-11-20T11:30Z",
-       "for": 3,
-       "against": 9
-      },
-      {
-       "match": "Sporting Club Delhi at Inter Kashi",
-       "date": "2026-11-07T11:30Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Sporting Club Delhi at Mumbai City FC",
-       "date": "2026-11-01T11:30Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Sporting Club Delhi at FC GOA",
-       "date": "2026-10-28T14:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Sporting Club Delhi",
-       "date": "2026-10-16T14:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "Sporting Club Delhi at Bengaluru FC",
-       "date": "2026-10-10T11:30Z",
-       "for": 1,
-       "against": 7
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401925392",
    "name": "Churchill Brothers at Chennaiyin FC",
    "date": "2026-12-10T14:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "18000",
@@ -10150,9 +10019,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CFC -195",
+     "details": "CFC -230",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "CFC -600",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {

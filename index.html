@@ -52,7 +52,14 @@
   <section id="tahminler" class="section">
     <div class="container">
       <h2 class="section__title">Günün Tahminleri</h2>
-      <p class="section__desc">Yalnızca istatistiksel olarak güvenli toplam korner ÜST seçenekleri. <span id="generated-at"></span></p>
+      <p class="section__desc">Yalnızca <strong>bugün oynanan</strong> maçlardan, istatistiksel olarak en güvenli 3 korner ÜST seçeneği.</p>
+      <div class="scan-bar" id="scan-bar">
+        <span class="scan-item">📅 <strong id="scan-today-date">—</strong></span>
+        <span class="scan-item">🔍 Bugün taranan: <strong id="scan-today">—</strong> maç</span>
+        <span class="scan-item">📊 Analiz: <strong id="scan-analyzed">—</strong></span>
+        <span class="scan-item">✅ Güvenli: <strong id="scan-confident">—</strong></span>
+        <span class="scan-item" id="generated-at"></span>
+      </div>
       <p class="cross-summary" id="cross-summary">Çapraz kontrol: VectaScore verisi yükleniyor…</p>
       <div class="predictions" id="predictions-list">
         <!-- JS ile doldurulacak -->

@@ -109,7 +109,7 @@ def main():
     print(f"Çapraz kontrol: {out['matched']} eşleşme | "
           f"✅ Çifte onaylı: {len(double)} | VectaScore havuzu: {out['vectascore_count']}")
     for d in double:
-        print(f"  ✅ {d['home']} - {d['away']}: biz {d['our_pick']}Ü %d{d['our_prob']}, "
+        print(f"  ✅ {d['home']} - {d['away']}: biz {d['our_pick']}Ü %{d['our_prob']}, "
               f"VS {d['cross']['vs_pick']} %{d['cross']['vs_prob']}")
 
 
