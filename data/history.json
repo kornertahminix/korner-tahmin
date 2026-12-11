@@ -95,6 +95,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401915630"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-11T13:48:02.627907+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401875484",
+     "home": "Heracles Almelo",
+     "away": "FC Volendam",
+     "kickoff_ist": "11.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 11.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "13-14",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875484"
+    },
+    {
+     "id": "401876070",
+     "home": "Roda JC Kerkrade",
+     "away": "FC Den Bosch",
+     "kickoff_ist": "11.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876070"
+    },
+    {
+     "id": "401874775",
+     "home": "Udinese",
+     "away": "Frosinone",
+     "kickoff_ist": "11.12.2026 22:45",
+     "league": "Serie A (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
+    }
+   ]
   }
  ],
  "results": [
@@ -111,13 +153,58 @@
    "won": false,
    "checked_at": "2026-12-03T23:40:00+03:00",
    "score": "3-1"
+  },
+  {
+   "id": "401937034",
+   "home": "France U17",
+   "away": "Italy U17",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "France U17": 6,
+    "Italy U17": 4
+   },
+   "total": 10,
+   "won": true,
+   "score": "0-3",
+   "checked_at": "2026-12-11T13:48:02.916228+03:00"
+  },
+  {
+   "id": "401915511",
+   "home": "Anderlecht",
+   "away": "TSG Hoffenheim",
+   "pick": 9.5,
+   "pick_prob": 65,
+   "final_corners": {
+    "Anderlecht": 5,
+    "TSG Hoffenheim": 7
+   },
+   "total": 12,
+   "won": true,
+   "score": "1-4",
+   "checked_at": "2026-12-11T13:48:03.179457+03:00"
+  },
+  {
+   "id": "401915630",
+   "home": "Sint-Truidense",
+   "away": "Ajax Amsterdam",
+   "pick": 9.5,
+   "pick_prob": 64,
+   "final_corners": {
+    "Sint-Truidense": 2,
+    "Ajax Amsterdam": 2
+   },
+   "total": 4,
+   "won": false,
+   "score": "2-0",
+   "checked_at": "2026-12-11T13:48:03.358007+03:00"
   }
  ],
  "stats": {
-  "total": 1,
-  "won": 0,
-  "lost": 1,
-  "rate": 0,
-  "updated_at": "2026-12-04T00:02:58.612068+03:00"
+  "total": 4,
+  "won": 2,
+  "lost": 2,
+  "rate": 50,
+  "updated_at": "2026-12-11T13:48:03.945608+03:00"
  }
 }
