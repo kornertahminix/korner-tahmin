@@ -137,6 +137,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401874775"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-12T01:00:06.404623+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401899493",
+     "home": "Pisa",
+     "away": "Ascoli",
+     "kickoff_ist": "12.12.2026 17:00",
+     "league": "Serie B (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401899493"
+    },
+    {
+     "id": "401880067",
+     "home": "Mansfield Town",
+     "away": "Wycombe Wanderers",
+     "kickoff_ist": "12.12.2026 18:00",
+     "league": "League One (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880067"
+    },
+    {
+     "id": "401880066",
+     "home": "Milton Keynes Dons",
+     "away": "Cambridge United",
+     "kickoff_ist": "12.12.2026 18:00",
+     "league": "League One (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880066"
+    }
+   ]
   }
  ],
  "results": [
@@ -198,13 +240,58 @@
    "won": false,
    "score": "2-0",
    "checked_at": "2026-12-11T13:48:03.358007+03:00"
+  },
+  {
+   "id": "401875484",
+   "home": "Heracles Almelo",
+   "away": "FC Volendam",
+   "pick": 11.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Heracles Almelo": 6,
+    "FC Volendam": 4
+   },
+   "total": 10,
+   "won": false,
+   "score": "4-0",
+   "checked_at": "2026-12-12T01:00:06.674069+03:00"
+  },
+  {
+   "id": "401876070",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Den Bosch",
+   "pick": 10.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Roda JC Kerkrade": 1,
+    "FC Den Bosch": 6
+   },
+   "total": 7,
+   "won": false,
+   "score": "3-0",
+   "checked_at": "2026-12-12T01:00:06.946295+03:00"
+  },
+  {
+   "id": "401874775",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Udinese": 6,
+    "Frosinone": 6
+   },
+   "total": 12,
+   "won": true,
+   "score": "2-3",
+   "checked_at": "2026-12-12T01:00:07.187905+03:00"
   }
  ],
  "stats": {
-  "total": 4,
-  "won": 2,
-  "lost": 2,
-  "rate": 50,
-  "updated_at": "2026-12-11T13:48:03.945608+03:00"
+  "total": 7,
+  "won": 3,
+  "lost": 4,
+  "rate": 43,
+  "updated_at": "2026-12-12T01:00:07.984328+03:00"
  }
 }
