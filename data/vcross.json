@@ -1,19 +1,43 @@
 {
- "generated_at": "2026-12-12T01:00:08.586942+03:00",
+ "generated_at": "2026-12-12T13:27:54.734798+03:00",
  "vectascore_count": 79,
- "matched": 0,
- "double_approved": 0,
+ "matched": 1,
+ "double_approved": 1,
  "matches": [
   {
-   "id": "401880068",
-   "home": "Luton Town",
-   "away": "Wigan Athletic",
-   "kickoff_ist": "12.12.2026 18:00",
-   "league": "League One (İngiltere)",
+   "id": "401882771",
+   "home": "Levante",
+   "away": "Alavés",
+   "kickoff_ist": "12.12.2026 16:00",
+   "league": "La Liga (İspanya)",
    "our_pick": 8.5,
    "our_prob": 71,
    "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880068",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882771",
+   "cross": null
+  },
+  {
+   "id": "401880089",
+   "home": "Wolverhampton Wanderers",
+   "away": "Millwall",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 71,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880089",
+   "cross": null
+  },
+  {
+   "id": "401885027",
+   "home": "Dynamo Dresden",
+   "away": "Energie Cottbus",
+   "kickoff_ist": "12.12.2026 22:30",
+   "league": "2. Bundesliga (Almanya)",
+   "our_pick": 9.5,
+   "our_prob": 71,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885027",
    "cross": null
   },
   {
@@ -29,6 +53,18 @@
    "cross": null
   },
   {
+   "id": "401880068",
+   "home": "Luton Town",
+   "away": "Wigan Athletic",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "League One (İngiltere)",
+   "our_pick": 8.5,
+   "our_prob": 71,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880068",
+   "cross": null
+  },
+  {
    "id": "401843507",
    "home": "Bodo/Glimt",
    "away": "Sarpsborg FK",
@@ -41,27 +77,15 @@
    "cross": null
   },
   {
-   "id": "401877519",
-   "home": "Shimizu S-Pulse",
-   "away": "Vissel Kobe",
-   "kickoff_ist": "12.12.2026 08:00",
-   "league": "J1 Lig (Japonya)",
+   "id": "401880100",
+   "home": "Blackburn Rovers",
+   "away": "Derby County",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
    "our_pick": 8.5,
    "our_prob": 70,
    "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877519",
-   "cross": null
-  },
-  {
-   "id": "401877507",
-   "home": "Yokohama F. Marinos",
-   "away": "V-Varen Nagasaki",
-   "kickoff_ist": "13.12.2026 07:00",
-   "league": "J1 Lig (Japonya)",
-   "our_pick": 8.5,
-   "our_prob": 70,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877507",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880100",
    "cross": null
   },
   {
@@ -77,6 +101,42 @@
    "cross": null
   },
   {
+   "id": "401900861",
+   "home": "Al Ettifaq",
+   "away": "Al Hazem",
+   "kickoff_ist": "12.12.2026 17:25",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 8.5,
+   "our_prob": 70,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900861",
+   "cross": null
+  },
+  {
+   "id": "401878923",
+   "home": "KV Kortrijk",
+   "away": "Lommel SK",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Pro League (Belçika)",
+   "our_pick": 8.5,
+   "our_prob": 70,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878923",
+   "cross": null
+  },
+  {
+   "id": "401877507",
+   "home": "Yokohama F. Marinos",
+   "away": "V-Varen Nagasaki",
+   "kickoff_ist": "13.12.2026 07:00",
+   "league": "J1 Lig (Japonya)",
+   "our_pick": 8.5,
+   "our_prob": 70,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401877507",
+   "cross": null
+  },
+  {
    "id": "401878743",
    "home": "Liverpool",
    "away": "Leeds United",
@@ -86,6 +146,42 @@
    "our_prob": 69,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401878743",
+   "cross": null
+  },
+  {
+   "id": "401876371",
+   "home": "Nice",
+   "away": "Lens",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Ligue 1 (Fransa)",
+   "our_pick": 8.5,
+   "our_prob": 69,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876371",
+   "cross": null
+  },
+  {
+   "id": "401880094",
+   "home": "Preston North End",
+   "away": "Middlesbrough",
+   "kickoff_ist": "12.12.2026 15:30",
+   "league": "Championship (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 69,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880094",
+   "cross": null
+  },
+  {
+   "id": "401899492",
+   "home": "Sampdoria",
+   "away": "Vicenza",
+   "kickoff_ist": "12.12.2026 21:30",
+   "league": "Serie B (İtalya)",
+   "our_pick": 8.5,
+   "our_prob": 69,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401899492",
    "cross": null
   },
   {
@@ -113,18 +209,6 @@
    "cross": null
   },
   {
-   "id": "401899492",
-   "home": "Sampdoria",
-   "away": "Vicenza",
-   "kickoff_ist": "12.12.2026 21:30",
-   "league": "Serie B (İtalya)",
-   "our_pick": 8.5,
-   "our_prob": 69,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401899492",
-   "cross": null
-  },
-  {
    "id": "401938808",
    "home": "Rosario Central",
    "away": "River Plate",
@@ -146,6 +230,54 @@
    "our_prob": 69,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401843510",
+   "cross": null
+  },
+  {
+   "id": "401884701",
+   "home": "SC Paderborn 07",
+   "away": "SV Elversberg",
+   "kickoff_ist": "12.12.2026 17:30",
+   "league": "Bundesliga (Almanya)",
+   "our_pick": 9.5,
+   "our_prob": 68,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884701",
+   "cross": null
+  },
+  {
+   "id": "401874982",
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "Serie A (İtalya)",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874982",
+   "cross": null
+  },
+  {
+   "id": "401882429",
+   "home": "Valencia",
+   "away": "Barcelona",
+   "kickoff_ist": "12.12.2026 18:30",
+   "league": "2026-27 Spanish Liga F",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882429",
+   "cross": null
+  },
+  {
+   "id": "401878921",
+   "home": "Waasland-Beveren",
+   "away": "Cercle Brugge KSV",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Pro League (Belçika)",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878921",
    "cross": null
   },
   {
@@ -173,18 +305,6 @@
    "cross": null
   },
   {
-   "id": "401875515",
-   "home": "PEC Zwolle",
-   "away": "Excelsior",
-   "kickoff_ist": "12.12.2026 23:00",
-   "league": "Eredivisie (Hollanda)",
-   "our_pick": 9.5,
-   "our_prob": 67,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875515",
-   "cross": null
-  },
-  {
    "id": "401938766",
    "home": "New England Revolution",
    "away": "Charlotte FC",
@@ -197,6 +317,90 @@
    "cross": null
   },
   {
+   "id": "401875515",
+   "home": "PEC Zwolle",
+   "away": "Excelsior",
+   "kickoff_ist": "12.12.2026 23:00",
+   "league": "Eredivisie (Hollanda)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875515",
+   "cross": null
+  },
+  {
+   "id": "401888227",
+   "home": "Eyupspor",
+   "away": "Galatasaray",
+   "kickoff_ist": "12.12.2026 19:00",
+   "league": "Süper Lig (Türkiye)",
+   "our_pick": 8.5,
+   "our_prob": 67,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888227",
+   "cross": null
+  },
+  {
+   "id": "401878920",
+   "home": "Zulte-Waregem",
+   "away": "Standard Liege",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Pro League (Belçika)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878920",
+   "cross": null
+  },
+  {
+   "id": "401885029",
+   "home": "Hertha Berlin",
+   "away": "SV Darmstadt 98",
+   "kickoff_ist": "12.12.2026 15:00",
+   "league": "2. Bundesliga (Almanya)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885029",
+   "cross": null
+  },
+  {
+   "id": "401874821",
+   "home": "Como",
+   "away": "Bologna",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Serie A (İtalya)",
+   "our_pick": 8.5,
+   "our_prob": 66,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874821",
+   "cross": null
+  },
+  {
+   "id": "401880097",
+   "home": "Charlton Athletic",
+   "away": "Swansea City",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 66,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880097",
+   "cross": null
+  },
+  {
+   "id": "401876670",
+   "home": "Metz",
+   "away": "Stade de Reims",
+   "kickoff_ist": "12.12.2026 22:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": 8.5,
+   "our_prob": 66,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876670",
+   "cross": null
+  },
+  {
    "id": "401880706",
    "home": "Bradford City",
    "away": "AFC Wimbledon",
@@ -206,6 +410,107 @@
    "our_prob": 66,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880706",
+   "cross": null
+  },
+  {
+   "id": "401882775",
+   "home": "Real Betis",
+   "away": "Racing Santander",
+   "kickoff_ist": "12.12.2026 23:00",
+   "league": "La Liga (İspanya)",
+   "our_pick": 10.5,
+   "our_prob": 65,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882775",
+   "cross": null
+  },
+  {
+   "id": "401874820",
+   "home": "Cagliari",
+   "away": "Venezia",
+   "kickoff_ist": "12.12.2026 17:00",
+   "league": "Serie A (İtalya)",
+   "our_pick": 8.5,
+   "our_prob": 65,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401874820",
+   "cross": null
+  },
+  {
+   "id": "401875516",
+   "home": "FC Utrecht",
+   "away": "Fortuna Sittard",
+   "kickoff_ist": "12.12.2026 18:30",
+   "league": "Eredivisie (Hollanda)",
+   "our_pick": 9.5,
+   "our_prob": 65,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875516",
+   "cross": null
+  },
+  {
+   "id": "401880093",
+   "home": "Queens Park Rangers",
+   "away": "Watford",
+   "kickoff_ist": "12.12.2026 15:30",
+   "league": "Championship (İngiltere)",
+   "our_pick": 8.5,
+   "our_prob": 65,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880093",
+   "cross": null
+  },
+  {
+   "id": "401932060",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "kickoff_ist": "13.12.2026 04:00",
+   "league": "2026-27 Mexican Liga BBVA MX Femenil, Apertura - Semifinals",
+   "our_pick": 9.5,
+   "our_prob": 65,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401932060",
+   "cross": {
+    "vs_pick": "Over 8.5 corners",
+    "vs_prob": 69,
+    "agrees": true,
+    "double_approved": true
+   }
+  },
+  {
+   "id": "401931575",
+   "home": "Palmeiras",
+   "away": "Mamelodi Sundowns",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026 FIFA Intercontinental Cup, Playoff",
+   "our_pick": 9.5,
+   "our_prob": 65,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401931575",
+   "cross": null
+  },
+  {
+   "id": "401878922",
+   "home": "RAAL La Louvière",
+   "away": "Antwerp",
+   "kickoff_ist": "12.12.2026 20:15",
+   "league": "Pro League (Belçika)",
+   "our_pick": 8.5,
+   "our_prob": 65,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878922",
+   "cross": null
+  },
+  {
+   "id": "401896710",
+   "home": "Levadiakos",
+   "away": "Asteras Tripoli",
+   "kickoff_ist": "12.12.2026 19:30",
+   "league": "Super League (Yunanistan)",
+   "our_pick": 8.5,
+   "our_prob": 65,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896710",
    "cross": null
   },
   {
@@ -233,39 +538,15 @@
    "cross": null
   },
   {
-   "id": "401875516",
-   "home": "FC Utrecht",
-   "away": "Fortuna Sittard",
-   "kickoff_ist": "12.12.2026 18:30",
-   "league": "Eredivisie (Hollanda)",
+   "id": "401882767",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "kickoff_ist": "12.12.2026 18:15",
+   "league": "La Liga (İspanya)",
    "our_pick": 9.5,
-   "our_prob": 65,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875516",
-   "cross": null
-  },
-  {
-   "id": "401896710",
-   "home": "Levadiakos",
-   "away": "Asteras Tripoli",
-   "kickoff_ist": "12.12.2026 19:30",
-   "league": "Super League (Yunanistan)",
-   "our_pick": 8.5,
-   "our_prob": 65,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401896710",
-   "cross": null
-  },
-  {
-   "id": "401877496",
-   "home": "Gamba Osaka",
-   "away": "Tokyo Verdy 1969",
-   "kickoff_ist": "12.12.2026 10:00",
-   "league": "J1 Lig (Japonya)",
-   "our_pick": 8.5,
-   "our_prob": 65,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877496",
+   "our_prob": 64,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882767",
    "cross": null
   },
   {
@@ -281,6 +562,30 @@
    "cross": null
   },
   {
+   "id": "401884708",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Union Berlin",
+   "kickoff_ist": "12.12.2026 17:30",
+   "league": "Bundesliga (Almanya)",
+   "our_pick": 9.5,
+   "our_prob": 64,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884708",
+   "cross": null
+  },
+  {
+   "id": "401880091",
+   "home": "Stoke City",
+   "away": "West Bromwich Albion",
+   "kickoff_ist": "12.12.2026 15:30",
+   "league": "Championship (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 64,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880091",
+   "cross": null
+  },
+  {
    "id": "401878312",
    "home": "Falkirk",
    "away": "Aberdeen",
@@ -290,6 +595,18 @@
    "our_prob": 64,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401878312",
+   "cross": null
+  },
+  {
+   "id": "401876666",
+   "home": "Red Star FC 93",
+   "away": "Grenoble",
+   "kickoff_ist": "12.12.2026 16:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876666",
    "cross": null
   },
   {
@@ -317,15 +634,39 @@
    "cross": null
   },
   {
-   "id": "401932076",
-   "home": "Pumas UNAM",
-   "away": "América",
-   "kickoff_ist": "12.12.2026 04:00",
-   "league": "2026-27 Mexican Liga BBVA MX Femenil, Apertura - Semifinals",
+   "id": "401884703",
+   "home": "FC Cologne",
+   "away": "RB Leipzig",
+   "kickoff_ist": "12.12.2026 17:30",
+   "league": "Bundesliga (Almanya)",
+   "our_pick": 9.5,
+   "our_prob": 63,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884703",
+   "cross": null
+  },
+  {
+   "id": "401875513",
+   "home": "Heerenveen",
+   "away": "Go Ahead Eagles",
+   "kickoff_ist": "12.12.2026 20:45",
+   "league": "Eredivisie (Hollanda)",
+   "our_pick": 9.5,
+   "our_prob": 63,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401875513",
+   "cross": null
+  },
+  {
+   "id": "401882436",
+   "home": "Alavés",
+   "away": "Real Madrid",
+   "kickoff_ist": "12.12.2026 22:30",
+   "league": "2026-27 Spanish Liga F",
    "our_pick": 8.5,
    "our_prob": 63,
    "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401932076",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882436",
    "cross": null
   },
   {
@@ -353,18 +694,6 @@
    "cross": null
   },
   {
-   "id": "401875513",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "kickoff_ist": "12.12.2026 20:45",
-   "league": "Eredivisie (Hollanda)",
-   "our_pick": 9.5,
-   "our_prob": 63,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875513",
-   "cross": null
-  },
-  {
    "id": "401843512",
    "home": "Sandefjord",
    "away": "Vålerenga",
@@ -389,6 +718,30 @@
    "cross": null
   },
   {
+   "id": "401880098",
+   "home": "Cardiff City",
+   "away": "Southampton",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
+   "our_pick": 11.5,
+   "our_prob": 62,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880098",
+   "cross": null
+  },
+  {
+   "id": "401882288",
+   "home": "Real Oviedo",
+   "away": "Real Sociedad II",
+   "kickoff_ist": "12.12.2026 20:30",
+   "league": "La Liga 2 (İspanya)",
+   "our_pick": 9.5,
+   "our_prob": 62,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882288",
+   "cross": null
+  },
+  {
    "id": "401899495",
    "home": "Mantova",
    "away": "Benevento",
@@ -401,15 +754,39 @@
    "cross": null
   },
   {
-   "id": "401880063",
-   "home": "Peterborough United",
-   "away": "Barnsley",
+   "id": "401884705",
+   "home": "Borussia Mönchengladbach",
+   "away": "Eintracht Frankfurt",
+   "kickoff_ist": "12.12.2026 20:30",
+   "league": "Bundesliga (Almanya)",
+   "our_pick": 10.5,
+   "our_prob": 61,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884705",
+   "cross": null
+  },
+  {
+   "id": "401880092",
+   "home": "Sheffield United",
+   "away": "Burnley",
    "kickoff_ist": "12.12.2026 18:00",
-   "league": "League One (İngiltere)",
+   "league": "Championship (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880092",
+   "cross": null
+  },
+  {
+   "id": "401938605",
+   "home": "Lexington SC",
+   "away": "Sporting Jax",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026 USL Super League, Final",
    "our_pick": 8.5,
    "our_prob": 61,
    "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880063",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401938605",
    "cross": null
   },
   {
@@ -425,6 +802,54 @@
    "cross": null
   },
   {
+   "id": "401900858",
+   "home": "Al Nassr",
+   "away": "Al Shabab",
+   "kickoff_ist": "12.12.2026 19:00",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900858",
+   "cross": null
+  },
+  {
+   "id": "401885373",
+   "home": "Estoril",
+   "away": "Santa Clara",
+   "kickoff_ist": "12.12.2026 18:30",
+   "league": "Primeira Liga (Portekiz)",
+   "our_pick": 8.5,
+   "our_prob": 61,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885373",
+   "cross": null
+  },
+  {
+   "id": "401885026",
+   "home": "Holstein Kiel",
+   "away": "Hannover 96",
+   "kickoff_ist": "12.12.2026 15:00",
+   "league": "2. Bundesliga (Almanya)",
+   "our_pick": 10.5,
+   "our_prob": 61,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885026",
+   "cross": null
+  },
+  {
+   "id": "401880063",
+   "home": "Peterborough United",
+   "away": "Barnsley",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "League One (İngiltere)",
+   "our_pick": 8.5,
+   "our_prob": 61,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880063",
+   "cross": null
+  },
+  {
    "id": "401843511",
    "home": "Rosenborg",
    "away": "KFUM Oslo",
@@ -437,6 +862,30 @@
    "cross": null
   },
   {
+   "id": "401902848",
+   "home": "Chelsea",
+   "away": "London City Lionesses",
+   "kickoff_ist": "12.12.2026 15:45",
+   "league": "2026-27 English Women's Super League",
+   "our_pick": 9.5,
+   "our_prob": 60,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401902848",
+   "cross": null
+  },
+  {
+   "id": "401880090",
+   "home": "West Ham United",
+   "away": "Bristol City",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
+   "our_pick": 10.5,
+   "our_prob": 60,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880090",
+   "cross": null
+  },
+  {
    "id": "401880705",
    "home": "Burton Albion",
    "away": "Reading",
@@ -446,42 +895,6 @@
    "our_prob": 60,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880705",
-   "cross": null
-  },
-  {
-   "id": "401892126",
-   "home": "Auckland FC",
-   "away": "Sydney FC",
-   "kickoff_ist": "12.12.2026 07:00",
-   "league": "2026-27 Australian A-League Men, Regular Season",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401892126",
-   "cross": null
-  },
-  {
-   "id": "401938065",
-   "home": "The Strongest",
-   "away": "Guabirá",
-   "kickoff_ist": "12.12.2026 01:30",
-   "league": "2026 Bolivian Liga Profesional",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401938065",
-   "cross": null
-  },
-  {
-   "id": "401938063",
-   "home": "Oriente Petrolero",
-   "away": "Real Oruro",
-   "kickoff_ist": "12.12.2026 03:30",
-   "league": "2026 Bolivian Liga Profesional",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401938063",
    "cross": null
   },
   {
@@ -521,6 +934,270 @@
    "cross": null
   },
   {
+   "id": "401882770",
+   "home": "Málaga",
+   "away": "Barcelona",
+   "kickoff_ist": "12.12.2026 20:30",
+   "league": "La Liga (İspanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882770",
+   "cross": null
+  },
+  {
+   "id": "401884709",
+   "home": "Borussia Dortmund",
+   "away": "FC Augsburg",
+   "kickoff_ist": "12.12.2026 17:30",
+   "league": "Bundesliga (Almanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401884709",
+   "cross": null
+  },
+  {
+   "id": "401876370",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "kickoff_ist": "12.12.2026 19:15",
+   "league": "Ligue 1 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876370",
+   "cross": null
+  },
+  {
+   "id": "401876376",
+   "home": "Angers",
+   "away": "Strasbourg",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Ligue 1 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876376",
+   "cross": null
+  },
+  {
+   "id": "401876374",
+   "home": "Brest",
+   "away": "Troyes",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Ligue 1 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876374",
+   "cross": null
+  },
+  {
+   "id": "401876373",
+   "home": "Le Havre AC",
+   "away": "Le Mans",
+   "kickoff_ist": "12.12.2026 22:45",
+   "league": "Ligue 1 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876373",
+   "cross": null
+  },
+  {
+   "id": "401880095",
+   "home": "Portsmouth",
+   "away": "Birmingham City",
+   "kickoff_ist": "12.12.2026 18:00",
+   "league": "Championship (İngiltere)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880095",
+   "cross": null
+  },
+  {
+   "id": "401882431",
+   "home": "Madrid CFF",
+   "away": "FC Badalona",
+   "kickoff_ist": "12.12.2026 17:30",
+   "league": "2026-27 Spanish Liga F",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882431",
+   "cross": null
+  },
+  {
+   "id": "401885640",
+   "home": "FC Fleury 91",
+   "away": "Le Havre AC",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026-27 French Première Ligue, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885640",
+   "cross": null
+  },
+  {
+   "id": "401885598",
+   "home": "Montpellier",
+   "away": "Strasbourg",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026-27 French Première Ligue, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885598",
+   "cross": null
+  },
+  {
+   "id": "401888024",
+   "home": "Saint-Malo",
+   "away": "Lens",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026-27 French Première Ligue, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888024",
+   "cross": null
+  },
+  {
+   "id": "401885691",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "kickoff_ist": "12.12.2026 20:00",
+   "league": "2026-27 French Première Ligue, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885691",
+   "cross": null
+  },
+  {
+   "id": "401885599",
+   "home": "Nantes",
+   "away": "OL Lyonnes",
+   "kickoff_ist": "12.12.2026 23:00",
+   "league": "2026-27 French Première Ligue, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885599",
+   "cross": null
+  },
+  {
+   "id": "401900855",
+   "home": "Neom SC",
+   "away": "Al Taawoun",
+   "kickoff_ist": "12.12.2026 15:40",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900855",
+   "cross": null
+  },
+  {
+   "id": "401885371",
+   "home": "Maritimo",
+   "away": "Rio Ave",
+   "kickoff_ist": "12.12.2026 21:00",
+   "league": "Primeira Liga (Portekiz)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885371",
+   "cross": null
+  },
+  {
+   "id": "401885372",
+   "home": "Gil Vicente",
+   "away": "Sporting CP",
+   "kickoff_ist": "12.12.2026 23:30",
+   "league": "Primeira Liga (Portekiz)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885372",
+   "cross": null
+  },
+  {
+   "id": "401888221",
+   "home": "Erzurum BB",
+   "away": "Kasimpasa",
+   "kickoff_ist": "12.12.2026 13:30",
+   "league": "Süper Lig (Türkiye)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888221",
+   "cross": null
+  },
+  {
+   "id": "401888226",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "kickoff_ist": "12.12.2026 16:00",
+   "league": "Süper Lig (Türkiye)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888226",
+   "cross": null
+  },
+  {
+   "id": "401883089",
+   "home": "Leganés",
+   "away": "Ceuta",
+   "kickoff_ist": "12.12.2026 16:00",
+   "league": "La Liga 2 (İspanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883089",
+   "cross": null
+  },
+  {
+   "id": "401883093",
+   "home": "Cádiz",
+   "away": "CD Sabadell",
+   "kickoff_ist": "12.12.2026 18:15",
+   "league": "La Liga 2 (İspanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883093",
+   "cross": null
+  },
+  {
+   "id": "401883301",
+   "home": "Las Palmas",
+   "away": "RC Celta Fortuna",
+   "kickoff_ist": "12.12.2026 23:00",
+   "league": "La Liga 2 (İspanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883301",
+   "cross": null
+  },
+  {
+   "id": "401885023",
+   "home": "TSV Eintracht Braunschweig",
+   "away": "Karlsruher SC",
+   "kickoff_ist": "12.12.2026 15:00",
+   "league": "2. Bundesliga (Almanya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885023",
+   "cross": null
+  },
+  {
    "id": "401899496",
    "home": "Juve Stabia",
    "away": "Padova",
@@ -542,6 +1219,18 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401899498",
+   "cross": null
+  },
+  {
+   "id": "401876667",
+   "home": "Pau",
+   "away": "Saint-Étienne",
+   "kickoff_ist": "12.12.2026 16:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876667",
    "cross": null
   },
   {
@@ -578,18 +1267,6 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401938872",
-   "cross": null
-  },
-  {
-   "id": "401877495",
-   "home": "Cerezo Osaka",
-   "away": "Machida Zelvia",
-   "kickoff_ist": "12.12.2026 08:00",
-   "league": "J1 Lig (Japonya)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401877495",
    "cross": null
   }
  ]

@@ -179,6 +179,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880066"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-12T13:27:52.512203+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401880089",
+     "home": "Wolverhampton Wanderers",
+     "away": "Millwall",
+     "kickoff_ist": "12.12.2026 18:00",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880089"
+    },
+    {
+     "id": "401885027",
+     "home": "Dynamo Dresden",
+     "away": "Energie Cottbus",
+     "kickoff_ist": "12.12.2026 22:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885027"
+    }
+   ]
   }
  ],
  "results": [
@@ -292,6 +322,6 @@
   "won": 3,
   "lost": 4,
   "rate": 43,
-  "updated_at": "2026-12-12T01:00:07.984328+03:00"
+  "updated_at": "2026-12-12T13:27:54.179305+03:00"
  }
 }
