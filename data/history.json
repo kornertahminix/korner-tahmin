@@ -209,6 +209,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401885027"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-13T00:58:21.222951+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401932060",
+     "home": "Monterrey",
+     "away": "Guadalajara",
+     "kickoff_ist": "13.12.2026 04:00",
+     "league": "2026-27 Mexican Liga BBVA MX Femenil, Apertura - Semifinals",
+     "pick": 9.5,
+     "pick_prob": 65,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932060"
+    },
+    {
+     "id": "401843509",
+     "home": "Fredrikstad",
+     "away": "Molde",
+     "kickoff_ist": "13.12.2026 19:00",
+     "league": "Eliteserien (Norveç)",
+     "pick": 10.5,
+     "pick_prob": 64,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401843509"
+    },
+    {
+     "id": "401843512",
+     "home": "Sandefjord",
+     "away": "Vålerenga",
+     "kickoff_ist": "13.12.2026 19:00",
+     "league": "Eliteserien (Norveç)",
+     "pick": 10.5,
+     "pick_prob": 63,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401843512"
+    }
+   ]
   }
  ],
  "results": [
@@ -315,13 +357,88 @@
    "won": true,
    "score": "2-3",
    "checked_at": "2026-12-12T01:00:07.187905+03:00"
+  },
+  {
+   "id": "401899493",
+   "home": "Pisa",
+   "away": "Ascoli",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Pisa": 9,
+    "Ascoli": 3
+   },
+   "total": 12,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-13T00:58:22.177333+03:00"
+  },
+  {
+   "id": "401880067",
+   "home": "Mansfield Town",
+   "away": "Wycombe Wanderers",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Mansfield Town": 4,
+    "Wycombe Wanderers": 3
+   },
+   "total": 7,
+   "won": false,
+   "score": "0-1",
+   "checked_at": "2026-12-13T00:58:22.469870+03:00"
+  },
+  {
+   "id": "401880066",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge United",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Milton Keynes Dons": 1,
+    "Cambridge United": 7
+   },
+   "total": 8,
+   "won": false,
+   "score": "4-1",
+   "checked_at": "2026-12-13T00:58:22.956029+03:00"
+  },
+  {
+   "id": "401880089",
+   "home": "Wolverhampton Wanderers",
+   "away": "Millwall",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Wolverhampton Wanderers": 6,
+    "Millwall": 4
+   },
+   "total": 10,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-13T00:58:23.359191+03:00"
+  },
+  {
+   "id": "401885027",
+   "home": "Dynamo Dresden",
+   "away": "Energie Cottbus",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Dynamo Dresden": 2,
+    "Energie Cottbus": 1
+   },
+   "total": 3,
+   "won": false,
+   "score": "3-0",
+   "checked_at": "2026-12-13T00:58:23.946841+03:00"
   }
  ],
  "stats": {
-  "total": 7,
-  "won": 3,
-  "lost": 4,
-  "rate": 43,
-  "updated_at": "2026-12-12T13:27:54.179305+03:00"
+  "total": 12,
+  "won": 5,
+  "lost": 7,
+  "rate": 42,
+  "updated_at": "2026-12-13T00:58:24.225262+03:00"
  }
 }
