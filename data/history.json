@@ -251,6 +251,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401843512"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-13T13:27:21.776309+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401882774",
+     "home": "Deportivo",
+     "away": "Athletic Club",
+     "kickoff_ist": "13.12.2026 18:15",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882774"
+    },
+    {
+     "id": "401885021",
+     "home": "VfL Osnabruck",
+     "away": "St. Pauli",
+     "kickoff_ist": "13.12.2026 15:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885021"
+    },
+    {
+     "id": "401885022",
+     "home": "SpVgg Greuther Fürth",
+     "away": "VfL Wolfsburg",
+     "kickoff_ist": "13.12.2026 15:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 10.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885022"
+    }
+   ]
   }
  ],
  "results": [
@@ -432,13 +474,28 @@
    "won": false,
    "score": "3-0",
    "checked_at": "2026-12-13T00:58:23.946841+03:00"
+  },
+  {
+   "id": "401932060",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "pick": 9.5,
+   "pick_prob": 65,
+   "final_corners": {
+    "Monterrey": 6,
+    "Guadalajara": 4
+   },
+   "total": 10,
+   "won": true,
+   "score": "1-0",
+   "checked_at": "2026-12-13T13:27:21.872908+03:00"
   }
  ],
  "stats": {
-  "total": 12,
-  "won": 5,
+  "total": 13,
+  "won": 6,
   "lost": 7,
-  "rate": 42,
-  "updated_at": "2026-12-13T00:58:24.225262+03:00"
+  "rate": 46,
+  "updated_at": "2026-12-13T13:27:22.025513+03:00"
  }
 }
