@@ -293,6 +293,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401885022"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-14T00:52:15.978181+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401876665",
+     "home": "Sochaux",
+     "away": "Montpellier",
+     "kickoff_ist": "14.12.2026 22:45",
+     "league": "Ligue 2 (Fransa)",
+     "pick": 8.5,
+     "pick_prob": 70,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876665"
+    }
+   ]
   }
  ],
  "results": [
@@ -489,13 +507,88 @@
    "won": true,
    "score": "1-0",
    "checked_at": "2026-12-13T13:27:21.872908+03:00"
+  },
+  {
+   "id": "401843509",
+   "home": "Fredrikstad",
+   "away": "Molde",
+   "pick": 10.5,
+   "pick_prob": 64,
+   "final_corners": {
+    "Fredrikstad": 4,
+    "Molde": 6
+   },
+   "total": 10,
+   "won": false,
+   "score": "2-2",
+   "checked_at": "2026-12-14T00:52:16.142858+03:00"
+  },
+  {
+   "id": "401843512",
+   "home": "Sandefjord",
+   "away": "Vålerenga",
+   "pick": 10.5,
+   "pick_prob": 63,
+   "final_corners": {
+    "Sandefjord": 3,
+    "Vålerenga": 4
+   },
+   "total": 7,
+   "won": false,
+   "score": "3-0",
+   "checked_at": "2026-12-14T00:52:16.218487+03:00"
+  },
+  {
+   "id": "401882774",
+   "home": "Deportivo",
+   "away": "Athletic Club",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Deportivo": 2,
+    "Athletic Club": 8
+   },
+   "total": 10,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-14T00:52:16.281751+03:00"
+  },
+  {
+   "id": "401885021",
+   "home": "VfL Osnabruck",
+   "away": "St. Pauli",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "VfL Osnabruck": 12,
+    "St. Pauli": 3
+   },
+   "total": 15,
+   "won": true,
+   "score": "0-0",
+   "checked_at": "2026-12-14T00:52:16.417105+03:00"
+  },
+  {
+   "id": "401885022",
+   "home": "SpVgg Greuther Fürth",
+   "away": "VfL Wolfsburg",
+   "pick": 10.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "SpVgg Greuther Fürth": 5,
+    "VfL Wolfsburg": 3
+   },
+   "total": 8,
+   "won": false,
+   "score": "0-2",
+   "checked_at": "2026-12-14T00:52:16.541512+03:00"
   }
  ],
  "stats": {
-  "total": 13,
-  "won": 6,
-  "lost": 7,
-  "rate": 46,
-  "updated_at": "2026-12-13T13:27:22.025513+03:00"
+  "total": 18,
+  "won": 8,
+  "lost": 10,
+  "rate": 44,
+  "updated_at": "2026-12-14T00:52:16.627047+03:00"
  }
 }
