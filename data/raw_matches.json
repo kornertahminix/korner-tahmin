@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-14T10:51:15.762495+00:00",
+ "fetched_at": "2026-12-14T21:50:02.243571+00:00",
  "matches": [
   {
    "id": "401879205",
    "name": "Tottenham Hotspur at Hull City",
    "date": "2026-12-14T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "306",
@@ -18,7 +18,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TOT -125",
+     "details": "TOT -130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -26,6 +26,11 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
+    },
+    {
+     "details": "HUL -1.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -229,7 +234,7 @@
    "id": "401882772",
    "name": "Celta Vigo at Espanyol",
    "date": "2026-12-14T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "88",
@@ -242,9 +247,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ESP +160",
+     "details": "CEL +155",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ESP +900",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -448,7 +463,7 @@
    "id": "401875032",
    "name": "Genoa at Atalanta",
    "date": "2026-12-14T17:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "105",
@@ -458,10 +473,13 @@
     "id": "3263",
     "name": "Genoa"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Atalanta": 5,
+    "Genoa": 3
+   },
    "odds": [
     {
-     "details": "ATA -120",
+     "details": "ATA -135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -469,210 +487,19 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Atalanta",
-     "last5": [
-      {
-       "match": "Atalanta at Riga FC",
-       "date": "2026-12-10T17:45Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Atalanta at Lazio",
-       "date": "2026-12-06T14:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Atalanta at Lecce",
-       "date": "2026-11-30T17:30Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "Atalanta at Borac Banja Luka",
-       "date": "2026-11-26T20:00Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Internazionale at Atalanta",
-       "date": "2026-11-22T19:45Z",
-       "for": 5,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Atalanta at Riga FC",
-       "date": "2026-12-10T17:45Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Atalanta at Lazio",
-       "date": "2026-12-06T14:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Atalanta at Lecce",
-       "date": "2026-11-30T17:30Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "Atalanta at Borac Banja Luka",
-       "date": "2026-11-26T20:00Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Internazionale at Atalanta",
-       "date": "2026-11-22T19:45Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Atalanta at Monza",
-       "date": "2026-11-08T14:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Kairat Almaty at Atalanta",
-       "date": "2026-11-05T17:45Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Parma at Atalanta",
-       "date": "2026-11-02T19:45Z",
-       "for": 8,
-       "against": 5
-      },
-      {
-       "match": "Atalanta at Fiorentina",
-       "date": "2026-10-29T19:45Z",
-       "for": 2,
-       "against": 8
-      },
-      {
-       "match": "Frosinone at Atalanta",
-       "date": "2026-10-25T14:00Z",
-       "for": 8,
-       "against": 9
-      }
-     ]
     },
-    "away": {
-     "team": "Genoa",
-     "last5": [
-      {
-       "match": "Torino at Genoa",
-       "date": "2026-12-06T11:30Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Genoa at Internazionale",
-       "date": "2026-12-01T20:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Genoa at Internazionale",
-       "date": "2026-11-28T19:45Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Genoa at Sassuolo",
-       "date": "2026-11-22T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "AC Milan at Genoa",
-       "date": "2026-11-08T14:00Z",
-       "for": 3,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Torino at Genoa",
-       "date": "2026-12-06T11:30Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Genoa at Internazionale",
-       "date": "2026-12-01T20:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Genoa at Internazionale",
-       "date": "2026-11-28T19:45Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Genoa at Sassuolo",
-       "date": "2026-11-22T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "AC Milan at Genoa",
-       "date": "2026-11-08T14:00Z",
-       "for": 3,
-       "against": 0
-      },
-      {
-       "match": "Genoa at Lecce",
-       "date": "2026-11-01T17:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Juventus at Genoa",
-       "date": "2026-10-28T19:45Z",
-       "for": 6,
-       "against": 9
-      },
-      {
-       "match": "Venezia at Genoa",
-       "date": "2026-10-25T14:00Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "Genoa at AS Roma",
-       "date": "2026-10-17T18:45Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Fiorentina at Genoa",
-       "date": "2026-10-10T13:00Z",
-       "for": 3,
-       "against": 4
-      }
-     ]
+    {
+     "details": "ATA -2.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401874783",
    "name": "Monza at Juventus",
    "date": "2026-12-14T19:45Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "111",
@@ -682,10 +509,13 @@
     "id": "4007",
     "name": "Monza"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Juventus": 3,
+    "Monza": 2
+   },
    "odds": [
     {
-     "details": "JUV -285",
+     "details": "JUV -265",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -693,204 +523,19 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Juventus",
-     "last5": [
-      {
-       "match": "Juventus at Hapoel Be'er",
-       "date": "2026-12-10T17:45Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Udinese at Juventus",
-       "date": "2026-12-06T17:00Z",
-       "for": 10,
-       "against": 0
-      },
-      {
-       "match": "Sassuolo at Juventus",
-       "date": "2026-12-03T20:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Juventus at Como",
-       "date": "2026-11-29T19:45Z",
-       "for": 3,
-       "against": 11
-      },
-      {
-       "match": "Omonia Nicosia at Juventus",
-       "date": "2026-11-26T20:00Z",
-       "for": 5,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Juventus at Hapoel Be'er",
-       "date": "2026-12-10T17:45Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Udinese at Juventus",
-       "date": "2026-12-06T17:00Z",
-       "for": 10,
-       "against": 0
-      },
-      {
-       "match": "Sassuolo at Juventus",
-       "date": "2026-12-03T20:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Juventus at Como",
-       "date": "2026-11-29T19:45Z",
-       "for": 3,
-       "against": 11
-      },
-      {
-       "match": "Omonia Nicosia at Juventus",
-       "date": "2026-11-26T20:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Venezia at Juventus",
-       "date": "2026-11-22T11:30Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Juventus at Fiorentina",
-       "date": "2026-11-08T19:45Z",
-       "for": 12,
-       "against": 5
-      },
-      {
-       "match": "Juventus at AZ Alkmaar",
-       "date": "2026-11-05T20:00Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Napoli at Juventus",
-       "date": "2026-11-01T19:45Z",
-       "for": 13,
-       "against": 4
-      },
-      {
-       "match": "Juventus at Genoa",
-       "date": "2026-10-28T19:45Z",
-       "for": 9,
-       "against": 6
-      }
-     ]
     },
-    "away": {
-     "team": "Monza",
-     "last5": [
-      {
-       "match": "Como at Monza",
-       "date": "2026-12-05T14:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "Monza at AS Roma",
-       "date": "2026-11-29T17:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Fiorentina at Monza",
-       "date": "2026-11-23T19:45Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Atalanta at Monza",
-       "date": "2026-11-08T14:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Monza at Bologna",
-       "date": "2026-10-31T14:00Z",
-       "for": 2,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Como at Monza",
-       "date": "2026-12-05T14:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "Monza at AS Roma",
-       "date": "2026-11-29T17:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Fiorentina at Monza",
-       "date": "2026-11-23T19:45Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Atalanta at Monza",
-       "date": "2026-11-08T14:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Monza at Bologna",
-       "date": "2026-10-31T14:00Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Napoli at Monza",
-       "date": "2026-10-28T19:45Z",
-       "for": 2,
-       "against": 2
-      },
-      {
-       "match": "Monza at Torino",
-       "date": "2026-10-23T18:45Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Cagliari at Monza",
-       "date": "2026-10-19T16:30Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Monza at Lazio",
-       "date": "2026-10-11T13:00Z",
-       "for": 6,
-       "against": 7
-      }
-     ]
+    {
+     "details": "MON -0.5",
+     "overUnder": null,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401885368",
    "name": "Braga at Benfica",
    "date": "2026-12-14T20:15Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "1929",
@@ -903,7 +548,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SLB -255",
+     "details": "SLB -285",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -911,6 +556,11 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
+    },
+    {
+     "details": "SLB +115",
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -1108,7 +758,7 @@
    "id": "401888228",
    "name": "Besiktas at Gaziantep FK",
    "date": "2026-12-14T17:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "20070",
@@ -1118,210 +768,27 @@
     "id": "1895",
     "name": "Besiktas"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Gaziantep FK": 1,
+    "Besiktas": 6
+   },
    "odds": [
     {
-     "details": "BES -195",
+     "details": "BES -215",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Gaziantep FK",
-     "last5": [
-      {
-       "match": "Gaziantep FK at Konyaspor",
-       "date": "2026-12-05T10:30Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Amed SFK at Gaziantep FK",
-       "date": "2026-11-28T16:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Gaziantep FK at Genclerbirligi",
-       "date": "2026-11-21T10:30Z",
-       "for": 3,
-       "against": 1
-      },
-      {
-       "match": "Kasimpasa at Gaziantep FK",
-       "date": "2026-11-06T17:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Gaziantep FK at Trabzonspor",
-       "date": "2026-11-01T13:00Z",
-       "for": 2,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Gaziantep FK at Konyaspor",
-       "date": "2026-12-05T10:30Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Amed SFK at Gaziantep FK",
-       "date": "2026-11-28T16:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Gaziantep FK at Genclerbirligi",
-       "date": "2026-11-21T10:30Z",
-       "for": 3,
-       "against": 1
-      },
-      {
-       "match": "Kasimpasa at Gaziantep FK",
-       "date": "2026-11-06T17:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Gaziantep FK at Trabzonspor",
-       "date": "2026-11-01T13:00Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Erzurum BB at Gaziantep FK",
-       "date": "2026-10-24T13:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Gaziantep FK at Istanbul Basaksehir",
-       "date": "2026-10-18T16:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Çorum FK at Gaziantep FK",
-       "date": "2026-10-11T13:00Z",
-       "for": 10,
-       "against": 5
-      },
-      {
-       "match": "Gaziantep FK at Kocaelispor",
-       "date": "2026-09-19T14:00Z",
-       "for": 2,
-       "against": 1
-      },
-      {
-       "match": "Fenerbahce at Gaziantep FK",
-       "date": "2026-09-14T17:00Z",
-       "for": 6,
-       "against": 6
-      }
-     ]
     },
-    "away": {
-     "team": "Besiktas",
-     "last5": [
-      {
-       "match": "Besiktas at Bayer Leverkusen",
-       "date": "2026-12-10T20:00Z",
-       "for": 5,
-       "against": 12
-      },
-      {
-       "match": "Samsunspor at Besiktas",
-       "date": "2026-12-06T13:00Z",
-       "for": 11,
-       "against": 2
-      },
-      {
-       "match": "Galatasaray at Besiktas",
-       "date": "2026-11-30T18:00Z",
-       "for": 3,
-       "against": 1
-      },
-      {
-       "match": "Hapoel Be'er at Besiktas",
-       "date": "2026-11-26T17:45Z",
-       "for": 11,
-       "against": 4
-      },
-      {
-       "match": "Besiktas at Konyaspor",
-       "date": "2026-11-22T13:00Z",
-       "for": 3,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Besiktas at Bayer Leverkusen",
-       "date": "2026-12-10T20:00Z",
-       "for": 5,
-       "against": 12
-      },
-      {
-       "match": "Samsunspor at Besiktas",
-       "date": "2026-12-06T13:00Z",
-       "for": 11,
-       "against": 2
-      },
-      {
-       "match": "Galatasaray at Besiktas",
-       "date": "2026-11-30T18:00Z",
-       "for": 3,
-       "against": 1
-      },
-      {
-       "match": "Hapoel Be'er at Besiktas",
-       "date": "2026-11-26T17:45Z",
-       "for": 11,
-       "against": 4
-      },
-      {
-       "match": "Besiktas at Konyaspor",
-       "date": "2026-11-22T13:00Z",
-       "for": 3,
-       "against": 2
-      },
-      {
-       "match": "Genclerbirligi at Besiktas",
-       "date": "2026-11-08T18:00Z",
-       "for": 4,
-       "against": 1
-      },
-      {
-       "match": "Besiktas at Celtic",
-       "date": "2026-11-05T20:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Besiktas at Kasimpasa",
-       "date": "2026-11-01T16:00Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Istanbul Basaksehir at Besiktas",
-       "date": "2026-10-26T16:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Crystal Palace at Besiktas",
-       "date": "2026-10-22T19:00Z",
-       "for": 1,
-       "against": 3
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401932075",
@@ -1340,7 +807,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AME -475",
+     "details": "AME -340",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -1546,7 +1013,7 @@
    "id": "401882289",
    "name": "FC Andorra at Eldense",
    "date": "2026-12-14T19:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "7320",
@@ -1556,216 +1023,33 @@
     "id": "20179",
     "name": "FC Andorra"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Eldense": 14,
+    "FC Andorra": 2
+   },
    "odds": [
     {
-     "details": "ELD +160",
+     "details": "ELD +165",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Eldense",
-     "last5": [
-      {
-       "match": "Eldense at Tenerife",
-       "date": "2026-12-05T20:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Tenerife at Eldense",
-       "date": "2026-12-02T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Girona at Eldense",
-       "date": "2026-11-28T15:15Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Eldense at Castellón",
-       "date": "2026-11-21T17:30Z",
-       "for": 1,
-       "against": 9
-      },
-      {
-       "match": "CD Sabadell at Eldense",
-       "date": "2026-11-15T17:30Z",
-       "for": 1,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Eldense at Tenerife",
-       "date": "2026-12-05T20:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Tenerife at Eldense",
-       "date": "2026-12-02T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Girona at Eldense",
-       "date": "2026-11-28T15:15Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Eldense at Castellón",
-       "date": "2026-11-21T17:30Z",
-       "for": 1,
-       "against": 9
-      },
-      {
-       "match": "CD Sabadell at Eldense",
-       "date": "2026-11-15T17:30Z",
-       "for": 1,
-       "against": 2
-      },
-      {
-       "match": "Eldense at Las Palmas",
-       "date": "2026-11-09T19:30Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Granada at Eldense",
-       "date": "2026-11-01T13:00Z",
-       "for": 4,
-       "against": 2
-      },
-      {
-       "match": "Eldense at Atlético Baleares",
-       "date": "2026-10-29T18:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Eldense at Albacete",
-       "date": "2026-10-25T15:15Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Eldense at Real Valladolid",
-       "date": "2026-10-18T16:30Z",
-       "for": 2,
-       "against": 13
-      }
-     ]
     },
-    "away": {
-     "team": "FC Andorra",
-     "last5": [
-      {
-       "match": "Mallorca at FC Andorra",
-       "date": "2026-12-09T20:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Real Oviedo at FC Andorra",
-       "date": "2026-12-05T17:30Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "FC Andorra at Ponferradina",
-       "date": "2026-12-01T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Andorra at Las Palmas",
-       "date": "2026-11-28T13:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Leganés at FC Andorra",
-       "date": "2026-11-20T19:30Z",
-       "for": 7,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Mallorca at FC Andorra",
-       "date": "2026-12-09T20:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Real Oviedo at FC Andorra",
-       "date": "2026-12-05T17:30Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "FC Andorra at Ponferradina",
-       "date": "2026-12-01T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Andorra at Las Palmas",
-       "date": "2026-11-28T13:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Leganés at FC Andorra",
-       "date": "2026-11-20T19:30Z",
-       "for": 7,
-       "against": 1
-      },
-      {
-       "match": "FC Andorra at Almería",
-       "date": "2026-11-14T17:30Z",
-       "for": 6,
-       "against": 0
-      },
-      {
-       "match": "FC Andorra at Tenerife",
-       "date": "2026-11-02T13:00Z",
-       "for": 3,
-       "against": 0
-      },
-      {
-       "match": "FC Andorra at CD Varea",
-       "date": "2026-10-29T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Burgos at FC Andorra",
-       "date": "2026-10-26T19:30Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "FC Andorra at Girona",
-       "date": "2026-10-18T16:30Z",
-       "for": 6,
-       "against": 2
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "AND -0.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401876665",
    "name": "Montpellier at Sochaux",
    "date": "2026-12-14T19:45Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "272",
@@ -1775,180 +1059,33 @@
     "id": "274",
     "name": "Montpellier"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Sochaux": 1,
+    "Montpellier": 7
+   },
    "odds": [
     {
-     "details": "MON +100",
+     "details": "MON -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Sochaux",
-     "last5": [
-      {
-       "match": "Sochaux at Dijon FCO",
-       "date": "2026-12-04T19:00Z",
-       "for": 0,
-       "against": 11
-      },
-      {
-       "match": "Dunkerque at Sochaux",
-       "date": "2026-11-23T19:45Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Sochaux at AS Nancy Lorraine",
-       "date": "2026-11-06T19:00Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Sochaux at Stade de Reims",
-       "date": "2026-11-02T19:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Annecy at Sochaux",
-       "date": "2026-10-23T18:00Z",
-       "for": 12,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Sochaux at Dijon FCO",
-       "date": "2026-12-04T19:00Z",
-       "for": 0,
-       "against": 11
-      },
-      {
-       "match": "Dunkerque at Sochaux",
-       "date": "2026-11-23T19:45Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Sochaux at AS Nancy Lorraine",
-       "date": "2026-11-06T19:00Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Sochaux at Stade de Reims",
-       "date": "2026-11-02T19:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Annecy at Sochaux",
-       "date": "2026-10-23T18:00Z",
-       "for": 12,
-       "against": 6
-      },
-      {
-       "match": "Sochaux at Metz",
-       "date": "2026-10-17T12:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Boulogne at Sochaux",
-       "date": "2026-10-09T18:00Z",
-       "for": 8,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "Montpellier",
-     "last5": [
-      {
-       "match": "Nantes at Montpellier",
-       "date": "2026-12-04T19:00Z",
-       "for": 10,
-       "against": 1
-      },
-      {
-       "match": "Montpellier at Stade Laval",
-       "date": "2026-11-21T13:00Z",
-       "for": 1,
-       "against": 4
-      },
-      {
-       "match": "Metz at Montpellier",
-       "date": "2026-11-06T19:00Z",
-       "for": 9,
-       "against": 4
-      },
-      {
-       "match": "Montpellier at Annecy",
-       "date": "2026-10-31T13:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Red Star FC 93 at Montpellier",
-       "date": "2026-10-26T19:45Z",
-       "for": 3,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Nantes at Montpellier",
-       "date": "2026-12-04T19:00Z",
-       "for": 10,
-       "against": 1
-      },
-      {
-       "match": "Montpellier at Stade Laval",
-       "date": "2026-11-21T13:00Z",
-       "for": 1,
-       "against": 4
-      },
-      {
-       "match": "Metz at Montpellier",
-       "date": "2026-11-06T19:00Z",
-       "for": 9,
-       "against": 4
-      },
-      {
-       "match": "Montpellier at Annecy",
-       "date": "2026-10-31T13:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Red Star FC 93 at Montpellier",
-       "date": "2026-10-26T19:45Z",
-       "for": 3,
-       "against": 2
-      },
-      {
-       "match": "Montpellier at Rodez Aveyron",
-       "date": "2026-10-19T18:45Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Grenoble at Montpellier",
-       "date": "2026-10-09T18:00Z",
-       "for": 7,
-       "against": 7
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "MON -0.5",
+     "overUnder": 0.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401896711",
    "name": "OFI Crete at Kifisia",
    "date": "2026-12-14T17:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "21969",
@@ -1958,216 +1095,33 @@
     "id": "1010",
     "name": "OFI Crete"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Kifisia": 8,
+    "OFI Crete": 3
+   },
    "odds": [
     {
-     "details": "KIF +100",
+     "details": "KIF -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Kifisia",
-     "last5": [
-      {
-       "match": "Kifisia at Asteras Tripoli",
-       "date": "2026-12-06T14:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Kalamata at Kifisia",
-       "date": "2026-11-28T18:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Kifisia at PAOK",
-       "date": "2026-11-22T17:30Z",
-       "for": 2,
-       "against": 8
-      },
-      {
-       "match": "Kifisia at Volos NFC",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Olympiacos at Kifisia",
-       "date": "2026-10-31T17:00Z",
-       "for": 10,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Kifisia at Asteras Tripoli",
-       "date": "2026-12-06T14:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Kalamata at Kifisia",
-       "date": "2026-11-28T18:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Kifisia at PAOK",
-       "date": "2026-11-22T17:30Z",
-       "for": 2,
-       "against": 8
-      },
-      {
-       "match": "Kifisia at Volos NFC",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Olympiacos at Kifisia",
-       "date": "2026-10-31T17:00Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Kifisia at Iraklis",
-       "date": "2026-10-24T16:00Z",
-       "for": 1,
-       "against": 2
-      },
-      {
-       "match": "Aris at Kifisia",
-       "date": "2026-10-18T17:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Panetolikos at Kifisia",
-       "date": "2026-10-11T14:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Kifisia at Atromitos",
-       "date": "2026-09-19T16:00Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "Levadiakos at Kifisia",
-       "date": "2026-09-13T18:00Z",
-       "for": 9,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "OFI Crete",
-     "last5": [
-      {
-       "match": "OFI Crete at Benfica",
-       "date": "2026-12-10T20:00Z",
-       "for": 1,
-       "against": 3
-      },
-      {
-       "match": "Iraklis at OFI Crete",
-       "date": "2026-12-06T16:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Levadiakos at OFI Crete",
-       "date": "2026-11-29T15:30Z",
-       "for": 6,
-       "against": 7
-      },
-      {
-       "match": "Anderlecht at OFI Crete",
-       "date": "2026-11-26T20:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "OFI Crete at Panathinaikos",
-       "date": "2026-11-22T15:30Z",
-       "for": 3,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "OFI Crete at Benfica",
-       "date": "2026-12-10T20:00Z",
-       "for": 1,
-       "against": 3
-      },
-      {
-       "match": "Iraklis at OFI Crete",
-       "date": "2026-12-06T16:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Levadiakos at OFI Crete",
-       "date": "2026-11-29T15:30Z",
-       "for": 6,
-       "against": 7
-      },
-      {
-       "match": "Anderlecht at OFI Crete",
-       "date": "2026-11-26T20:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "OFI Crete at Panathinaikos",
-       "date": "2026-11-22T15:30Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Atromitos at OFI Crete",
-       "date": "2026-11-08T16:30Z",
-       "for": 9,
-       "against": 5
-      },
-      {
-       "match": "OFI Crete at Hapoel Be'er",
-       "date": "2026-11-05T20:00Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "OFI Crete at Panetolikos",
-       "date": "2026-11-01T16:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "PAOK at OFI Crete",
-       "date": "2026-10-25T18:00Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Bayer Leverkusen at OFI Crete",
-       "date": "2026-10-22T16:45Z",
-       "for": 5,
-       "against": 10
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "KIF -0.5",
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401875828",
    "name": "Helmond Sport at FC Emmen",
    "date": "2026-12-14T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "3707",
@@ -2177,216 +1131,28 @@
     "id": "3775",
     "name": "Helmond Sport"
    },
-   "corners_final": null,
+   "corners_final": {
+    "FC Emmen": 9,
+    "Helmond Sport": 4
+   },
    "odds": [
     {
-     "details": "EMM -120",
+     "details": "EMM -135",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "FC Emmen",
-     "last5": [
-      {
-       "match": "Jong PSV at FC Emmen",
-       "date": "2026-12-11T19:00Z",
-       "for": 7,
-       "against": 11
-      },
-      {
-       "match": "FC Emmen at Heracles Almelo",
-       "date": "2026-12-06T13:30Z",
-       "for": 6,
-       "against": 8
-      },
-      {
-       "match": "FC Utrecht at FC Emmen",
-       "date": "2026-12-03T17:45Z",
-       "for": 1,
-       "against": 8
-      },
-      {
-       "match": "FC Emmen at Jong FC Utrecht",
-       "date": "2026-11-20T19:00Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "FC Emmen at NAC Breda",
-       "date": "2026-11-14T15:30Z",
-       "for": 7,
-       "against": 8
-      }
-     ],
-     "last10": [
-      {
-       "match": "Jong PSV at FC Emmen",
-       "date": "2026-12-11T19:00Z",
-       "for": 7,
-       "against": 11
-      },
-      {
-       "match": "FC Emmen at Heracles Almelo",
-       "date": "2026-12-06T13:30Z",
-       "for": 6,
-       "against": 8
-      },
-      {
-       "match": "FC Utrecht at FC Emmen",
-       "date": "2026-12-03T17:45Z",
-       "for": 1,
-       "against": 8
-      },
-      {
-       "match": "FC Emmen at Jong FC Utrecht",
-       "date": "2026-11-20T19:00Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "FC Emmen at NAC Breda",
-       "date": "2026-11-14T15:30Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "MVV Maastricht at FC Emmen",
-       "date": "2026-11-08T15:45Z",
-       "for": 4,
-       "against": 11
-      },
-      {
-       "match": "FC Den Bosch at FC Emmen",
-       "date": "2026-11-01T13:30Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "FC Emmen at FC Groningen",
-       "date": "2026-10-29T20:00Z",
-       "for": 2,
-       "against": 9
-      },
-      {
-       "match": "FC Emmen at Vitesse",
-       "date": "2026-10-23T18:00Z",
-       "for": 7,
-       "against": 9
-      },
-      {
-       "match": "Almere City at FC Emmen",
-       "date": "2026-10-17T14:30Z",
-       "for": 8,
-       "against": 3
-      }
-     ]
     },
-    "away": {
-     "team": "Helmond Sport",
-     "last5": [
-      {
-       "match": "Helmond Sport at Vitesse",
-       "date": "2026-12-11T19:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Jong FC Utrecht at Helmond Sport",
-       "date": "2026-12-04T19:00Z",
-       "for": 8,
-       "against": 11
-      },
-      {
-       "match": "FC Dordrecht at Helmond Sport",
-       "date": "2026-11-20T19:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Helmond Sport at Almere City",
-       "date": "2026-11-14T19:00Z",
-       "for": 4,
-       "against": 9
-      },
-      {
-       "match": "FC Volendam at Helmond Sport",
-       "date": "2026-11-06T19:00Z",
-       "for": 6,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Helmond Sport at Vitesse",
-       "date": "2026-12-11T19:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Jong FC Utrecht at Helmond Sport",
-       "date": "2026-12-04T19:00Z",
-       "for": 8,
-       "against": 11
-      },
-      {
-       "match": "FC Dordrecht at Helmond Sport",
-       "date": "2026-11-20T19:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Helmond Sport at Almere City",
-       "date": "2026-11-14T19:00Z",
-       "for": 4,
-       "against": 9
-      },
-      {
-       "match": "FC Volendam at Helmond Sport",
-       "date": "2026-11-06T19:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "FC Eindhoven at Helmond Sport",
-       "date": "2026-10-30T19:00Z",
-       "for": 6,
-       "against": 2
-      },
-      {
-       "match": "Willem II at Helmond Sport",
-       "date": "2026-10-27T19:00Z",
-       "for": 2,
-       "against": 1
-      },
-      {
-       "match": "Helmond Sport at Jong AZ",
-       "date": "2026-10-23T18:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "NAC Breda at Helmond Sport",
-       "date": "2026-10-16T18:00Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Helmond Sport at TOP Oss",
-       "date": "2026-10-09T18:00Z",
-       "for": 7,
-       "against": 6
-      }
-     ]
+    {
+     "details": "HEL -0.5",
+     "overUnder": 5.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401876062",
    "name": "FC Eindhoven at FC Volendam",
    "date": "2026-12-14T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "2727",
@@ -2396,216 +1162,33 @@
     "id": "3732",
     "name": "FC Eindhoven"
    },
-   "corners_final": null,
+   "corners_final": {
+    "FC Volendam": 6,
+    "FC Eindhoven": 6
+   },
    "odds": [
     {
-     "details": "VOL -140",
+     "details": "VOL -135",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "FC Volendam",
-     "last5": [
-      {
-       "match": "FC Volendam at Heracles Almelo",
-       "date": "2026-12-11T19:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "FC Volendam at NAC Breda",
-       "date": "2026-12-06T15:45Z",
-       "for": 1,
-       "against": 14
-      },
-      {
-       "match": "Jong Ajax at FC Volendam",
-       "date": "2026-11-20T19:00Z",
-       "for": 11,
-       "against": 6
-      },
-      {
-       "match": "FC Volendam at Roda JC Kerkrade",
-       "date": "2026-11-14T19:00Z",
-       "for": 8,
-       "against": 7
-      },
-      {
-       "match": "FC Volendam at Helmond Sport",
-       "date": "2026-11-06T19:00Z",
-       "for": 5,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "FC Volendam at Heracles Almelo",
-       "date": "2026-12-11T19:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "FC Volendam at NAC Breda",
-       "date": "2026-12-06T15:45Z",
-       "for": 1,
-       "against": 14
-      },
-      {
-       "match": "Jong Ajax at FC Volendam",
-       "date": "2026-11-20T19:00Z",
-       "for": 11,
-       "against": 6
-      },
-      {
-       "match": "FC Volendam at Roda JC Kerkrade",
-       "date": "2026-11-14T19:00Z",
-       "for": 8,
-       "against": 7
-      },
-      {
-       "match": "FC Volendam at Helmond Sport",
-       "date": "2026-11-06T19:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "De Graafschap at FC Volendam",
-       "date": "2026-10-30T19:00Z",
-       "for": 6,
-       "against": 8
-      },
-      {
-       "match": "FC Volendam at FC Eindhoven",
-       "date": "2026-10-27T19:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Jong FC Utrecht at FC Volendam",
-       "date": "2026-10-23T18:00Z",
-       "for": 3,
-       "against": 14
-      },
-      {
-       "match": "FC Volendam at RKC Waalwijk",
-       "date": "2026-10-18T10:15Z",
-       "for": 4,
-       "against": 14
-      },
-      {
-       "match": "Vitesse at FC Volendam",
-       "date": "2026-10-09T18:00Z",
-       "for": 3,
-       "against": 8
-      }
-     ]
     },
-    "away": {
-     "team": "FC Eindhoven",
-     "last5": [
-      {
-       "match": "FC Eindhoven at TOP Oss",
-       "date": "2026-12-11T19:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Roda JC Kerkrade at FC Eindhoven",
-       "date": "2026-12-06T13:30Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Quick Boys at FC Eindhoven",
-       "date": "2026-12-02T19:00Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "RKC Waalwijk at FC Eindhoven",
-       "date": "2026-11-21T15:30Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "FC Eindhoven at VVV-Venlo",
-       "date": "2026-11-14T19:00Z",
-       "for": 2,
-       "against": 15
-      }
-     ],
-     "last10": [
-      {
-       "match": "FC Eindhoven at TOP Oss",
-       "date": "2026-12-11T19:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Roda JC Kerkrade at FC Eindhoven",
-       "date": "2026-12-06T13:30Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Quick Boys at FC Eindhoven",
-       "date": "2026-12-02T19:00Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "RKC Waalwijk at FC Eindhoven",
-       "date": "2026-11-21T15:30Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "FC Eindhoven at VVV-Venlo",
-       "date": "2026-11-14T19:00Z",
-       "for": 2,
-       "against": 15
-      },
-      {
-       "match": "Jong Ajax at FC Eindhoven",
-       "date": "2026-11-06T19:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "FC Eindhoven at Helmond Sport",
-       "date": "2026-10-30T19:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "FC Volendam at FC Eindhoven",
-       "date": "2026-10-27T19:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Jong PSV at FC Eindhoven",
-       "date": "2026-10-23T18:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Vitesse at FC Eindhoven",
-       "date": "2026-10-16T18:00Z",
-       "for": 2,
-       "against": 5
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "VOL -4.5",
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401925388",
    "name": "Punjab FC at Kerala Blasters FC",
    "date": "2026-12-14T14:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "17997",
@@ -2615,180 +1198,28 @@
     "id": "18894",
     "name": "Punjab FC"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Kerala Blasters FC": 5,
+    "Punjab FC": 3
+   },
    "odds": [
     {
-     "details": "KER +130",
+     "details": "KER +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Kerala Blasters FC",
-     "last5": [
-      {
-       "match": "Sporting Club Delhi at Kerala Blasters FC",
-       "date": "2026-12-10T11:30Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Churchill Brothers at Kerala Blasters FC",
-       "date": "2026-12-06T11:30Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at Chennaiyin FC",
-       "date": "2026-10-31T11:30Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Mumbai City FC at Kerala Blasters FC",
-       "date": "2026-10-25T14:00Z",
-       "for": 4,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Sporting Club Delhi at Kerala Blasters FC",
-       "date": "2026-12-10T11:30Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Churchill Brothers at Kerala Blasters FC",
-       "date": "2026-12-06T11:30Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at Chennaiyin FC",
-       "date": "2026-10-31T11:30Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Mumbai City FC at Kerala Blasters FC",
-       "date": "2026-10-25T14:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Kerala Blasters FC at NorthEast United FC",
-       "date": "2026-10-18T14:00Z",
-       "for": 7,
-       "against": 9
-      },
-      {
-       "match": "Kerala Blasters FC at Inter Kashi",
-       "date": "2026-10-11T11:30Z",
-       "for": 2,
-       "against": 5
-      }
-     ]
     },
-    "away": {
-     "team": "Punjab FC",
-     "last5": [
-      {
-       "match": "Punjab FC at East Bengal FC",
-       "date": "2026-12-04T14:00Z",
-       "for": 4,
-       "against": 14
-      },
-      {
-       "match": "Punjab FC at NorthEast United FC",
-       "date": "2026-11-30T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Chennaiyin FC",
-       "date": "2026-11-21T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Mohun Bagan Super Giant",
-       "date": "2026-10-31T14:00Z",
-       "for": 6,
-       "against": 7
-      },
-      {
-       "match": "Punjab FC at Churchill Brothers",
-       "date": "2026-10-25T11:30Z",
-       "for": 3,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Punjab FC at East Bengal FC",
-       "date": "2026-12-04T14:00Z",
-       "for": 4,
-       "against": 14
-      },
-      {
-       "match": "Punjab FC at NorthEast United FC",
-       "date": "2026-11-30T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Chennaiyin FC",
-       "date": "2026-11-21T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Mohun Bagan Super Giant",
-       "date": "2026-10-31T14:00Z",
-       "for": 6,
-       "against": 7
-      },
-      {
-       "match": "Punjab FC at Churchill Brothers",
-       "date": "2026-10-25T11:30Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Mumbai City FC at Punjab FC",
-       "date": "2026-10-19T14:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Odisha FC at Punjab FC",
-       "date": "2026-10-14T14:00Z",
-       "for": 4,
-       "against": 4
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
     }
-   }
+   ]
   },
   {
    "id": "401930673",
    "name": "Bengaluru United FC at Rajasthan United FC",
    "date": "2026-12-14T09:30Z",
-   "state": "in",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "21312",
@@ -2798,96 +1229,8 @@
     "id": "134033",
     "name": "Bengaluru United FC"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Rajasthan United FC",
-     "last5": [
-      {
-       "match": "Rajasthan United FC at Dempo Sports Club",
-       "date": "2026-12-08T10:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Shillong Lajong FC",
-       "date": "2026-11-29T13:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Mohammedan SC",
-       "date": "2026-11-25T10:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Samaleswari SC",
-       "date": "2026-11-15T13:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Gokulam Kerala FC at Rajasthan United FC",
-       "date": "2026-11-07T09:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Rajasthan United FC at Dempo Sports Club",
-       "date": "2026-12-08T10:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Shillong Lajong FC",
-       "date": "2026-11-29T13:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Mohammedan SC",
-       "date": "2026-11-25T10:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Rajasthan United FC at Samaleswari SC",
-       "date": "2026-11-15T13:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Gokulam Kerala FC at Rajasthan United FC",
-       "date": "2026-11-07T09:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
-    },
-    "away": {
-     "team": "Bengaluru United FC",
-     "last5": [
-      {
-       "match": "Shillong Lajong FC at Bengaluru United FC",
-       "date": "2026-12-09T10:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Shillong Lajong FC at Bengaluru United FC",
-       "date": "2026-12-09T10:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401930672",
@@ -2903,7 +1246,10 @@
     "id": "20842",
     "name": "Mohammedan SC"
    },
-   "corners_final": {},
+   "corners_final": {
+    "Real Kashmir": 0,
+    "Mohammedan SC": 0
+   },
    "odds": null
   },
   {
@@ -2988,7 +1334,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MKD +130",
+     "details": "MKD +125",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -3426,7 +1772,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PET +120",
+     "details": "PET +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -4862,7 +3208,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "KRE -110",
+     "details": "KRE -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5519,7 +3865,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AHL -350",
+     "details": "AHL -290",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
