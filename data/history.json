@@ -311,6 +311,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401876665"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-14T13:52:36.907110+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401875828",
+     "home": "FC Emmen",
+     "away": "Helmond Sport",
+     "kickoff_ist": "14.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875828"
+    },
+    {
+     "id": "401876062",
+     "home": "FC Volendam",
+     "away": "FC Eindhoven",
+     "kickoff_ist": "14.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 10.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876062"
+    }
+   ]
   }
  ],
  "results": [
@@ -589,6 +619,6 @@
   "won": 8,
   "lost": 10,
   "rate": 44,
-  "updated_at": "2026-12-14T00:52:16.627047+03:00"
+  "updated_at": "2026-12-14T13:52:37.213165+03:00"
  }
 }
