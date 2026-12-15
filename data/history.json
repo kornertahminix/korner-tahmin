@@ -383,6 +383,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880836"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-15T13:42:36.501588+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401932185",
+     "home": "Manchester City",
+     "away": "Bradford City",
+     "kickoff_ist": "15.12.2026 23:00",
+     "league": "2026-27 English Carabao Cup, Quarterfinals",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932185"
+    }
+   ]
   }
  ],
  "results": [
@@ -706,6 +724,6 @@
   "won": 10,
   "lost": 11,
   "rate": 48,
-  "updated_at": "2026-12-15T00:51:31.716077+03:00"
+  "updated_at": "2026-12-15T13:42:36.910153+03:00"
  }
 }
