@@ -401,6 +401,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401932185"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-16T00:59:27.473907+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401940752",
+     "home": "América de Cali",
+     "away": "Once Caldas",
+     "kickoff_ist": "16.12.2026 03:30",
+     "league": "2026 Copa Colombia, Finals",
+     "pick": 8.5,
+     "pick_prob": 69,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401940752"
+    }
+   ]
   }
  ],
  "results": [
@@ -717,13 +735,73 @@
    "won": true,
    "score": "4-0",
    "checked_at": "2026-12-15T00:51:31.297833+03:00"
+  },
+  {
+   "id": "401880825",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Barnsley": 7,
+    "Milton Keynes Dons": 6
+   },
+   "total": 13,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-16T00:59:27.624875+03:00"
+  },
+  {
+   "id": "401900851",
+   "home": "Al Hazem",
+   "away": "Al Qadsiah",
+   "pick": 10.5,
+   "pick_prob": 63,
+   "final_corners": {
+    "Al Hazem": 3,
+    "Al Qadsiah": 7
+   },
+   "total": 10,
+   "won": false,
+   "score": "1-6",
+   "checked_at": "2026-12-16T00:59:27.752478+03:00"
+  },
+  {
+   "id": "401880836",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "pick": 8.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Doncaster Rovers": 5,
+    "Oxford United": 6
+   },
+   "total": 11,
+   "won": true,
+   "score": "1-0",
+   "checked_at": "2026-12-16T00:59:27.901403+03:00"
+  },
+  {
+   "id": "401932185",
+   "home": "Manchester City",
+   "away": "Bradford City",
+   "pick": 9.5,
+   "pick_prob": 67,
+   "final_corners": {
+    "Manchester City": 7,
+    "Bradford City": 1
+   },
+   "total": 8,
+   "won": false,
+   "score": "5-0",
+   "checked_at": "2026-12-16T00:59:27.989216+03:00"
   }
  ],
  "stats": {
-  "total": 21,
-  "won": 10,
-  "lost": 11,
+  "total": 25,
+  "won": 12,
+  "lost": 13,
   "rate": 48,
-  "updated_at": "2026-12-15T13:42:36.910153+03:00"
+  "updated_at": "2026-12-16T00:59:28.198110+03:00"
  }
 }

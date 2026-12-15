@@ -1,45 +1,9 @@
 {
- "generated_at": "2026-12-15T13:42:37.324143+03:00",
+ "generated_at": "2026-12-16T00:59:29.262822+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
  "matches": [
-  {
-   "id": "401881345",
-   "home": "Colchester United",
-   "away": "Port Vale",
-   "kickoff_ist": "15.12.2026 22:45",
-   "league": "2026-27 English League Two, Regular Season",
-   "our_pick": 8.5,
-   "our_prob": 72,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401881345",
-   "cross": null
-  },
-  {
-   "id": "401880825",
-   "home": "Barnsley",
-   "away": "Milton Keynes Dons",
-   "kickoff_ist": "15.12.2026 22:45",
-   "league": "League One (İngiltere)",
-   "our_pick": 9.5,
-   "our_prob": 69,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880825",
-   "cross": null
-  },
-  {
-   "id": "401880836",
-   "home": "Doncaster Rovers",
-   "away": "Oxford United",
-   "kickoff_ist": "15.12.2026 22:45",
-   "league": "League One (İngiltere)",
-   "our_pick": 8.5,
-   "our_prob": 69,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880836",
-   "cross": null
-  },
   {
    "id": "401940752",
    "home": "América de Cali",
@@ -74,18 +38,6 @@
    "our_prob": 68,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401877544",
-   "cross": null
-  },
-  {
-   "id": "401932185",
-   "home": "Manchester City",
-   "away": "Bradford City",
-   "kickoff_ist": "15.12.2026 23:00",
-   "league": "2026-27 English Carabao Cup, Quarterfinals",
-   "our_pick": 9.5,
-   "our_prob": 67,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401932185",
    "cross": null
   },
   {
@@ -137,18 +89,6 @@
    "cross": null
   },
   {
-   "id": "401901991",
-   "home": "Kruger United",
-   "away": "Siwelele",
-   "kickoff_ist": "15.12.2026 20:30",
-   "league": "2026-27 South African Premiership",
-   "our_pick": 8.5,
-   "our_prob": 65,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401901991",
-   "cross": null
-  },
-  {
    "id": "401884700",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
@@ -170,18 +110,6 @@
    "our_prob": 65,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401938809",
-   "cross": null
-  },
-  {
-   "id": "401900854",
-   "home": "Al Ahli",
-   "away": "Al Ettifaq",
-   "kickoff_ist": "15.12.2026 20:00",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 8.5,
-   "our_prob": 64,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900854",
    "cross": null
   },
   {
@@ -221,30 +149,6 @@
    "cross": null
   },
   {
-   "id": "401912258",
-   "home": "Bologna",
-   "away": "Palermo",
-   "kickoff_ist": "15.12.2026 23:00",
-   "league": "2026-27 Coppa Italia, Round of 16",
-   "our_pick": 8.5,
-   "our_prob": 63,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401912258",
-   "cross": null
-  },
-  {
-   "id": "401900851",
-   "home": "Al Hazem",
-   "away": "Al Qadsiah",
-   "kickoff_ist": "15.12.2026 17:50",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 10.5,
-   "our_prob": 63,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900851",
-   "cross": null
-  },
-  {
    "id": "401878914",
    "home": "Antwerp",
    "away": "Oud-Heverlee Leuven",
@@ -266,66 +170,6 @@
    "our_prob": 62,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401885012",
-   "cross": null
-  },
-  {
-   "id": "401880818",
-   "home": "Peterborough United",
-   "away": "Notts County",
-   "kickoff_ist": "15.12.2026 22:45",
-   "league": "League One (İngiltere)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880818",
-   "cross": null
-  },
-  {
-   "id": "401901992",
-   "home": "Chippa United",
-   "away": "AmaZulu",
-   "kickoff_ist": "15.12.2026 20:30",
-   "league": "2026-27 South African Premiership",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401901992",
-   "cross": null
-  },
-  {
-   "id": "401901988",
-   "home": "Durban City",
-   "away": "Marumo Gallants",
-   "kickoff_ist": "15.12.2026 20:30",
-   "league": "2026-27 South African Premiership",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401901988",
-   "cross": null
-  },
-  {
-   "id": "401901987",
-   "home": "Kaizer Chiefs",
-   "away": "TS Galaxy FC",
-   "kickoff_ist": "15.12.2026 20:30",
-   "league": "2026-27 South African Premiership",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401901987",
-   "cross": null
-  },
-  {
-   "id": "401901989",
-   "home": "Stellenbosch",
-   "away": "Milford FC",
-   "kickoff_ist": "15.12.2026 20:30",
-   "league": "2026-27 South African Premiership",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401901989",
    "cross": null
   },
   {
