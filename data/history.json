@@ -419,6 +419,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401940752"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-16T12:53:43.118521+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401900853",
+     "home": "Al Fateh",
+     "away": "Al Kholood",
+     "kickoff_ist": "16.12.2026 17:30",
+     "league": "Süper Lig (Suudi Arabistan)",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401900853"
+    },
+    {
+     "id": "401932187",
+     "home": "Liverpool",
+     "away": "AFC Bournemouth",
+     "kickoff_ist": "16.12.2026 23:00",
+     "league": "2026-27 English Carabao Cup, Quarterfinals",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932187"
+    },
+    {
+     "id": "401931554",
+     "home": "Paris Saint-Germain",
+     "away": "Mamelodi Sundowns",
+     "kickoff_ist": "16.12.2026 19:00",
+     "league": "2026 FIFA Intercontinental Cup, Final",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401931554"
+    }
+   ]
   }
  ],
  "results": [
@@ -802,6 +844,6 @@
   "won": 12,
   "lost": 13,
   "rate": 48,
-  "updated_at": "2026-12-16T00:59:28.198110+03:00"
+  "updated_at": "2026-12-16T12:53:43.620786+03:00"
  }
 }
