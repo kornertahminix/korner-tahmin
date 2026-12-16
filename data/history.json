@@ -461,6 +461,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401931554"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-17T00:34:11.571816+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401942558",
+     "home": "Atlético de San Luis",
+     "away": "Atlante",
+     "kickoff_ist": "17.12.2026 01:00",
+     "league": "2026 Club Friendly",
+     "pick": 9.5,
+     "pick_prob": 64,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942558"
+    }
+   ]
   }
  ],
  "results": [
@@ -837,13 +855,43 @@
    "won": false,
    "score": "5-0",
    "checked_at": "2026-12-16T00:59:27.989216+03:00"
+  },
+  {
+   "id": "401900853",
+   "home": "Al Fateh",
+   "away": "Al Kholood",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Al Fateh": 7,
+    "Al Kholood": 9
+   },
+   "total": 16,
+   "won": true,
+   "score": "1-2",
+   "checked_at": "2026-12-17T00:34:12.306774+03:00"
+  },
+  {
+   "id": "401931554",
+   "home": "Paris Saint-Germain",
+   "away": "Mamelodi Sundowns",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Paris Saint-Germain": 10,
+    "Mamelodi Sundowns": 0
+   },
+   "total": 10,
+   "won": true,
+   "score": "2-0",
+   "checked_at": "2026-12-17T00:34:12.827905+03:00"
   }
  ],
  "stats": {
-  "total": 25,
-  "won": 12,
+  "total": 27,
+  "won": 14,
   "lost": 13,
-  "rate": 48,
-  "updated_at": "2026-12-16T12:53:43.620786+03:00"
+  "rate": 52,
+  "updated_at": "2026-12-17T00:34:13.295889+03:00"
  }
 }
