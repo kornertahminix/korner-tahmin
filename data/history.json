@@ -521,6 +521,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401915618"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-18T00:29:31.759240+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401885015",
+     "home": "1. FC Nürnberg",
+     "away": "VfL Osnabruck",
+     "kickoff_ist": "18.12.2026 20:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885015"
+    },
+    {
+     "id": "401874996",
+     "home": "Lecce",
+     "away": "Internazionale",
+     "kickoff_ist": "18.12.2026 22:45",
+     "league": "Serie A (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401874996"
+    },
+    {
+     "id": "401880078",
+     "home": "West Bromwich Albion",
+     "away": "Sheffield United",
+     "kickoff_ist": "18.12.2026 23:00",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880078"
+    }
+   ]
   }
  ],
  "results": [
@@ -949,6 +991,6 @@
   "won": 14,
   "lost": 14,
   "rate": 50,
-  "updated_at": "2026-12-17T12:52:38.398409+03:00"
+  "updated_at": "2026-12-18T00:29:32.462075+03:00"
  }
 }
