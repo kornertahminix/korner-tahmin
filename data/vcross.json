@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-17T00:34:13.791936+03:00",
+ "generated_at": "2026-12-17T12:52:40.183725+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
  "matches": [
+  {
+   "id": "401915618",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": 8.5,
+   "our_prob": 72,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915618",
+   "cross": null
+  },
+  {
+   "id": "401882760",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "kickoff_ist": "19.12.2026 20:30",
+   "league": "La Liga (İspanya)",
+   "our_pick": 8.5,
+   "our_prob": 72,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882760",
+   "cross": null
+  },
   {
    "id": "401880057",
    "home": "Cambridge United",
@@ -17,15 +41,15 @@
    "cross": null
   },
   {
-   "id": "401882760",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "kickoff_ist": "19.12.2026 20:30",
-   "league": "La Liga (İspanya)",
+   "id": "401877498",
+   "home": "Kyoto Sanga",
+   "away": "Fagiano Okayama",
+   "kickoff_ist": "19.12.2026 07:00",
+   "league": "J1 Lig (Japonya)",
    "our_pick": 8.5,
    "our_prob": 71,
    "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401882760",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401877498",
    "cross": null
   },
   {
@@ -53,15 +77,15 @@
    "cross": null
   },
   {
-   "id": "401879200",
-   "home": "Liverpool",
-   "away": "Tottenham Hotspur",
-   "kickoff_ist": "19.12.2026 20:30",
-   "league": "Premier League (İngiltere)",
-   "our_pick": 9.5,
+   "id": "401896706",
+   "home": "Volos NFC",
+   "away": "Levadiakos",
+   "kickoff_ist": "19.12.2026 18:00",
+   "league": "Super League (Yunanistan)",
+   "our_pick": 8.5,
    "our_prob": 70,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879200",
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896706",
    "cross": null
   },
   {
@@ -101,6 +125,30 @@
    "cross": null
   },
   {
+   "id": "401915626",
+   "home": "Atalanta",
+   "away": "Mjällby AIF",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915626",
+   "cross": null
+  },
+  {
+   "id": "401878740",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "kickoff_ist": "19.12.2026 18:00",
+   "league": "Premier League (İngiltere)",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878740",
+   "cross": null
+  },
+  {
    "id": "401882758",
    "home": "Sevilla",
    "away": "Racing Santander",
@@ -110,6 +158,18 @@
    "our_prob": 68,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401882758",
+   "cross": null
+  },
+  {
+   "id": "401879200",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "kickoff_ist": "19.12.2026 20:30",
+   "league": "Premier League (İngiltere)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879200",
    "cross": null
   },
   {
@@ -134,6 +194,30 @@
    "our_prob": 67,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401899484",
+   "cross": null
+  },
+  {
+   "id": "401900848",
+   "home": "Al Riyadh",
+   "away": "Al Ittihad",
+   "kickoff_ist": "17.12.2026 17:45",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 9.5,
+   "our_prob": 66,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900848",
+   "cross": null
+  },
+  {
+   "id": "401925385",
+   "home": "Mumbai City FC",
+   "away": "Mohun Bagan Super Giant",
+   "kickoff_ist": "17.12.2026 14:30",
+   "league": "2026-27 Indian Super League, Regular Season",
+   "our_pick": 8.5,
+   "our_prob": 66,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401925385",
    "cross": null
   },
   {
@@ -197,15 +281,27 @@
    "cross": null
   },
   {
-   "id": "401878740",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "kickoff_ist": "19.12.2026 18:00",
-   "league": "Premier League (İngiltere)",
+   "id": "401915731",
+   "home": "Ajax Amsterdam",
+   "away": "Getafe",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
    "our_pick": 8.5,
    "our_prob": 65,
    "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878740",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915731",
+   "cross": null
+  },
+  {
+   "id": "401915617",
+   "home": "Pafos",
+   "away": "Heart of Midlothian",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": 8.5,
+   "our_prob": 65,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915617",
    "cross": null
   },
   {
@@ -245,15 +341,15 @@
    "cross": null
   },
   {
-   "id": "401942558",
-   "home": "Atlético de San Luis",
-   "away": "Atlante",
-   "kickoff_ist": "17.12.2026 01:00",
-   "league": "2026 Club Friendly",
+   "id": "401932186",
+   "home": "Fleetwood Town",
+   "away": "Everton",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 English Carabao Cup, Quarterfinals",
    "our_pick": 9.5,
    "our_prob": 64,
    "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942558",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401932186",
    "cross": null
   },
   {
@@ -281,6 +377,30 @@
    "cross": null
   },
   {
+   "id": "401896708",
+   "home": "Asteras Tripoli",
+   "away": "PAOK",
+   "kickoff_ist": "19.12.2026 20:30",
+   "league": "Super League (Yunanistan)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896708",
+   "cross": null
+  },
+  {
+   "id": "401900850",
+   "home": "Al Hilal",
+   "away": "Abha",
+   "kickoff_ist": "17.12.2026 19:00",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 8.5,
+   "our_prob": 63,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900850",
+   "cross": null
+  },
+  {
    "id": "401878914",
    "home": "Antwerp",
    "away": "Oud-Heverlee Leuven",
@@ -305,6 +425,18 @@
    "cross": null
   },
   {
+   "id": "401915625",
+   "home": "FC Lugano",
+   "away": "Sint-Truidense",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": 8.5,
+   "our_prob": 62,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915625",
+   "cross": null
+  },
+  {
    "id": "401885012",
    "home": "Energie Cottbus",
    "away": "Holstein Kiel",
@@ -314,6 +446,30 @@
    "our_prob": 62,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401885012",
+   "cross": null
+  },
+  {
+   "id": "401925384",
+   "home": "Bengaluru FC",
+   "away": "East Bengal FC",
+   "kickoff_ist": "17.12.2026 17:00",
+   "league": "2026-27 Indian Super League, Regular Season",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401925384",
+   "cross": null
+  },
+  {
+   "id": "401881214",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 10.5,
+   "our_prob": 60,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401881214",
    "cross": null
   },
   {
@@ -329,15 +485,195 @@
    "cross": null
   },
   {
-   "id": "401940757",
-   "home": "Atlético Bucaramanga",
-   "away": "Independiente Santa Fe",
-   "kickoff_ist": "17.12.2026 03:30",
-   "league": "2026 Liga BetPlay, Playoffs - Finals",
+   "id": "401915627",
+   "home": "AS Monaco",
+   "away": "Lincoln Red Imps",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
    "our_pick": null,
    "our_prob": null,
    "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401940757",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915627",
+   "cross": null
+  },
+  {
+   "id": "401915623",
+   "home": "Borac Banja Luka",
+   "away": "Riga FC",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915623",
+   "cross": null
+  },
+  {
+   "id": "401915614",
+   "home": "Braga",
+   "away": "Egnatia",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915614",
+   "cross": null
+  },
+  {
+   "id": "401915615",
+   "home": "CSKA Sofia",
+   "away": "FC Thun",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915615",
+   "cross": null
+  },
+  {
+   "id": "401915730",
+   "home": "FC Midtjylland",
+   "away": "Hajduk Split",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915730",
+   "cross": null
+  },
+  {
+   "id": "401915729",
+   "home": "FC Nordsjælland",
+   "away": "KuPS Kuopio",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915729",
+   "cross": null
+  },
+  {
+   "id": "401915624",
+   "home": "FC Twente",
+   "away": "Kairat Almaty",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915624",
+   "cross": null
+  },
+  {
+   "id": "401915619",
+   "home": "Inter D'Escaldes",
+   "away": "AGF",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915619",
+   "cross": null
+  },
+  {
+   "id": "401915621",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915621",
+   "cross": null
+  },
+  {
+   "id": "401915620",
+   "home": "Kauno Zalgiris",
+   "away": "SC Freiburg",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915620",
+   "cross": null
+  },
+  {
+   "id": "401915616",
+   "home": "Panathinaikos",
+   "away": "Brighton & Hove Albion",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915616",
+   "cross": null
+  },
+  {
+   "id": "401915622",
+   "home": "Red Star Belgrade",
+   "away": "Trabzonspor",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915622",
+   "cross": null
+  },
+  {
+   "id": "401915613",
+   "home": "Universitatea Craiova",
+   "away": "F.C. København",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 UEFA Conference League, League Phase",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401915613",
+   "cross": null
+  },
+  {
+   "id": "401938068",
+   "home": "Cádiz",
+   "away": "Sporting Gijón",
+   "kickoff_ist": "17.12.2026 21:00",
+   "league": "2026-27 Spanish Copa del Rey, Round of 32",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401938068",
+   "cross": null
+  },
+  {
+   "id": "401938073",
+   "home": "FC Andorra",
+   "away": "Tenerife",
+   "kickoff_ist": "17.12.2026 21:00",
+   "league": "2026-27 Spanish Copa del Rey, Round of 32",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401938073",
+   "cross": null
+  },
+  {
+   "id": "401938070",
+   "home": "Granada",
+   "away": "Athletic Club",
+   "kickoff_ist": "17.12.2026 23:00",
+   "league": "2026-27 Spanish Copa del Rey, Round of 32",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401938070",
    "cross": null
   },
   {
@@ -422,6 +758,30 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401885366",
+   "cross": null
+  },
+  {
+   "id": "401896705",
+   "home": "Kifisia",
+   "away": "Atromitos",
+   "kickoff_ist": "19.12.2026 21:00",
+   "league": "Super League (Yunanistan)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896705",
+   "cross": null
+  },
+  {
+   "id": "401877501",
+   "home": "JEF United Ichihara-Chiba",
+   "away": "Cerezo Osaka",
+   "kickoff_ist": "19.12.2026 07:00",
+   "league": "J1 Lig (Japonya)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401877501",
    "cross": null
   }
  ]

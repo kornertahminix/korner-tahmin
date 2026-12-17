@@ -479,6 +479,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401942558"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-17T12:52:36.836796+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401932186",
+     "home": "Fleetwood Town",
+     "away": "Everton",
+     "kickoff_ist": "17.12.2026 23:00",
+     "league": "2026-27 English Carabao Cup, Quarterfinals",
+     "pick": 9.5,
+     "pick_prob": 64,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932186"
+    },
+    {
+     "id": "401881214",
+     "home": "Crewe Alexandra",
+     "away": "Salford City",
+     "kickoff_ist": "17.12.2026 23:00",
+     "league": "2026-27 English League Two, Regular Season",
+     "pick": 10.5,
+     "pick_prob": 60,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401881214"
+    },
+    {
+     "id": "401915618",
+     "home": "KAA Gent",
+     "away": "SK Brann",
+     "kickoff_ist": "17.12.2026 23:00",
+     "league": "2026-27 UEFA Conference League, League Phase",
+     "pick": 8.5,
+     "pick_prob": 72,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401915618"
+    }
+   ]
   }
  ],
  "results": [
@@ -885,13 +927,28 @@
    "won": true,
    "score": "2-0",
    "checked_at": "2026-12-17T00:34:12.827905+03:00"
+  },
+  {
+   "id": "401932187",
+   "home": "Liverpool",
+   "away": "AFC Bournemouth",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Liverpool": 3,
+    "AFC Bournemouth": 6
+   },
+   "total": 9,
+   "won": false,
+   "score": "4-2",
+   "checked_at": "2026-12-17T12:52:37.434683+03:00"
   }
  ],
  "stats": {
-  "total": 27,
+  "total": 28,
   "won": 14,
-  "lost": 13,
-  "rate": 52,
-  "updated_at": "2026-12-17T00:34:13.295889+03:00"
+  "lost": 14,
+  "rate": 50,
+  "updated_at": "2026-12-17T12:52:38.398409+03:00"
  }
 }
