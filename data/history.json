@@ -593,6 +593,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401876076"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-19T00:25:37.638752+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401879199",
+     "home": "Manchester City",
+     "away": "Hull City",
+     "kickoff_ist": "19.12.2026 18:00",
+     "league": "Premier League (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879199"
+    },
+    {
+     "id": "401882757",
+     "home": "Valencia",
+     "away": "Espanyol",
+     "kickoff_ist": "19.12.2026 18:15",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882757"
+    },
+    {
+     "id": "401882758",
+     "home": "Sevilla",
+     "away": "Racing Santander",
+     "kickoff_ist": "19.12.2026 16:00",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882758"
+    }
+   ]
   }
  ],
  "results": [
@@ -1059,13 +1101,58 @@
    "won": true,
    "score": "2-0",
    "checked_at": "2026-12-18T12:45:17.323312+03:00"
+  },
+  {
+   "id": "401885015",
+   "home": "1. FC Nürnberg",
+   "away": "VfL Osnabruck",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "1. FC Nürnberg": 6,
+    "VfL Osnabruck": 5
+   },
+   "total": 11,
+   "won": true,
+   "score": "2-2",
+   "checked_at": "2026-12-19T00:25:38.071724+03:00"
+  },
+  {
+   "id": "401876073",
+   "home": "FC Volendam",
+   "away": "FC Emmen",
+   "pick": 11.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "FC Volendam": 6,
+    "FC Emmen": 4
+   },
+   "total": 10,
+   "won": false,
+   "score": "1-1",
+   "checked_at": "2026-12-19T00:25:38.494119+03:00"
+  },
+  {
+   "id": "401876076",
+   "home": "RKC Waalwijk",
+   "away": "Jong Ajax",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "RKC Waalwijk": 3,
+    "Jong Ajax": 5
+   },
+   "total": 8,
+   "won": false,
+   "score": "6-1",
+   "checked_at": "2026-12-19T00:25:38.596838+03:00"
   }
  ],
  "stats": {
-  "total": 31,
-  "won": 16,
-  "lost": 15,
-  "rate": 52,
-  "updated_at": "2026-12-18T12:45:17.658335+03:00"
+  "total": 34,
+  "won": 17,
+  "lost": 17,
+  "rate": 50,
+  "updated_at": "2026-12-19T00:25:38.958479+03:00"
  }
 }
