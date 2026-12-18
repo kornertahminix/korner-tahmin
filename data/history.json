@@ -563,6 +563,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880078"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-18T12:45:16.906686+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401876073",
+     "home": "FC Volendam",
+     "away": "FC Emmen",
+     "kickoff_ist": "18.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 11.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "13-14",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876073"
+    },
+    {
+     "id": "401876076",
+     "home": "RKC Waalwijk",
+     "away": "Jong Ajax",
+     "kickoff_ist": "18.12.2026 22:00",
+     "league": "2026-27 Keuken Kampioen Divisie",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876076"
+    }
+   ]
   }
  ],
  "results": [
@@ -984,13 +1014,58 @@
    "won": false,
    "score": "4-2",
    "checked_at": "2026-12-17T12:52:37.434683+03:00"
+  },
+  {
+   "id": "401932186",
+   "home": "Fleetwood Town",
+   "away": "Everton",
+   "pick": 9.5,
+   "pick_prob": 64,
+   "final_corners": {
+    "Fleetwood Town": 2,
+    "Everton": 5
+   },
+   "total": 7,
+   "won": false,
+   "score": "0-4",
+   "checked_at": "2026-12-18T12:45:17.184883+03:00"
+  },
+  {
+   "id": "401881214",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "pick": 10.5,
+   "pick_prob": 60,
+   "final_corners": {
+    "Crewe Alexandra": 8,
+    "Salford City": 4
+   },
+   "total": 12,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-18T12:45:17.249978+03:00"
+  },
+  {
+   "id": "401915618",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "pick": 8.5,
+   "pick_prob": 72,
+   "final_corners": {
+    "KAA Gent": 6,
+    "SK Brann": 6
+   },
+   "total": 12,
+   "won": true,
+   "score": "2-0",
+   "checked_at": "2026-12-18T12:45:17.323312+03:00"
   }
  ],
  "stats": {
-  "total": 28,
-  "won": 14,
-  "lost": 14,
-  "rate": 50,
-  "updated_at": "2026-12-18T00:29:32.462075+03:00"
+  "total": 31,
+  "won": 16,
+  "lost": 15,
+  "rate": 52,
+  "updated_at": "2026-12-18T12:45:17.658335+03:00"
  }
 }
