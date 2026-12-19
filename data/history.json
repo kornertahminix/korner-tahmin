@@ -635,6 +635,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401882758"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-19T12:37:01.174791+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401884699",
+     "home": "RB Leipzig",
+     "away": "Borussia Dortmund",
+     "kickoff_ist": "19.12.2026 20:30",
+     "league": "Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
+    },
+    {
+     "id": "401880055",
+     "home": "Plymouth Argyle",
+     "away": "Mansfield Town",
+     "kickoff_ist": "19.12.2026 18:00",
+     "league": "League One (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880055"
+    }
+   ]
   }
  ],
  "results": [
@@ -1146,13 +1176,43 @@
    "won": false,
    "score": "6-1",
    "checked_at": "2026-12-19T00:25:38.596838+03:00"
+  },
+  {
+   "id": "401874996",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "pick": 9.5,
+   "pick_prob": 67,
+   "final_corners": {
+    "Lecce": 8,
+    "Internazionale": 1
+   },
+   "total": 9,
+   "won": false,
+   "score": "1-5",
+   "checked_at": "2026-12-19T12:37:01.484445+03:00"
+  },
+  {
+   "id": "401880078",
+   "home": "West Bromwich Albion",
+   "away": "Sheffield United",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "West Bromwich Albion": 7,
+    "Sheffield United": 1
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-0",
+   "checked_at": "2026-12-19T12:37:01.559669+03:00"
   }
  ],
  "stats": {
-  "total": 34,
+  "total": 36,
   "won": 17,
-  "lost": 17,
-  "rate": 50,
-  "updated_at": "2026-12-19T00:25:38.958479+03:00"
+  "lost": 19,
+  "rate": 47,
+  "updated_at": "2026-12-19T12:37:01.974015+03:00"
  }
 }
