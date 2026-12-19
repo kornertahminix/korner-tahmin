@@ -665,6 +665,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880055"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-20T00:20:05.029255+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401942556",
+     "home": "Cruz Azul",
+     "away": "Necaxa",
+     "kickoff_ist": "20.12.2026 00:00",
+     "league": "2026 Club Friendly",
+     "pick": 9.5,
+     "pick_prob": 64,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942556"
+    }
+   ]
   }
  ],
  "results": [
@@ -1206,13 +1224,88 @@
    "won": false,
    "score": "2-0",
    "checked_at": "2026-12-19T12:37:01.559669+03:00"
+  },
+  {
+   "id": "401879199",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Manchester City": 5,
+    "Hull City": 4
+   },
+   "total": 9,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2026-12-20T00:20:05.581747+03:00"
+  },
+  {
+   "id": "401882757",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Valencia": 7,
+    "Espanyol": 7
+   },
+   "total": 14,
+   "won": true,
+   "score": "0-2",
+   "checked_at": "2026-12-20T00:20:05.882575+03:00"
+  },
+  {
+   "id": "401882758",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Sevilla": 6,
+    "Racing Santander": 2
+   },
+   "total": 8,
+   "won": false,
+   "score": "4-0",
+   "checked_at": "2026-12-20T00:20:06.015217+03:00"
+  },
+  {
+   "id": "401884699",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "RB Leipzig": 7,
+    "Borussia Dortmund": 3
+   },
+   "total": 10,
+   "won": true,
+   "score": "2-0",
+   "checked_at": "2026-12-20T00:20:06.150786+03:00"
+  },
+  {
+   "id": "401880055",
+   "home": "Plymouth Argyle",
+   "away": "Mansfield Town",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Plymouth Argyle": 5,
+    "Mansfield Town": 4
+   },
+   "total": 9,
+   "won": false,
+   "score": "2-2",
+   "checked_at": "2026-12-20T00:20:06.266041+03:00"
   }
  ],
  "stats": {
-  "total": 36,
-  "won": 17,
-  "lost": 19,
-  "rate": 47,
-  "updated_at": "2026-12-19T12:37:01.974015+03:00"
+  "total": 41,
+  "won": 19,
+  "lost": 22,
+  "rate": 46,
+  "updated_at": "2026-12-20T00:20:06.475098+03:00"
  }
 }
