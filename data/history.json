@@ -1341,13 +1341,43 @@
    "won": false,
    "score": "2-2",
    "checked_at": "2026-12-20T00:20:06.266041+03:00"
+  },
+  {
+   "id": "401885017",
+   "home": "Hannover 96",
+   "away": "Kaiserslautern",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Hannover 96": 2,
+    "Kaiserslautern": 4
+   },
+   "total": 6,
+   "won": false,
+   "score": "3-1",
+   "checked_at": "2026-12-21T00:33:46.224957+03:00"
+  },
+  {
+   "id": "401885016",
+   "home": "SV Darmstadt 98",
+   "away": "SpVgg Greuther Fürth",
+   "pick": 10.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "SV Darmstadt 98": 1,
+    "SpVgg Greuther Fürth": 8
+   },
+   "total": 9,
+   "won": false,
+   "score": "2-0",
+   "checked_at": "2026-12-21T00:33:46.557503+03:00"
   }
  ],
  "stats": {
-  "total": 41,
+  "total": 43,
   "won": 19,
-  "lost": 22,
-  "rate": 46,
-  "updated_at": "2026-12-20T12:34:07.783567+03:00"
+  "lost": 24,
+  "rate": 44,
+  "updated_at": "2026-12-21T00:33:46.557544+03:00"
  }
 }
