@@ -683,6 +683,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401942556"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-20T12:34:07.417379+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401885017",
+     "home": "Hannover 96",
+     "away": "Kaiserslautern",
+     "kickoff_ist": "20.12.2026 15:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885017"
+    },
+    {
+     "id": "401874777",
+     "home": "Atalanta",
+     "away": "Napoli",
+     "kickoff_ist": "20.12.2026 22:45",
+     "league": "Serie A (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401874777"
+    },
+    {
+     "id": "401885016",
+     "home": "SV Darmstadt 98",
+     "away": "SpVgg Greuther Fürth",
+     "kickoff_ist": "20.12.2026 15:30",
+     "league": "2. Bundesliga (Almanya)",
+     "pick": 10.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885016"
+    }
+   ]
   }
  ],
  "results": [
@@ -1306,6 +1348,6 @@
   "won": 19,
   "lost": 22,
   "rate": 46,
-  "updated_at": "2026-12-20T00:20:06.475098+03:00"
+  "updated_at": "2026-12-20T12:34:07.783567+03:00"
  }
 }
