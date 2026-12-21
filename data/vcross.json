@@ -1,21 +1,9 @@
 {
- "generated_at": "2026-12-21T12:54:43.427032+03:00",
+ "generated_at": "2026-12-22T00:29:07.612897+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
  "matches": [
-  {
-   "id": "401900903",
-   "home": "Al Ittihad",
-   "away": "Al Shabab",
-   "kickoff_ist": "21.12.2026 20:00",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 8.5,
-   "our_prob": 68,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900903",
-   "cross": null
-  },
   {
    "id": "401880833",
    "home": "Mansfield Town",
@@ -29,18 +17,6 @@
    "cross": null
   },
   {
-   "id": "401885362",
-   "home": "FC Famalicao",
-   "away": "FC Porto",
-   "kickoff_ist": "21.12.2026 23:45",
-   "league": "Primeira Liga (Portekiz)",
-   "our_pick": 8.5,
-   "our_prob": 67,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885362",
-   "cross": null
-  },
-  {
    "id": "401896717",
    "home": "Olympiacos",
    "away": "AEK Athens",
@@ -50,90 +26,6 @@
    "our_prob": 66,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401896717",
-   "cross": null
-  },
-  {
-   "id": "401900900",
-   "home": "Al Riyadh",
-   "away": "Al Hilal",
-   "kickoff_ist": "21.12.2026 17:45",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 8.5,
-   "our_prob": 64,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900900",
-   "cross": null
-  },
-  {
-   "id": "401883300",
-   "home": "RC Celta Fortuna",
-   "away": "Eldense",
-   "kickoff_ist": "21.12.2026 22:30",
-   "league": "La Liga 2 (İspanya)",
-   "our_pick": 8.5,
-   "our_prob": 64,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401883300",
-   "cross": null
-  },
-  {
-   "id": "401879202",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "kickoff_ist": "21.12.2026 23:00",
-   "league": "Premier League (İngiltere)",
-   "our_pick": 9.5,
-   "our_prob": 63,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879202",
-   "cross": null
-  },
-  {
-   "id": "401882765",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "kickoff_ist": "21.12.2026 23:00",
-   "league": "La Liga (İspanya)",
-   "our_pick": 9.5,
-   "our_prob": 63,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401882765",
-   "cross": null
-  },
-  {
-   "id": "401885360",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "kickoff_ist": "21.12.2026 21:45",
-   "league": "Primeira Liga (Portekiz)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885360",
-   "cross": null
-  },
-  {
-   "id": "401888220",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "kickoff_ist": "21.12.2026 20:00",
-   "league": "Süper Lig (Türkiye)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401888220",
-   "cross": null
-  },
-  {
-   "id": "401925381",
-   "home": "Mumbai City FC",
-   "away": "Inter Kashi",
-   "kickoff_ist": "21.12.2026 17:00",
-   "league": "2026-27 Indian Super League, Regular Season",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401925381",
    "cross": null
   }
  ]

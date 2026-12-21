@@ -755,6 +755,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401882765"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-22T00:29:05.242545+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401880833",
+     "home": "Mansfield Town",
+     "away": "Leyton Orient",
+     "kickoff_ist": "22.12.2026 22:45",
+     "league": "League One (İngiltere)",
+     "pick": 8.5,
+     "pick_prob": 68,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880833"
+    }
+   ]
   }
  ],
  "results": [
@@ -1423,6 +1441,6 @@
   "won": 19,
   "lost": 25,
   "rate": 43,
-  "updated_at": "2026-12-21T12:54:43.091546+03:00"
+  "updated_at": "2026-12-22T00:29:06.694075+03:00"
  }
 }
