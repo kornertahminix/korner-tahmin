@@ -725,6 +725,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401885016"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-21T12:54:42.565736+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401879202",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "kickoff_ist": "21.12.2026 23:00",
+     "league": "Premier League (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 63,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879202"
+    },
+    {
+     "id": "401882765",
+     "home": "Athletic Club",
+     "away": "Real Betis",
+     "kickoff_ist": "21.12.2026 23:00",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 63,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882765"
+    }
+   ]
   }
  ],
  "results": [
@@ -1371,13 +1401,28 @@
    "won": false,
    "score": "2-0",
    "checked_at": "2026-12-21T00:33:46.557503+03:00"
+  },
+  {
+   "id": "401874777",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "pick": 9.5,
+   "pick_prob": 67,
+   "final_corners": {
+    "Atalanta": 1,
+    "Napoli": 7
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-2",
+   "checked_at": "2026-12-21T12:54:42.933440+03:00"
   }
  ],
  "stats": {
-  "total": 43,
+  "total": 44,
   "won": 19,
-  "lost": 24,
-  "rate": 44,
-  "updated_at": "2026-12-21T00:33:46.557544+03:00"
+  "lost": 25,
+  "rate": 43,
+  "updated_at": "2026-12-21T12:54:43.091546+03:00"
  }
 }

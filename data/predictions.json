@@ -1,68 +1,162 @@
 {
- "generated_at": "2026-12-21T00:33:45.621111+03:00",
+ "generated_at": "2026-12-21T12:54:42.564547+03:00",
  "today": "2026-12-21",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
-  "scanned": 174,
-  "today_scanned": 4,
-  "analyzed": 3,
-  "eligible": 3,
-  "confident": 1,
+  "scanned": 110,
+  "today_scanned": 12,
+  "analyzed": 11,
+  "eligible": 11,
+  "confident": 3,
   "skipped": 0,
-  "today_analyzed": 2,
-  "today_eligible": 2,
-  "today_confident": 0
+  "today_analyzed": 9,
+  "today_eligible": 9,
+  "today_confident": 2
  },
- "top3": [],
- "best_pick": null,
- "all_eligible": [
+ "top3": [
   {
-   "id": "401880833",
-   "home": "Mansfield Town",
-   "away": "Leyton Orient",
-   "date_utc": "2026-12-22T19:45Z",
-   "kickoff_ist": "22.12.2026 22:45",
-   "is_today": false,
-   "league": "League One (İngiltere)",
-   "expected_total": 10.1,
+   "id": "401879202",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "Premier League (İngiltere)",
+   "expected_total": 10.7,
    "expected_range": "10-11",
    "probs": {
-    "8.5": 68,
-    "9.5": 56,
-    "10.5": 43,
-    "11.5": 32
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 51,
+    "11.5": 39
    },
-   "pick": 8.5,
-   "pick_prob": 68,
+   "pick": 9.5,
+   "pick_prob": 63,
    "confidence": "Orta",
    "reasons": [
-    "Son 10: Mansfield Town 5.4 korner kazandı / 4.8 verdi; Leyton Orient 4.1 kazandı / 6.5 verdi",
-    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 10.4 → birleşik 10.1",
+    "Son 10: Chelsea 5.5 korner kazandı / 4.7 verdi; Aston Villa 6.5 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.6 → birleşik 10.7",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 0.7,
+   "form_tension": 0.3,
    "rates": {
     "home": {
-     "for5": 5.0,
-     "agst5": 3.8,
-     "for10": 5.4,
-     "agst10": 4.8,
+     "for5": 5.8,
+     "agst5": 4.0,
+     "for10": 5.5,
+     "agst10": 4.7,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 4.8,
-     "agst5": 5.8,
-     "for10": 4.1,
-     "agst10": 6.5,
+     "for5": 8.2,
+     "agst5": 3.8,
+     "for10": 6.5,
+     "agst10": 4.5,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880833",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879202",
    "skip": null
   },
+  {
+   "id": "401882765",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "La Liga (İspanya)",
+   "expected_total": 10.7,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 50,
+    "11.5": 38
+   },
+   "pick": 9.5,
+   "pick_prob": 63,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Athletic Club 6.7 korner kazandı / 4.2 verdi; Real Betis 6.1 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.9 → birleşik 10.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 7.4,
+     "agst5": 3.2,
+     "for10": 6.7,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 5.2,
+     "for10": 6.1,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882765",
+   "skip": null
+  }
+ ],
+ "best_pick": {
+  "id": "401879202",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "date_utc": "2026-12-21T20:00Z",
+  "kickoff_ist": "21.12.2026 23:00",
+  "is_today": true,
+  "league": "Premier League (İngiltere)",
+  "expected_total": 10.7,
+  "expected_range": "10-11",
+  "probs": {
+   "8.5": 74,
+   "9.5": 63,
+   "10.5": 51,
+   "11.5": 39
+  },
+  "pick": 9.5,
+  "pick_prob": 63,
+  "confidence": "Orta",
+  "reasons": [
+   "Son 10: Chelsea 5.5 korner kazandı / 4.7 verdi; Aston Villa 6.5 kazandı / 4.5 verdi",
+   "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.6 → birleşik 10.7",
+   "Veri derinliği: 10 maç (min takımda)"
+  ],
+  "min_data_matches": 10,
+  "form_tension": 0.3,
+  "rates": {
+   "home": {
+    "for5": 5.8,
+    "agst5": 4.0,
+    "for10": 5.5,
+    "agst10": 4.7,
+    "n10": 10,
+    "n5": 5
+   },
+   "away": {
+    "for5": 8.2,
+    "agst5": 3.8,
+    "for10": 6.5,
+    "agst10": 4.5,
+    "n10": 10,
+    "n5": 5
+   }
+  },
+  "url": "https://www.espn.com/soccer/match/_/gameId/401879202",
+  "skip": null
+ },
+ "all_eligible": [
   {
    "id": "401900903",
    "home": "Al Ittihad",
@@ -111,6 +205,147 @@
    "skip": null
   },
   {
+   "id": "401880833",
+   "home": "Mansfield Town",
+   "away": "Leyton Orient",
+   "date_utc": "2026-12-22T19:45Z",
+   "kickoff_ist": "22.12.2026 22:45",
+   "is_today": false,
+   "league": "League One (İngiltere)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Mansfield Town 5.4 korner kazandı / 4.8 verdi; Leyton Orient 4.1 kazandı / 6.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 10.4 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 3.8,
+     "for10": 5.4,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 5.8,
+     "for10": 4.1,
+     "agst10": 6.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880833",
+   "skip": null
+  },
+  {
+   "id": "401885362",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "date_utc": "2026-12-21T20:45Z",
+   "kickoff_ist": "21.12.2026 23:45",
+   "is_today": true,
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 10.0,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 67,
+    "9.5": 54,
+    "10.5": 42,
+    "11.5": 30
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: FC Famalicao 4.4 korner kazandı / 4.8 verdi; FC Porto 5.9 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 9.8 → birleşik 10.0",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 5.0,
+     "for10": 4.4,
+     "agst10": 4.8,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 5.4,
+     "for10": 5.9,
+     "agst10": 4.5,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885362",
+   "skip": null
+  },
+  {
+   "id": "401896717",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "date_utc": "2026-12-23T18:00Z",
+   "kickoff_ist": "23.12.2026 21:00",
+   "is_today": false,
+   "league": "Super League (Yunanistan)",
+   "expected_total": 9.9,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 66,
+    "9.5": 53,
+    "10.5": 41,
+    "11.5": 29
+   },
+   "pick": 8.5,
+   "pick_prob": 66,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Olympiacos 6.4 korner kazandı / 3.2 verdi; AEK Athens 5.5 kazandı / 4.1 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 9.6 → birleşik 9.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 8.2,
+     "agst5": 3.0,
+     "for10": 6.4,
+     "agst10": 3.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.0,
+     "agst5": 3.6,
+     "for10": 5.5,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896717",
+   "skip": null
+  },
+  {
    "id": "401900900",
    "home": "Al Riyadh",
    "away": "Al Hilal",
@@ -155,6 +390,288 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401900900",
+   "skip": null
+  },
+  {
+   "id": "401883300",
+   "home": "RC Celta Fortuna",
+   "away": "Eldense",
+   "date_utc": "2026-12-21T19:30Z",
+   "kickoff_ist": "21.12.2026 22:30",
+   "is_today": true,
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: RC Celta Fortuna 3.8 korner kazandı / 7.0 verdi; Eldense 3.9 kazandı / 3.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 9.2 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.2,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 6.4,
+     "for10": 3.8,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 3.8,
+     "for10": 3.9,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883300",
+   "skip": null
+  },
+  {
+   "id": "401879202",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "Premier League (İngiltere)",
+   "expected_total": 10.7,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 51,
+    "11.5": 39
+   },
+   "pick": 9.5,
+   "pick_prob": 63,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Chelsea 5.5 korner kazandı / 4.7 verdi; Aston Villa 6.5 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.6 → birleşik 10.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 4.0,
+     "for10": 5.5,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.2,
+     "agst5": 3.8,
+     "for10": 6.5,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879202",
+   "skip": null
+  },
+  {
+   "id": "401882765",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "La Liga (İspanya)",
+   "expected_total": 10.7,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 50,
+    "11.5": 38
+   },
+   "pick": 9.5,
+   "pick_prob": 63,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Athletic Club 6.7 korner kazandı / 4.2 verdi; Real Betis 6.1 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.9 → birleşik 10.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 7.4,
+     "agst5": 3.2,
+     "for10": 6.7,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 5.2,
+     "for10": 6.1,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882765",
+   "skip": null
+  },
+  {
+   "id": "401885360",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "date_utc": "2026-12-21T18:45Z",
+   "kickoff_ist": "21.12.2026 21:45",
+   "is_today": true,
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 9.1,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 56,
+    "9.5": 43,
+    "10.5": 31,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Rio Ave 3.4 korner kazandı / 6.2 verdi; Benfica 6.7 kazandı / 2.4 verdi",
+    "Son 5 form ağırlığı: beklenen 8.8 vs sezon-10 ort 9.4 → birleşik 9.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 2.4,
+     "agst5": 6.4,
+     "for10": 3.4,
+     "agst10": 6.2,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 2.2,
+     "for10": 6.7,
+     "agst10": 2.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885360",
+   "skip": null
+  },
+  {
+   "id": "401888220",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "date_utc": "2026-12-21T17:00Z",
+   "kickoff_ist": "21.12.2026 20:00",
+   "is_today": true,
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 56,
+    "9.5": 43,
+    "10.5": 31,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Trabzonspor 5.2 korner kazandı / 4.6 verdi; Kocaelispor 4.5 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.0 vs sezon-10 ort 9.2 → birleşik 9.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 4.6,
+     "for10": 5.2,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 4.8,
+     "for10": 4.5,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888220",
+   "skip": null
+  },
+  {
+   "id": "401925381",
+   "home": "Mumbai City FC",
+   "away": "Inter Kashi",
+   "date_utc": "2026-12-21T14:00Z",
+   "kickoff_ist": "21.12.2026 17:00",
+   "is_today": true,
+   "league": "2026-27 Indian Super League, Regular Season",
+   "expected_total": 8.2,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 44,
+    "9.5": 31,
+    "10.5": 21,
+    "11.5": 13
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Mumbai City FC 5.6 korner kazandı / 4.9 verdi; Inter Kashi 2.8 kazandı / 3.3 verdi",
+    "Son 5 form ağırlığı: beklenen 8.1 vs sezon-10 ort 8.3 → birleşik 8.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 5.2,
+     "for10": 5.6,
+     "agst10": 4.9,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.4,
+     "agst5": 3.4,
+     "for10": 2.8,
+     "agst10": 3.3,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401925381",
    "skip": null
   }
  ],
@@ -207,6 +724,53 @@
    "skip": null
   },
   {
+   "id": "401885362",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "date_utc": "2026-12-21T20:45Z",
+   "kickoff_ist": "21.12.2026 23:45",
+   "is_today": true,
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 10.0,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 67,
+    "9.5": 54,
+    "10.5": 42,
+    "11.5": 30
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: FC Famalicao 4.4 korner kazandı / 4.8 verdi; FC Porto 5.9 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 9.8 → birleşik 10.0",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 5.0,
+     "for10": 4.4,
+     "agst10": 4.8,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 5.4,
+     "for10": 5.9,
+     "agst10": 4.5,
+     "n10": 8,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885362",
+   "skip": null
+  },
+  {
    "id": "401900900",
    "home": "Al Riyadh",
    "away": "Al Hilal",
@@ -251,6 +815,288 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401900900",
+   "skip": null
+  },
+  {
+   "id": "401883300",
+   "home": "RC Celta Fortuna",
+   "away": "Eldense",
+   "date_utc": "2026-12-21T19:30Z",
+   "kickoff_ist": "21.12.2026 22:30",
+   "is_today": true,
+   "league": "La Liga 2 (İspanya)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: RC Celta Fortuna 3.8 korner kazandı / 7.0 verdi; Eldense 3.9 kazandı / 3.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 9.2 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.2,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 6.4,
+     "for10": 3.8,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 3.8,
+     "for10": 3.9,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401883300",
+   "skip": null
+  },
+  {
+   "id": "401879202",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "Premier League (İngiltere)",
+   "expected_total": 10.7,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 51,
+    "11.5": 39
+   },
+   "pick": 9.5,
+   "pick_prob": 63,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Chelsea 5.5 korner kazandı / 4.7 verdi; Aston Villa 6.5 kazandı / 4.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.6 → birleşik 10.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 4.0,
+     "for10": 5.5,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.2,
+     "agst5": 3.8,
+     "for10": 6.5,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879202",
+   "skip": null
+  },
+  {
+   "id": "401882765",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "date_utc": "2026-12-21T20:00Z",
+   "kickoff_ist": "21.12.2026 23:00",
+   "is_today": true,
+   "league": "La Liga (İspanya)",
+   "expected_total": 10.7,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 74,
+    "9.5": 63,
+    "10.5": 50,
+    "11.5": 38
+   },
+   "pick": 9.5,
+   "pick_prob": 63,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Athletic Club 6.7 korner kazandı / 4.2 verdi; Real Betis 6.1 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.9 → birleşik 10.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 7.4,
+     "agst5": 3.2,
+     "for10": 6.7,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 5.2,
+     "for10": 6.1,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401882765",
+   "skip": null
+  },
+  {
+   "id": "401885360",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "date_utc": "2026-12-21T18:45Z",
+   "kickoff_ist": "21.12.2026 21:45",
+   "is_today": true,
+   "league": "Primeira Liga (Portekiz)",
+   "expected_total": 9.1,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 56,
+    "9.5": 43,
+    "10.5": 31,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Rio Ave 3.4 korner kazandı / 6.2 verdi; Benfica 6.7 kazandı / 2.4 verdi",
+    "Son 5 form ağırlığı: beklenen 8.8 vs sezon-10 ort 9.4 → birleşik 9.1",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 2.4,
+     "agst5": 6.4,
+     "for10": 3.4,
+     "agst10": 6.2,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 2.2,
+     "for10": 6.7,
+     "agst10": 2.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885360",
+   "skip": null
+  },
+  {
+   "id": "401888220",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "date_utc": "2026-12-21T17:00Z",
+   "kickoff_ist": "21.12.2026 20:00",
+   "is_today": true,
+   "league": "Süper Lig (Türkiye)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 56,
+    "9.5": 43,
+    "10.5": 31,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Trabzonspor 5.2 korner kazandı / 4.6 verdi; Kocaelispor 4.5 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.0 vs sezon-10 ort 9.2 → birleşik 9.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 4.6,
+     "for10": 5.2,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 4.8,
+     "for10": 4.5,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401888220",
+   "skip": null
+  },
+  {
+   "id": "401925381",
+   "home": "Mumbai City FC",
+   "away": "Inter Kashi",
+   "date_utc": "2026-12-21T14:00Z",
+   "kickoff_ist": "21.12.2026 17:00",
+   "is_today": true,
+   "league": "2026-27 Indian Super League, Regular Season",
+   "expected_total": 8.2,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 44,
+    "9.5": 31,
+    "10.5": 21,
+    "11.5": 13
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Mumbai City FC 5.6 korner kazandı / 4.9 verdi; Inter Kashi 2.8 kazandı / 3.3 verdi",
+    "Son 5 form ağırlığı: beklenen 8.1 vs sezon-10 ort 8.3 → birleşik 8.2",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.2,
+     "agst5": 5.2,
+     "for10": 5.6,
+     "agst10": 4.9,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.4,
+     "agst5": 3.4,
+     "for10": 2.8,
+     "agst10": 3.3,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401925381",
    "skip": null
   }
  ],
