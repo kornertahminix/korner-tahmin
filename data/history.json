@@ -803,6 +803,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401936575"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-23T00:25:44.339449+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401944636",
+     "home": "América",
+     "away": "Monterrey",
+     "kickoff_ist": "23.12.2026 05:00",
+     "league": "2026-27 Mexican Liga BBVA MX Femenil, Apertura - Finals",
+     "pick": 9.5,
+     "pick_prob": 65,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401944636"
+    }
+   ]
   }
  ],
  "results": [
@@ -1494,13 +1512,28 @@
    "won": false,
    "score": "2-1",
    "checked_at": "2026-12-22T12:48:40.384567+03:00"
+  },
+  {
+   "id": "401936575",
+   "home": "Notts County",
+   "away": "Blackpool",
+   "pick": 8.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Notts County": 5,
+    "Blackpool": 4
+   },
+   "total": 9,
+   "won": true,
+   "score": "2-2",
+   "checked_at": "2026-12-23T00:25:45.095525+03:00"
   }
  ],
  "stats": {
-  "total": 46,
-  "won": 19,
+  "total": 47,
+  "won": 20,
   "lost": 27,
-  "rate": 41,
-  "updated_at": "2026-12-22T12:48:41.018312+03:00"
+  "rate": 43,
+  "updated_at": "2026-12-23T00:25:45.230933+03:00"
  }
 }

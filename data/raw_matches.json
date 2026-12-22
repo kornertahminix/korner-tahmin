@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-22T09:47:08.756200+00:00",
+ "fetched_at": "2026-12-22T21:24:38.036158+00:00",
  "matches": [
   {
    "id": "401928184",
    "name": "Lazio at Internazionale",
    "date": "2026-12-22T20:00Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "110",
@@ -18,9 +18,19 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "INT -120",
+     "details": "INT -125",
      "overUnder": 3.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "LAZ -750",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -224,7 +234,7 @@
    "id": "401885363",
    "name": "Académico de Viseu at Braga",
    "date": "2026-12-22T18:45Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "2994",
@@ -234,209 +244,33 @@
     "id": "21607",
     "name": "Académico de Viseu"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Braga": 10,
+    "Académico de Viseu": 5
+   },
    "odds": [
     {
-     "details": "SCB -215",
-     "overUnder": 2.5,
+     "details": "SCB -230",
+     "overUnder": 3.5,
      "provider": "DraftKings"
     },
     {
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Braga",
-     "last5": [
-      {
-       "match": "Egnatia at Braga",
-       "date": "2026-12-17T20:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Braga at Benfica",
-       "date": "2026-12-14T20:15Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Braga at SK Brann",
-       "date": "2026-12-10T17:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Braga at Casa Pia",
-       "date": "2026-11-30T20:15Z",
-       "for": 12,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Egnatia at Braga",
-       "date": "2026-12-17T20:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Braga at Benfica",
-       "date": "2026-12-14T20:15Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Braga at SK Brann",
-       "date": "2026-12-10T17:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Braga at Casa Pia",
-       "date": "2026-11-30T20:15Z",
-       "for": 12,
-       "against": 2
-      },
-      {
-       "match": "KuPS Kuopio at Braga",
-       "date": "2026-11-26T20:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Braga at Rio Ave",
-       "date": "2026-11-08T20:30Z",
-       "for": 8,
-       "against": 0
-      },
-      {
-       "match": "Braga at AGF",
-       "date": "2026-11-05T17:45Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "FC Famalicao at Braga",
-       "date": "2026-11-01T20:30Z",
-       "for": 7,
-       "against": 1
-      }
-     ]
     },
-    "away": {
-     "team": "Académico de Viseu",
-     "last5": [
-      {
-       "match": "Arouca at Académico de Viseu",
-       "date": "2026-12-11T20:15Z",
-       "for": 11,
-       "against": 3
-      },
-      {
-       "match": "Académico de Viseu at FC Famalicao",
-       "date": "2026-12-06T20:30Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Alverca at Académico de Viseu",
-       "date": "2026-11-28T18:00Z",
-       "for": 11,
-       "against": 3
-      },
-      {
-       "match": "Académico de Viseu at C.D. Nacional",
-       "date": "2026-11-08T15:30Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Rio Ave at Académico de Viseu",
-       "date": "2026-11-01T18:00Z",
-       "for": 5,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Arouca at Académico de Viseu",
-       "date": "2026-12-11T20:15Z",
-       "for": 11,
-       "against": 3
-      },
-      {
-       "match": "Académico de Viseu at FC Famalicao",
-       "date": "2026-12-06T20:30Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Alverca at Académico de Viseu",
-       "date": "2026-11-28T18:00Z",
-       "for": 11,
-       "against": 3
-      },
-      {
-       "match": "Académico de Viseu at C.D. Nacional",
-       "date": "2026-11-08T15:30Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Rio Ave at Académico de Viseu",
-       "date": "2026-11-01T18:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Académico de Viseu at Sporting CP",
-       "date": "2026-10-25T20:30Z",
-       "for": 0,
-       "against": 11
-      },
-      {
-       "match": "Estoril at Académico de Viseu",
-       "date": "2026-10-10T19:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Académico de Viseu at Estrela",
-       "date": "2026-09-20T14:30Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Vitória de Guimaraes at Académico de Viseu",
-       "date": "2026-09-12T19:30Z",
-       "for": 4,
-       "against": 8
-      }
-     ]
+    {
+     "details": "SCB -0.5",
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401885358",
    "name": "Estoril at Sporting CP",
    "date": "2026-12-22T20:45Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "2250",
@@ -457,6 +291,11 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
+    },
+    {
+     "details": "SCP -320",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -649,7 +488,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AME -245",
+     "details": "AME -240",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -855,7 +694,7 @@
    "id": "401945609",
    "name": "FC Juárez at Tigres UANL",
    "date": "2026-12-22T14:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "232",
@@ -865,204 +704,14 @@
     "id": "17851",
     "name": "FC Juárez"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Tigres UANL",
-     "last5": [
-      {
-       "match": "América at Tigres UANL",
-       "date": "2026-11-22T03:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Cruz Azul at Tigres UANL",
-       "date": "2026-11-08T01:00Z",
-       "for": 10,
-       "against": 4
-      },
-      {
-       "match": "Tigres UANL at Pachuca",
-       "date": "2026-10-31T23:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Tigres UANL at Pumas UNAM",
-       "date": "2026-10-25T03:10Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "León at Tigres UANL",
-       "date": "2026-10-21T03:10Z",
-       "for": 16,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "América at Tigres UANL",
-       "date": "2026-11-22T03:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Cruz Azul at Tigres UANL",
-       "date": "2026-11-08T01:00Z",
-       "for": 10,
-       "against": 4
-      },
-      {
-       "match": "Tigres UANL at Pachuca",
-       "date": "2026-10-31T23:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Tigres UANL at Pumas UNAM",
-       "date": "2026-10-25T03:10Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "León at Tigres UANL",
-       "date": "2026-10-21T03:10Z",
-       "for": 16,
-       "against": 4
-      },
-      {
-       "match": "Tigres UANL at Guadalajara",
-       "date": "2026-10-17T23:07Z",
-       "for": 6,
-       "against": 10
-      },
-      {
-       "match": "Toluca at Tigres UANL",
-       "date": "2026-10-10T03:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Puebla at Tigres UANL",
-       "date": "2026-09-27T03:10Z",
-       "for": 5,
-       "against": 0
-      },
-      {
-       "match": "Tigres UANL at FC Juárez",
-       "date": "2026-09-19T03:00Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Tigres UANL at Monterrey",
-       "date": "2026-09-13T01:10Z",
-       "for": 0,
-       "against": 6
-      }
-     ]
-    },
-    "away": {
-     "team": "FC Juárez",
-     "last5": [
-      {
-       "match": "Atlas at FC Juárez",
-       "date": "2026-11-21T03:00Z",
-       "for": 9,
-       "against": 9
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Querétaro at FC Juárez",
-       "date": "2026-10-31T01:00Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Atlante at FC Juárez",
-       "date": "2026-10-21T01:00Z",
-       "for": 8,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Atlas at FC Juárez",
-       "date": "2026-11-21T03:00Z",
-       "for": 9,
-       "against": 9
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Querétaro at FC Juárez",
-       "date": "2026-10-31T01:00Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Atlante at FC Juárez",
-       "date": "2026-10-21T01:00Z",
-       "for": 8,
-       "against": 9
-      },
-      {
-       "match": "FC Juárez at Cruz Azul",
-       "date": "2026-10-18T03:10Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Tijuana at FC Juárez",
-       "date": "2026-10-10T23:00Z",
-       "for": 9,
-       "against": 6
-      },
-      {
-       "match": "FC Juárez at León",
-       "date": "2026-09-28T01:00Z",
-       "for": 4,
-       "against": 1
-      },
-      {
-       "match": "Tigres UANL at FC Juárez",
-       "date": "2026-09-19T03:00Z",
-       "for": 2,
-       "against": 9
-      }
-     ]
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401936562",
    "name": "Leicester City at Barnet",
    "date": "2026-12-22T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "280",
@@ -1072,216 +721,33 @@
     "id": "375",
     "name": "Leicester City"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Barnet": 2,
+    "Leicester City": 3
+   },
    "odds": [
     {
-     "details": "LEI -160",
-     "overUnder": 2.5,
+     "details": "LEI -150",
+     "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Barnet",
-     "last5": [
-      {
-       "match": "Barnet at Grimsby Town",
-       "date": "2026-12-19T15:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Northampton Town at Barnet",
-       "date": "2026-12-12T15:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Barnet at Plymouth Parkway",
-       "date": "2026-12-06T17:30Z",
-       "for": 20,
-       "against": 2
-      },
-      {
-       "match": "Rotherham United at Barnet",
-       "date": "2026-12-01T19:45Z",
-       "for": 8,
-       "against": 6
-      },
-      {
-       "match": "Barnet at Rochdale",
-       "date": "2026-11-28T15:00Z",
-       "for": 12,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Barnet at Grimsby Town",
-       "date": "2026-12-19T15:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Northampton Town at Barnet",
-       "date": "2026-12-12T15:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Barnet at Plymouth Parkway",
-       "date": "2026-12-06T17:30Z",
-       "for": 20,
-       "against": 2
-      },
-      {
-       "match": "Rotherham United at Barnet",
-       "date": "2026-12-01T19:45Z",
-       "for": 8,
-       "against": 6
-      },
-      {
-       "match": "Barnet at Rochdale",
-       "date": "2026-11-28T15:00Z",
-       "for": 12,
-       "against": 3
-      },
-      {
-       "match": "Barnet at Crawley Town",
-       "date": "2026-11-24T19:45Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Port Vale at Barnet",
-       "date": "2026-11-21T15:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Leyton Orient at Barnet",
-       "date": "2026-11-10T19:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Tranmere Rovers at Barnet",
-       "date": "2026-11-07T15:00Z",
-       "for": 8,
-       "against": 4
-      },
-      {
-       "match": "Barnet at Crewe Alexandra",
-       "date": "2026-10-31T15:00Z",
-       "for": 5,
-       "against": 3
-      }
-     ]
     },
-    "away": {
-     "team": "Leicester City",
-     "last5": [
-      {
-       "match": "Leicester City at Reading",
-       "date": "2026-12-19T15:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Sheffield Wednesday at Leicester City",
-       "date": "2026-12-10T20:00Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Leicester City at Dover Athletic",
-       "date": "2026-12-05T17:15Z",
-       "for": 6,
-       "against": 2
-      },
-      {
-       "match": "Leicester City at Cambridge United",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Mansfield Town at Leicester City",
-       "date": "2026-11-28T15:00Z",
-       "for": 4,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Leicester City at Reading",
-       "date": "2026-12-19T15:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Sheffield Wednesday at Leicester City",
-       "date": "2026-12-10T20:00Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Leicester City at Dover Athletic",
-       "date": "2026-12-05T17:15Z",
-       "for": 6,
-       "against": 2
-      },
-      {
-       "match": "Leicester City at Cambridge United",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Mansfield Town at Leicester City",
-       "date": "2026-11-28T15:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Leicester City at Blackpool",
-       "date": "2026-11-24T19:45Z",
-       "for": 12,
-       "against": 1
-      },
-      {
-       "match": "Leicester City at Huddersfield Town",
-       "date": "2026-11-21T15:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "Walsall at Leicester City",
-       "date": "2026-11-10T19:00Z",
-       "for": 10,
-       "against": 2
-      },
-      {
-       "match": "Leicester City at Oxford City",
-       "date": "2026-11-06T19:45Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Stevenage at Leicester City",
-       "date": "2026-10-31T15:00Z",
-       "for": 11,
-       "against": 2
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 6.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401936573",
    "name": "Crystal Palace U21 at Luton Town",
    "date": "2026-12-22T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "301",
@@ -1291,162 +757,33 @@
     "id": "21033",
     "name": "Crystal Palace U21"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Luton Town": 8,
+    "Crystal Palace U21": 1
+   },
    "odds": [
     {
-     "details": "LTN -700",
-     "overUnder": 4.5,
+     "details": "LTN -575",
+     "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Luton Town",
-     "last5": [
-      {
-       "match": "Luton Town at Sheffield Wednesday",
-       "date": "2026-12-19T12:30Z",
-       "for": 9,
-       "against": 4
-      },
-      {
-       "match": "Wigan Athletic at Luton Town",
-       "date": "2026-12-12T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Luton Town at AFC Fylde",
-       "date": "2026-12-06T14:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Luton Town at Blackpool",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Oxford United at Luton Town",
-       "date": "2026-11-28T15:00Z",
-       "for": 2,
-       "against": 8
-      }
-     ],
-     "last10": [
-      {
-       "match": "Luton Town at Sheffield Wednesday",
-       "date": "2026-12-19T12:30Z",
-       "for": 9,
-       "against": 4
-      },
-      {
-       "match": "Wigan Athletic at Luton Town",
-       "date": "2026-12-12T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Luton Town at AFC Fylde",
-       "date": "2026-12-06T14:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Luton Town at Blackpool",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Oxford United at Luton Town",
-       "date": "2026-11-28T15:00Z",
-       "for": 2,
-       "against": 8
-      },
-      {
-       "match": "Luton Town at Burton Albion",
-       "date": "2026-11-21T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Peterborough United at Luton Town",
-       "date": "2026-11-17T19:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Forest Green Rovers at Luton Town",
-       "date": "2026-11-07T15:00Z",
-       "for": 4,
-       "against": 12
-      },
-      {
-       "match": "Luton Town at Huddersfield Town",
-       "date": "2026-11-03T19:45Z",
-       "for": 1,
-       "against": 10
-      },
-      {
-       "match": "Luton Town at Peterborough United",
-       "date": "2026-10-31T15:00Z",
-       "for": 6,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "Crystal Palace U21",
-     "last5": [
-      {
-       "match": "Crystal Palace U21 at Newport County",
-       "date": "2026-11-03T19:00Z",
-       "for": 5,
-       "against": 8
-      },
-      {
-       "match": "Crystal Palace U21 at Plymouth Argyle",
-       "date": "2026-09-22T18:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Crystal Palace U21 at Swindon Town",
-       "date": "2026-09-15T18:00Z",
-       "for": 4,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Crystal Palace U21 at Newport County",
-       "date": "2026-11-03T19:00Z",
-       "for": 5,
-       "against": 8
-      },
-      {
-       "match": "Crystal Palace U21 at Plymouth Argyle",
-       "date": "2026-09-22T18:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Crystal Palace U21 at Swindon Town",
-       "date": "2026-09-15T18:00Z",
-       "for": 4,
-       "against": 3
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 6.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401936575",
    "name": "Blackpool at Notts County",
    "date": "2026-12-22T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "340",
@@ -1456,216 +793,33 @@
     "id": "346",
     "name": "Blackpool"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Notts County": 5,
+    "Blackpool": 4
+   },
    "odds": [
     {
-     "details": "NCO -105",
+     "details": "NCO +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Notts County",
-     "last5": [
-      {
-       "match": "Notts County at Leyton Orient",
-       "date": "2026-12-19T15:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Notts County at Peterborough United",
-       "date": "2026-12-15T19:45Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Plymouth Argyle at Notts County",
-       "date": "2026-12-12T15:00Z",
-       "for": 9,
-       "against": 5
-      },
-      {
-       "match": "Notts County at Guiseley",
-       "date": "2026-12-07T19:30Z",
-       "for": 8,
-       "against": 1
-      },
-      {
-       "match": "AFC Wimbledon at Notts County",
-       "date": "2026-12-01T19:45Z",
-       "for": 4,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Notts County at Leyton Orient",
-       "date": "2026-12-19T15:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Notts County at Peterborough United",
-       "date": "2026-12-15T19:45Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Plymouth Argyle at Notts County",
-       "date": "2026-12-12T15:00Z",
-       "for": 9,
-       "against": 5
-      },
-      {
-       "match": "Notts County at Guiseley",
-       "date": "2026-12-07T19:30Z",
-       "for": 8,
-       "against": 1
-      },
-      {
-       "match": "AFC Wimbledon at Notts County",
-       "date": "2026-12-01T19:45Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Notts County at Milton Keynes Dons",
-       "date": "2026-11-28T12:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Stevenage at Notts County",
-       "date": "2026-11-21T15:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Notts County at Burton Albion",
-       "date": "2026-11-10T19:00Z",
-       "for": 2,
-       "against": 0
-      },
-      {
-       "match": "Notts County at Altrincham",
-       "date": "2026-11-07T17:30Z",
-       "for": 11,
-       "against": 8
-      },
-      {
-       "match": "Notts County at Mansfield Town",
-       "date": "2026-10-31T15:00Z",
-       "for": 3,
-       "against": 9
-      }
-     ]
     },
-    "away": {
-     "team": "Blackpool",
-     "last5": [
-      {
-       "match": "Burton Albion at Blackpool",
-       "date": "2026-12-19T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Blackpool at Oxford United",
-       "date": "2026-12-12T15:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Blackpool at Salisbury FC",
-       "date": "2026-12-06T12:15Z",
-       "for": 2,
-       "against": 11
-      },
-      {
-       "match": "Luton Town at Blackpool",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Blackpool at Stevenage",
-       "date": "2026-11-28T15:00Z",
-       "for": 7,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Burton Albion at Blackpool",
-       "date": "2026-12-19T15:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "Blackpool at Oxford United",
-       "date": "2026-12-12T15:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Blackpool at Salisbury FC",
-       "date": "2026-12-06T12:15Z",
-       "for": 2,
-       "against": 11
-      },
-      {
-       "match": "Luton Town at Blackpool",
-       "date": "2026-12-01T19:45Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Blackpool at Stevenage",
-       "date": "2026-11-28T15:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Leicester City at Blackpool",
-       "date": "2026-11-24T19:45Z",
-       "for": 1,
-       "against": 12
-      },
-      {
-       "match": "Wigan Athletic at Blackpool",
-       "date": "2026-11-21T12:30Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Blackpool at AFC Wimbledon",
-       "date": "2026-11-14T15:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Blackpool at AFC Hornchurch",
-       "date": "2026-11-07T15:00Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Blackpool at Sheffield Wednesday",
-       "date": "2026-11-01T14:00Z",
-       "for": 9,
-       "against": 10
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401936555",
    "name": "Arsenal U21 at Wycombe Wanderers",
    "date": "2026-12-22T19:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "344",
@@ -1675,162 +829,33 @@
     "id": "19299",
     "name": "Arsenal U21"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Wycombe Wanderers": 11,
+    "Arsenal U21": 3
+   },
    "odds": [
     {
      "details": "WYC -230",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Wycombe Wanderers",
-     "last5": [
-      {
-       "match": "Doncaster Rovers at Wycombe Wanderers",
-       "date": "2026-12-19T15:00Z",
-       "for": 12,
-       "against": 5
-      },
-      {
-       "match": "Wycombe Wanderers at Mansfield Town",
-       "date": "2026-12-12T15:00Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Milton Keynes Dons at Wycombe Wanderers",
-       "date": "2026-12-04T19:45Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Wycombe Wanderers at Barnsley",
-       "date": "2026-12-01T19:45Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Bradford City at Wycombe Wanderers",
-       "date": "2026-11-28T15:00Z",
-       "for": 4,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Doncaster Rovers at Wycombe Wanderers",
-       "date": "2026-12-19T15:00Z",
-       "for": 12,
-       "against": 5
-      },
-      {
-       "match": "Wycombe Wanderers at Mansfield Town",
-       "date": "2026-12-12T15:00Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Milton Keynes Dons at Wycombe Wanderers",
-       "date": "2026-12-04T19:45Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Wycombe Wanderers at Barnsley",
-       "date": "2026-12-01T19:45Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Bradford City at Wycombe Wanderers",
-       "date": "2026-11-28T15:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Wycombe Wanderers at Bromley",
-       "date": "2026-11-24T19:45Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Wycombe Wanderers at Oxford United",
-       "date": "2026-11-21T15:00Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Wycombe Wanderers at Accrington Stanley",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Burton Albion at Wycombe Wanderers",
-       "date": "2026-10-31T15:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Wycombe Wanderers at AFC Wimbledon",
-       "date": "2026-10-24T14:00Z",
-       "for": 5,
-       "against": 7
-      }
-     ]
     },
-    "away": {
-     "team": "Arsenal U21",
-     "last5": [
-      {
-       "match": "Arsenal U21 at AFC Wimbledon",
-       "date": "2026-10-27T18:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Arsenal U21 at Leyton Orient",
-       "date": "2026-09-15T18:00Z",
-       "for": 3,
-       "against": 9
-      },
-      {
-       "match": "Arsenal U21 at Barnet",
-       "date": "2026-08-18T18:45Z",
-       "for": 12,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Arsenal U21 at AFC Wimbledon",
-       "date": "2026-10-27T18:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Arsenal U21 at Leyton Orient",
-       "date": "2026-09-15T18:00Z",
-       "for": 3,
-       "against": 9
-      },
-      {
-       "match": "Arsenal U21 at Barnet",
-       "date": "2026-08-18T18:45Z",
-       "for": 12,
-       "against": 4
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401880833",
    "name": "Leyton Orient at Mansfield Town",
    "date": "2026-12-22T19:45Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "304",
@@ -1846,6 +871,16 @@
      "details": "MNF +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "MNF +425",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -2049,7 +1084,7 @@
    "id": "401925379",
    "name": "Punjab FC at Bengaluru FC",
    "date": "2026-12-22T11:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "18851",
@@ -2059,186 +1094,28 @@
     "id": "18894",
     "name": "Punjab FC"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Bengaluru FC",
-     "last5": [
-      {
-       "match": "East Bengal FC at Bengaluru FC",
-       "date": "2026-12-17T14:00Z",
-       "for": 10,
-       "against": 4
-      },
-      {
-       "match": "Bengaluru FC at Mohun Bagan Super Giant",
-       "date": "2026-12-09T14:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Bengaluru FC at Odisha FC",
-       "date": "2026-12-04T11:30Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Mumbai City FC at Bengaluru FC",
-       "date": "2026-11-20T14:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Bengaluru FC at FC GOA",
-       "date": "2026-11-06T14:00Z",
-       "for": 2,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "East Bengal FC at Bengaluru FC",
-       "date": "2026-12-17T14:00Z",
-       "for": 10,
-       "against": 4
-      },
-      {
-       "match": "Bengaluru FC at Mohun Bagan Super Giant",
-       "date": "2026-12-09T14:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Bengaluru FC at Odisha FC",
-       "date": "2026-12-04T11:30Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Mumbai City FC at Bengaluru FC",
-       "date": "2026-11-20T14:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Bengaluru FC at FC GOA",
-       "date": "2026-11-06T14:00Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "Bengaluru FC at NorthEast United FC",
-       "date": "2026-10-30T14:00Z",
-       "for": 11,
-       "against": 1
-      },
-      {
-       "match": "Chennaiyin FC at Bengaluru FC",
-       "date": "2026-10-17T14:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Sporting Club Delhi at Bengaluru FC",
-       "date": "2026-10-10T11:30Z",
-       "for": 7,
-       "against": 1
-      }
-     ]
+   "corners_final": {
+    "Bengaluru FC": 5,
+    "Punjab FC": 4
+   },
+   "odds": [
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
     },
-    "away": {
-     "team": "Punjab FC",
-     "last5": [
-      {
-       "match": "Punjab FC at Kerala Blasters FC",
-       "date": "2026-12-14T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at East Bengal FC",
-       "date": "2026-12-04T14:00Z",
-       "for": 4,
-       "against": 14
-      },
-      {
-       "match": "Punjab FC at NorthEast United FC",
-       "date": "2026-11-30T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Chennaiyin FC",
-       "date": "2026-11-21T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Mohun Bagan Super Giant",
-       "date": "2026-10-31T14:00Z",
-       "for": 6,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "Punjab FC at Kerala Blasters FC",
-       "date": "2026-12-14T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at East Bengal FC",
-       "date": "2026-12-04T14:00Z",
-       "for": 4,
-       "against": 14
-      },
-      {
-       "match": "Punjab FC at NorthEast United FC",
-       "date": "2026-11-30T14:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Chennaiyin FC",
-       "date": "2026-11-21T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Punjab FC at Mohun Bagan Super Giant",
-       "date": "2026-10-31T14:00Z",
-       "for": 6,
-       "against": 7
-      },
-      {
-       "match": "Punjab FC at Churchill Brothers",
-       "date": "2026-10-25T11:30Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Mumbai City FC at Punjab FC",
-       "date": "2026-10-19T14:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Odisha FC at Punjab FC",
-       "date": "2026-10-14T14:00Z",
-       "for": 4,
-       "against": 4
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": 0.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401925378",
    "name": "Mohun Bagan Super Giant at FC GOA",
    "date": "2026-12-22T14:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "18003",
@@ -2248,198 +1125,17 @@
     "id": "20774",
     "name": "Mohun Bagan Super Giant"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "FC GOA",
-     "last5": [
-      {
-       "match": "FC GOA at Churchill Brothers",
-       "date": "2026-12-13T14:00Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "FC GOA at Odisha FC",
-       "date": "2026-12-09T11:30Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Mumbai City FC at FC GOA",
-       "date": "2026-12-05T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "FC GOA at NorthEast United FC",
-       "date": "2026-11-21T14:00Z",
-       "for": 3,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "FC GOA at Churchill Brothers",
-       "date": "2026-12-13T14:00Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "FC GOA at Odisha FC",
-       "date": "2026-12-09T11:30Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Mumbai City FC at FC GOA",
-       "date": "2026-12-05T11:30Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Kerala Blasters FC at FC GOA",
-       "date": "2026-11-29T11:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "FC GOA at NorthEast United FC",
-       "date": "2026-11-21T14:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Bengaluru FC at FC GOA",
-       "date": "2026-11-06T14:00Z",
-       "for": 3,
-       "against": 2
-      },
-      {
-       "match": "FC GOA at Inter Kashi",
-       "date": "2026-11-01T14:00Z",
-       "for": 5,
-       "against": 3
-      },
-      {
-       "match": "Sporting Club Delhi at FC GOA",
-       "date": "2026-10-28T14:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Chennaiyin FC at FC GOA",
-       "date": "2026-10-10T14:00Z",
-       "for": 7,
-       "against": 2
-      }
-     ]
-    },
-    "away": {
-     "team": "Mohun Bagan Super Giant",
-     "last5": [
-      {
-       "match": "Mohun Bagan Super Giant at Mumbai City FC",
-       "date": "2026-12-17T11:30Z",
-       "for": 10,
-       "against": 8
-      },
-      {
-       "match": "Bengaluru FC at Mohun Bagan Super Giant",
-       "date": "2026-12-09T14:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Inter Kashi",
-       "date": "2026-12-05T14:00Z",
-       "for": 5,
-       "against": 0
-      },
-      {
-       "match": "Mohun Bagan Super Giant at East Bengal FC",
-       "date": "2026-11-29T14:00Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Churchill Brothers",
-       "date": "2026-11-22T14:00Z",
-       "for": 2,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Mohun Bagan Super Giant at Mumbai City FC",
-       "date": "2026-12-17T11:30Z",
-       "for": 10,
-       "against": 8
-      },
-      {
-       "match": "Bengaluru FC at Mohun Bagan Super Giant",
-       "date": "2026-12-09T14:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Inter Kashi",
-       "date": "2026-12-05T14:00Z",
-       "for": 5,
-       "against": 0
-      },
-      {
-       "match": "Mohun Bagan Super Giant at East Bengal FC",
-       "date": "2026-11-29T14:00Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Churchill Brothers",
-       "date": "2026-11-22T14:00Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Odisha FC at Mohun Bagan Super Giant",
-       "date": "2026-11-05T14:00Z",
-       "for": 12,
-       "against": 7
-      },
-      {
-       "match": "Punjab FC at Mohun Bagan Super Giant",
-       "date": "2026-10-31T14:00Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "Chennaiyin FC at Mohun Bagan Super Giant",
-       "date": "2026-10-26T14:00Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "Mohun Bagan Super Giant at Sporting Club Delhi",
-       "date": "2026-10-16T14:00Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Mohun Bagan Super Giant at NorthEast United FC",
-       "date": "2026-10-12T14:00Z",
-       "for": 8,
-       "against": 4
-      }
-     ]
+   "corners_final": {
+    "FC GOA": 6,
+    "Mohun Bagan Super Giant": 9
+   },
+   "odds": [
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
     }
-   }
+   ]
   },
   {
    "id": "401901980",
@@ -2455,7 +1151,10 @@
     "id": "7099",
     "name": "Polokwane City FC"
    },
-   "corners_final": {},
+   "corners_final": {
+    "Orlando Pirates": 0,
+    "Polokwane City FC": 0
+   },
    "odds": null
   },
   {
@@ -3936,7 +2635,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OLY -120",
+     "details": "OLY -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5543,98 +4242,527 @@
    ]
   },
   {
-   "id": "401842890",
-   "name": "Örgryte IS at Degerfors IF",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401949905",
+   "name": "Falkenbergs FF at AIK",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
-    "id": "20856",
-    "name": "Degerfors IF"
+    "id": "994",
+    "name": "AIK"
    },
    "away": {
-    "id": "131552",
-    "name": "Örgryte IS"
+    "id": "3630",
+    "name": "Falkenbergs FF"
    },
-   "corners_final": {
-    "Degerfors IF": 5,
-    "Örgryte IS": 2
-   },
-   "odds": [
-    {
-     "details": "DEG +105",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "AIK",
+     "last5": [
+      {
+       "match": "AIK at Kalmar FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 0,
+       "against": 3
+      },
+      {
+       "match": "Degerfors IF at AIK",
+       "date": "2026-11-21T14:00Z",
+       "for": 8,
+       "against": 3
+      },
+      {
+       "match": "BK Häcken at AIK",
+       "date": "2026-11-08T15:30Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "AIK at GAIS",
+       "date": "2026-11-02T18:00Z",
+       "for": 9,
+       "against": 3
+      },
+      {
+       "match": "IF Elfsborg at AIK",
+       "date": "2026-10-27T18:00Z",
+       "for": 2,
+       "against": 10
+      }
+     ],
+     "last10": [
+      {
+       "match": "AIK at Kalmar FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 0,
+       "against": 3
+      },
+      {
+       "match": "Degerfors IF at AIK",
+       "date": "2026-11-21T14:00Z",
+       "for": 8,
+       "against": 3
+      },
+      {
+       "match": "BK Häcken at AIK",
+       "date": "2026-11-08T15:30Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "AIK at GAIS",
+       "date": "2026-11-02T18:00Z",
+       "for": 9,
+       "against": 3
+      },
+      {
+       "match": "IF Elfsborg at AIK",
+       "date": "2026-10-27T18:00Z",
+       "for": 2,
+       "against": 10
+      },
+      {
+       "match": "AIK at IK Sirius",
+       "date": "2026-10-24T13:00Z",
+       "for": 1,
+       "against": 12
+      },
+      {
+       "match": "IFK Göteborg at AIK",
+       "date": "2026-10-17T15:30Z",
+       "for": 3,
+       "against": 4
+      },
+      {
+       "match": "IF Brommapojkarna at AIK",
+       "date": "2026-10-10T13:00Z",
+       "for": 11,
+       "against": 0
+      },
+      {
+       "match": "AIK at Halmstads BK",
+       "date": "2026-09-20T12:00Z",
+       "for": 3,
+       "against": 4
+      },
+      {
+       "match": "Mjällby AIF at AIK",
+       "date": "2026-09-16T17:00Z",
+       "for": 9,
+       "against": 5
+      }
+     ]
     },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
+    "away": {
+     "team": "Falkenbergs FF",
+     "last5": [],
+     "last10": []
     }
-   ]
+   }
   },
   {
-   "id": "401842896",
-   "name": "BK Häcken at Djurgården",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401949907",
+   "name": "Västerås SK at Djurgården",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
     "id": "2339",
     "name": "Djurgården"
    },
    "away": {
-    "id": "7834",
-    "name": "BK Häcken"
+    "id": "22163",
+    "name": "Västerås SK"
    },
-   "corners_final": {
-    "Djurgården": 2,
-    "BK Häcken": 4
-   },
-   "odds": [
-    {
-     "details": "DJU +130",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "Djurgården",
+     "last5": [
+      {
+       "match": "BK Häcken at Djurgården",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 4
+      },
+      {
+       "match": "Djurgården at IK Sirius",
+       "date": "2026-11-22T13:00Z",
+       "for": 6,
+       "against": 3
+      },
+      {
+       "match": "Djurgården at Halmstads BK",
+       "date": "2026-11-08T13:00Z",
+       "for": 7,
+       "against": 8
+      },
+      {
+       "match": "Degerfors IF at Djurgården",
+       "date": "2026-11-01T13:00Z",
+       "for": 5,
+       "against": 1
+      },
+      {
+       "match": "Djurgården at IFK Göteborg",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 5
+      }
+     ],
+     "last10": [
+      {
+       "match": "BK Häcken at Djurgården",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 4
+      },
+      {
+       "match": "Djurgården at IK Sirius",
+       "date": "2026-11-22T13:00Z",
+       "for": 6,
+       "against": 3
+      },
+      {
+       "match": "Djurgården at Halmstads BK",
+       "date": "2026-11-08T13:00Z",
+       "for": 7,
+       "against": 8
+      },
+      {
+       "match": "Degerfors IF at Djurgården",
+       "date": "2026-11-01T13:00Z",
+       "for": 5,
+       "against": 1
+      },
+      {
+       "match": "Djurgården at IFK Göteborg",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 5
+      },
+      {
+       "match": "Örgryte IS at Djurgården",
+       "date": "2026-10-24T15:30Z",
+       "for": 3,
+       "against": 4
+      },
+      {
+       "match": "Djurgården at IF Brommapojkarna",
+       "date": "2026-10-16T17:00Z",
+       "for": 2,
+       "against": 5
+      },
+      {
+       "match": "Djurgården at Hammarby IF",
+       "date": "2026-10-11T12:00Z",
+       "for": 2,
+       "against": 5
+      },
+      {
+       "match": "IF Elfsborg at Djurgården",
+       "date": "2026-09-20T12:00Z",
+       "for": 4,
+       "against": 7
+      }
+     ]
     },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
+    "away": {
+     "team": "Västerås SK",
+     "last5": [
+      {
+       "match": "Hammarby IF at Västerås SK",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 8
+      },
+      {
+       "match": "Västerås SK at GAIS",
+       "date": "2026-11-21T16:30Z",
+       "for": 3,
+       "against": 5
+      },
+      {
+       "match": "Västerås SK at Örgryte IS",
+       "date": "2026-11-07T16:30Z",
+       "for": 11,
+       "against": 5
+      },
+      {
+       "match": "IF Brommapojkarna at Västerås SK",
+       "date": "2026-11-01T15:30Z",
+       "for": 5,
+       "against": 8
+      },
+      {
+       "match": "Västerås SK at Degerfors IF",
+       "date": "2026-10-28T18:00Z",
+       "for": 9,
+       "against": 3
+      }
+     ],
+     "last10": [
+      {
+       "match": "Hammarby IF at Västerås SK",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 8
+      },
+      {
+       "match": "Västerås SK at GAIS",
+       "date": "2026-11-21T16:30Z",
+       "for": 3,
+       "against": 5
+      },
+      {
+       "match": "Västerås SK at Örgryte IS",
+       "date": "2026-11-07T16:30Z",
+       "for": 11,
+       "against": 5
+      },
+      {
+       "match": "IF Brommapojkarna at Västerås SK",
+       "date": "2026-11-01T15:30Z",
+       "for": 5,
+       "against": 8
+      },
+      {
+       "match": "Västerås SK at Degerfors IF",
+       "date": "2026-10-28T18:00Z",
+       "for": 9,
+       "against": 3
+      },
+      {
+       "match": "Halmstads BK at Västerås SK",
+       "date": "2026-10-23T17:00Z",
+       "for": 10,
+       "against": 1
+      },
+      {
+       "match": "Mjällby AIF at Västerås SK",
+       "date": "2026-10-18T12:00Z",
+       "for": 4,
+       "against": 5
+      },
+      {
+       "match": "Västerås SK at IFK Göteborg",
+       "date": "2026-10-09T17:00Z",
+       "for": 6,
+       "against": 2
+      }
+     ]
     }
-   ]
+   }
   },
   {
-   "id": "401842894",
-   "name": "Mjällby AIF at Halmstads BK",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401949904",
+   "name": "Kalmar FF at IF Brommapojkarna",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
-    "id": "3017",
-    "name": "Halmstads BK"
+    "id": "8221",
+    "name": "IF Brommapojkarna"
    },
    "away": {
-    "id": "20301",
-    "name": "Mjällby AIF"
+    "id": "3052",
+    "name": "Kalmar FF"
    },
-   "corners_final": {
-    "Halmstads BK": 6,
-    "Mjällby AIF": 2
-   },
-   "odds": [
-    {
-     "details": "HBK -185",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "IF Brommapojkarna",
+     "last5": [
+      {
+       "match": "IF Brommapojkarna at Malmö FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "Halmstads BK at IF Brommapojkarna",
+       "date": "2026-11-22T15:30Z",
+       "for": 7,
+       "against": 1
+      },
+      {
+       "match": "Mjällby AIF at IF Brommapojkarna",
+       "date": "2026-11-08T15:30Z",
+       "for": 10,
+       "against": 3
+      },
+      {
+       "match": "IF Brommapojkarna at Västerås SK",
+       "date": "2026-11-01T15:30Z",
+       "for": 8,
+       "against": 5
+      },
+      {
+       "match": "BK Häcken at IF Brommapojkarna",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 12
+      }
+     ],
+     "last10": [
+      {
+       "match": "IF Brommapojkarna at Malmö FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "Halmstads BK at IF Brommapojkarna",
+       "date": "2026-11-22T15:30Z",
+       "for": 7,
+       "against": 1
+      },
+      {
+       "match": "Mjällby AIF at IF Brommapojkarna",
+       "date": "2026-11-08T15:30Z",
+       "for": 10,
+       "against": 3
+      },
+      {
+       "match": "IF Brommapojkarna at Västerås SK",
+       "date": "2026-11-01T15:30Z",
+       "for": 8,
+       "against": 5
+      },
+      {
+       "match": "BK Häcken at IF Brommapojkarna",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 12
+      },
+      {
+       "match": "IF Brommapojkarna at Kalmar FF",
+       "date": "2026-10-24T15:30Z",
+       "for": 4,
+       "against": 8
+      },
+      {
+       "match": "Djurgården at IF Brommapojkarna",
+       "date": "2026-10-16T17:00Z",
+       "for": 5,
+       "against": 2
+      },
+      {
+       "match": "IF Brommapojkarna at AIK",
+       "date": "2026-10-10T13:00Z",
+       "for": 0,
+       "against": 11
+      },
+      {
+       "match": "IFK Göteborg at IF Brommapojkarna",
+       "date": "2026-09-19T13:00Z",
+       "for": 7,
+       "against": 8
+      }
+     ]
+    },
+    "away": {
+     "team": "Kalmar FF",
+     "last5": [
+      {
+       "match": "AIK at Kalmar FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 3,
+       "against": 0
+      },
+      {
+       "match": "Kalmar FF at Örgryte IS",
+       "date": "2026-11-23T18:00Z",
+       "for": 1,
+       "against": 1
+      },
+      {
+       "match": "IK Sirius at Kalmar FF",
+       "date": "2026-11-08T15:30Z",
+       "for": 1,
+       "against": 3
+      },
+      {
+       "match": "Kalmar FF at Mjällby AIF",
+       "date": "2026-11-02T18:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "GAIS at Kalmar FF",
+       "date": "2026-10-29T18:00Z",
+       "for": 6,
+       "against": 5
+      }
+     ],
+     "last10": [
+      {
+       "match": "AIK at Kalmar FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 3,
+       "against": 0
+      },
+      {
+       "match": "Kalmar FF at Örgryte IS",
+       "date": "2026-11-23T18:00Z",
+       "for": 1,
+       "against": 1
+      },
+      {
+       "match": "IK Sirius at Kalmar FF",
+       "date": "2026-11-08T15:30Z",
+       "for": 1,
+       "against": 3
+      },
+      {
+       "match": "Kalmar FF at Mjällby AIF",
+       "date": "2026-11-02T18:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "GAIS at Kalmar FF",
+       "date": "2026-10-29T18:00Z",
+       "for": 6,
+       "against": 5
+      },
+      {
+       "match": "IF Brommapojkarna at Kalmar FF",
+       "date": "2026-10-24T15:30Z",
+       "for": 8,
+       "against": 4
+      },
+      {
+       "match": "Kalmar FF at Degerfors IF",
+       "date": "2026-10-19T17:00Z",
+       "for": 4,
+       "against": 10
+      },
+      {
+       "match": "Kalmar FF at Malmö FF",
+       "date": "2026-10-12T17:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "BK Häcken at Kalmar FF",
+       "date": "2026-09-20T12:00Z",
+       "for": 5,
+       "against": 4
+      }
+     ]
     }
-   ]
+   }
   },
   {
-   "id": "401842895",
+   "id": "401950101",
    "name": "GAIS at IF Elfsborg",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
     "id": "529",
@@ -5644,141 +4772,928 @@
     "id": "8222",
     "name": "GAIS"
    },
-   "corners_final": {
-    "IF Elfsborg": 6,
-    "GAIS": 4
-   },
-   "odds": [
-    {
-     "details": "ELF -105",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "IF Elfsborg",
+     "last5": [
+      {
+       "match": "GAIS at IF Elfsborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "IF Elfsborg at BK Häcken",
+       "date": "2026-11-22T13:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "IF Elfsborg at Hammarby IF",
+       "date": "2026-11-06T18:00Z",
+       "for": 2,
+       "against": 4
+      },
+      {
+       "match": "Örgryte IS at IF Elfsborg",
+       "date": "2026-11-01T15:30Z",
+       "for": 12,
+       "against": 1
+      },
+      {
+       "match": "IF Elfsborg at AIK",
+       "date": "2026-10-27T18:00Z",
+       "for": 10,
+       "against": 2
+      }
+     ],
+     "last10": [
+      {
+       "match": "GAIS at IF Elfsborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "IF Elfsborg at BK Häcken",
+       "date": "2026-11-22T13:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "IF Elfsborg at Hammarby IF",
+       "date": "2026-11-06T18:00Z",
+       "for": 2,
+       "against": 4
+      },
+      {
+       "match": "Örgryte IS at IF Elfsborg",
+       "date": "2026-11-01T15:30Z",
+       "for": 12,
+       "against": 1
+      },
+      {
+       "match": "IF Elfsborg at AIK",
+       "date": "2026-10-27T18:00Z",
+       "for": 10,
+       "against": 2
+      },
+      {
+       "match": "Malmö FF at IF Elfsborg",
+       "date": "2026-10-23T17:00Z",
+       "for": 8,
+       "against": 2
+      },
+      {
+       "match": "IF Elfsborg at IK Sirius",
+       "date": "2026-10-18T12:00Z",
+       "for": 8,
+       "against": 6
+      },
+      {
+       "match": "Halmstads BK at IF Elfsborg",
+       "date": "2026-10-12T17:00Z",
+       "for": 8,
+       "against": 4
+      },
+      {
+       "match": "IF Elfsborg at Djurgården",
+       "date": "2026-09-20T12:00Z",
+       "for": 7,
+       "against": 4
+      }
+     ]
     },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
+    "away": {
+     "team": "GAIS",
+     "last5": [
+      {
+       "match": "GAIS at IF Elfsborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Västerås SK at GAIS",
+       "date": "2026-11-21T16:30Z",
+       "for": 5,
+       "against": 3
+      },
+      {
+       "match": "GAIS at Degerfors IF",
+       "date": "2026-11-07T16:30Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "AIK at GAIS",
+       "date": "2026-11-02T18:00Z",
+       "for": 3,
+       "against": 9
+      },
+      {
+       "match": "GAIS at Kalmar FF",
+       "date": "2026-10-29T18:00Z",
+       "for": 5,
+       "against": 6
+      }
+     ],
+     "last10": [
+      {
+       "match": "GAIS at IF Elfsborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Västerås SK at GAIS",
+       "date": "2026-11-21T16:30Z",
+       "for": 5,
+       "against": 3
+      },
+      {
+       "match": "GAIS at Degerfors IF",
+       "date": "2026-11-07T16:30Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "AIK at GAIS",
+       "date": "2026-11-02T18:00Z",
+       "for": 3,
+       "against": 9
+      },
+      {
+       "match": "GAIS at Kalmar FF",
+       "date": "2026-10-29T18:00Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "IFK Göteborg at GAIS",
+       "date": "2026-10-25T13:00Z",
+       "for": 8,
+       "against": 6
+      },
+      {
+       "match": "GAIS at Örgryte IS",
+       "date": "2026-10-18T14:30Z",
+       "for": 6,
+       "against": 3
+      },
+      {
+       "match": "IK Sirius at GAIS",
+       "date": "2026-10-10T13:00Z",
+       "for": 8,
+       "against": 8
+      },
+      {
+       "match": "GAIS at Mjällby AIF",
+       "date": "2026-09-20T14:30Z",
+       "for": 0,
+       "against": 5
+      },
+      {
+       "match": "GAIS at Djurgården",
+       "date": "2026-09-14T17:00Z",
+       "for": 2,
+       "against": 2
+      }
+     ]
     }
-   ]
+   }
   },
   {
-   "id": "401842893",
-   "name": "IK Sirius at IFK Göteborg",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401950105",
+   "name": "IFK Norrköping at IFK Göteborg",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
     "id": "2556",
     "name": "IFK Göteborg"
    },
    "away": {
-    "id": "8547",
-    "name": "IK Sirius"
+    "id": "8544",
+    "name": "IFK Norrköping"
    },
-   "corners_final": {
-    "IFK Göteborg": 3,
-    "IK Sirius": 0
-   },
-   "odds": [
-    {
-     "details": "SIR -115",
-     "overUnder": 2.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "IFK Göteborg",
+     "last5": [
+      {
+       "match": "IK Sirius at IFK Göteborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 3,
+       "against": 0
+      },
+      {
+       "match": "IFK Göteborg at Hammarby IF",
+       "date": "2026-11-23T18:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Malmö FF at IFK Göteborg",
+       "date": "2026-11-08T13:00Z",
+       "for": 6,
+       "against": 3
+      },
+      {
+       "match": "IFK Göteborg at BK Häcken",
+       "date": "2026-11-01T15:30Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "Djurgården at IFK Göteborg",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 5
+      }
+     ],
+     "last10": [
+      {
+       "match": "IK Sirius at IFK Göteborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 3,
+       "against": 0
+      },
+      {
+       "match": "IFK Göteborg at Hammarby IF",
+       "date": "2026-11-23T18:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Malmö FF at IFK Göteborg",
+       "date": "2026-11-08T13:00Z",
+       "for": 6,
+       "against": 3
+      },
+      {
+       "match": "IFK Göteborg at BK Häcken",
+       "date": "2026-11-01T15:30Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "Djurgården at IFK Göteborg",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 5
+      },
+      {
+       "match": "IFK Göteborg at GAIS",
+       "date": "2026-10-25T13:00Z",
+       "for": 6,
+       "against": 8
+      },
+      {
+       "match": "IFK Göteborg at AIK",
+       "date": "2026-10-17T15:30Z",
+       "for": 4,
+       "against": 3
+      },
+      {
+       "match": "Västerås SK at IFK Göteborg",
+       "date": "2026-10-09T17:00Z",
+       "for": 2,
+       "against": 6
+      },
+      {
+       "match": "IFK Göteborg at IF Brommapojkarna",
+       "date": "2026-09-19T13:00Z",
+       "for": 8,
+       "against": 7
+      }
+     ]
     },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
+    "away": {
+     "team": "IFK Norrköping",
+     "last5": [],
+     "last10": []
     }
-   ]
+   }
   },
   {
-   "id": "401842892",
-   "name": "AIK at Kalmar FF",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
-   "leagues": [],
-   "home": {
-    "id": "3052",
-    "name": "Kalmar FF"
-   },
-   "away": {
-    "id": "994",
-    "name": "AIK"
-   },
-   "corners_final": {
-    "Kalmar FF": 3,
-    "AIK": 0
-   },
-   "odds": [
-    {
-     "details": "KFF -105",
-     "overUnder": 3.5,
-     "provider": "DraftKings"
-    },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
-    }
-   ]
-  },
-  {
-   "id": "401842891",
-   "name": "IF Brommapojkarna at Malmö FF",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401949916",
+   "name": "IK Sirius at Malmö FF",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
     "id": "2720",
     "name": "Malmö FF"
    },
    "away": {
-    "id": "8221",
-    "name": "IF Brommapojkarna"
+    "id": "8547",
+    "name": "IK Sirius"
    },
-   "corners_final": {
-    "Malmö FF": 7,
-    "IF Brommapojkarna": 7
-   },
-   "odds": [
-    {
-     "details": "MAL -225",
-     "overUnder": 3.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "Malmö FF",
+     "last5": [
+      {
+       "match": "IF Brommapojkarna at Malmö FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "Malmö FF at Mjällby AIF",
+       "date": "2026-11-21T14:00Z",
+       "for": 8,
+       "against": 4
+      },
+      {
+       "match": "Malmö FF at IFK Göteborg",
+       "date": "2026-11-08T13:00Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "Hammarby IF at Malmö FF",
+       "date": "2026-11-01T13:00Z",
+       "for": 1,
+       "against": 5
+      },
+      {
+       "match": "Malmö FF at Halmstads BK",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 6
+      }
+     ],
+     "last10": [
+      {
+       "match": "IF Brommapojkarna at Malmö FF",
+       "date": "2026-11-29T14:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "Malmö FF at Mjällby AIF",
+       "date": "2026-11-21T14:00Z",
+       "for": 8,
+       "against": 4
+      },
+      {
+       "match": "Malmö FF at IFK Göteborg",
+       "date": "2026-11-08T13:00Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "Hammarby IF at Malmö FF",
+       "date": "2026-11-01T13:00Z",
+       "for": 1,
+       "against": 5
+      },
+      {
+       "match": "Malmö FF at Halmstads BK",
+       "date": "2026-10-28T18:00Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "Malmö FF at IF Elfsborg",
+       "date": "2026-10-23T17:00Z",
+       "for": 2,
+       "against": 8
+      },
+      {
+       "match": "BK Häcken at Malmö FF",
+       "date": "2026-10-18T14:30Z",
+       "for": 13,
+       "against": 5
+      },
+      {
+       "match": "Kalmar FF at Malmö FF",
+       "date": "2026-10-12T17:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "Malmö FF at Västerås SK",
+       "date": "2026-09-19T13:00Z",
+       "for": 7,
+       "against": 3
+      }
+     ]
     },
-    {
-     "details": null,
-     "overUnder": null,
-     "provider": "Bet 365"
+    "away": {
+     "team": "IK Sirius",
+     "last5": [
+      {
+       "match": "IK Sirius at IFK Göteborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 0,
+       "against": 3
+      },
+      {
+       "match": "Djurgården at IK Sirius",
+       "date": "2026-11-22T13:00Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "IK Sirius at Kalmar FF",
+       "date": "2026-11-08T15:30Z",
+       "for": 3,
+       "against": 1
+      },
+      {
+       "match": "Halmstads BK at IK Sirius",
+       "date": "2026-11-03T18:00Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "IK Sirius at Hammarby IF",
+       "date": "2026-10-29T17:30Z",
+       "for": 8,
+       "against": 10
+      }
+     ],
+     "last10": [
+      {
+       "match": "IK Sirius at IFK Göteborg",
+       "date": "2026-11-29T14:00Z",
+       "for": 0,
+       "against": 3
+      },
+      {
+       "match": "Djurgården at IK Sirius",
+       "date": "2026-11-22T13:00Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "IK Sirius at Kalmar FF",
+       "date": "2026-11-08T15:30Z",
+       "for": 3,
+       "against": 1
+      },
+      {
+       "match": "Halmstads BK at IK Sirius",
+       "date": "2026-11-03T18:00Z",
+       "for": 5,
+       "against": 4
+      },
+      {
+       "match": "IK Sirius at Hammarby IF",
+       "date": "2026-10-29T17:30Z",
+       "for": 8,
+       "against": 10
+      },
+      {
+       "match": "AIK at IK Sirius",
+       "date": "2026-10-24T13:00Z",
+       "for": 12,
+       "against": 1
+      },
+      {
+       "match": "IF Elfsborg at IK Sirius",
+       "date": "2026-10-18T12:00Z",
+       "for": 6,
+       "against": 8
+      },
+      {
+       "match": "IK Sirius at GAIS",
+       "date": "2026-10-10T13:00Z",
+       "for": 8,
+       "against": 8
+      },
+      {
+       "match": "IK Sirius at Örgryte IS",
+       "date": "2026-09-19T15:30Z",
+       "for": 4,
+       "against": 5
+      }
+     ]
     }
-   ]
+   }
   },
   {
-   "id": "401842897",
-   "name": "Hammarby IF at Västerås SK",
-   "date": "2026-11-29T14:00Z",
-   "state": "post",
+   "id": "401949909",
+   "name": "BK Häcken at Mjällby AIF",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
    "leagues": [],
    "home": {
-    "id": "22163",
-    "name": "Västerås SK"
+    "id": "20301",
+    "name": "Mjällby AIF"
+   },
+   "away": {
+    "id": "7834",
+    "name": "BK Häcken"
+   },
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "Mjällby AIF",
+     "last5": [
+      {
+       "match": "Mjällby AIF at Atalanta",
+       "date": "2026-12-17T20:00Z",
+       "for": 3,
+       "against": 8
+      },
+      {
+       "match": "Pafos at Mjällby AIF",
+       "date": "2026-12-10T20:00Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "Mjällby AIF at Halmstads BK",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 6
+      },
+      {
+       "match": "Mjällby AIF at Kairat Almaty",
+       "date": "2026-11-26T15:30Z",
+       "for": 5,
+       "against": 3
+      },
+      {
+       "match": "Malmö FF at Mjällby AIF",
+       "date": "2026-11-21T14:00Z",
+       "for": 4,
+       "against": 8
+      }
+     ],
+     "last10": [
+      {
+       "match": "Mjällby AIF at Atalanta",
+       "date": "2026-12-17T20:00Z",
+       "for": 3,
+       "against": 8
+      },
+      {
+       "match": "Pafos at Mjällby AIF",
+       "date": "2026-12-10T20:00Z",
+       "for": 5,
+       "against": 6
+      },
+      {
+       "match": "Mjällby AIF at Halmstads BK",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 6
+      },
+      {
+       "match": "Mjällby AIF at Kairat Almaty",
+       "date": "2026-11-26T15:30Z",
+       "for": 5,
+       "against": 3
+      },
+      {
+       "match": "Malmö FF at Mjällby AIF",
+       "date": "2026-11-21T14:00Z",
+       "for": 4,
+       "against": 8
+      },
+      {
+       "match": "Mjällby AIF at IF Brommapojkarna",
+       "date": "2026-11-08T15:30Z",
+       "for": 3,
+       "against": 10
+      },
+      {
+       "match": "Borac Banja Luka at Mjällby AIF",
+       "date": "2026-11-05T17:45Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Kalmar FF at Mjällby AIF",
+       "date": "2026-11-02T18:00Z",
+       "for": 4,
+       "against": 6
+      },
+      {
+       "match": "Mjällby AIF at Örgryte IS",
+       "date": "2026-10-29T18:00Z",
+       "for": 3,
+       "against": 3
+      },
+      {
+       "match": "Hammarby IF at Mjällby AIF",
+       "date": "2026-10-25T15:30Z",
+       "for": 5,
+       "against": 8
+      }
+     ]
+    },
+    "away": {
+     "team": "BK Häcken",
+     "last5": [
+      {
+       "match": "BK Häcken at Djurgården",
+       "date": "2026-11-29T14:00Z",
+       "for": 4,
+       "against": 2
+      },
+      {
+       "match": "IF Elfsborg at BK Häcken",
+       "date": "2026-11-22T13:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "BK Häcken at AIK",
+       "date": "2026-11-08T15:30Z",
+       "for": 4,
+       "against": 5
+      },
+      {
+       "match": "IFK Göteborg at BK Häcken",
+       "date": "2026-11-01T15:30Z",
+       "for": 6,
+       "against": 5
+      },
+      {
+       "match": "BK Häcken at IF Brommapojkarna",
+       "date": "2026-10-28T18:00Z",
+       "for": 12,
+       "against": 5
+      }
+     ],
+     "last10": [
+      {
+       "match": "BK Häcken at Djurgården",
+       "date": "2026-11-29T14:00Z",
+       "for": 4,
+       "against": 2
+      },
+      {
+       "match": "IF Elfsborg at BK Häcken",
+       "date": "2026-11-22T13:00Z",
+       "for": 7,
+       "against": 7
+      },
+      {
+       "match": "BK Häcken at AIK",
+       "date": "2026-11-08T15:30Z",
+       "for": 4,
+       "against": 5
+      },
+      {
+       "match": "IFK Göteborg at BK Häcken",
+       "date": "2026-11-01T15:30Z",
+       "for": 6,
+       "against": 5
+      },
+      {
+       "match": "BK Häcken at IF Brommapojkarna",
+       "date": "2026-10-28T18:00Z",
+       "for": 12,
+       "against": 5
+      },
+      {
+       "match": "Degerfors IF at BK Häcken",
+       "date": "2026-10-24T13:00Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "BK Häcken at Malmö FF",
+       "date": "2026-10-18T14:30Z",
+       "for": 5,
+       "against": 13
+      },
+      {
+       "match": "Örgryte IS at BK Häcken",
+       "date": "2026-10-11T14:30Z",
+       "for": 9,
+       "against": 2
+      },
+      {
+       "match": "BK Häcken at Kalmar FF",
+       "date": "2026-09-20T12:00Z",
+       "for": 4,
+       "against": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "401949939",
+   "name": "Hammarby IF at Örgryte IS",
+   "date": "2027-04-04T18:00Z",
+   "state": "pre",
+   "leagues": [],
+   "home": {
+    "id": "131552",
+    "name": "Örgryte IS"
    },
    "away": {
     "id": "2495",
     "name": "Hammarby IF"
    },
-   "corners_final": {
-    "Västerås SK": 2,
-    "Hammarby IF": 8
-   },
-   "odds": [
-    {
-     "details": "HAM -340",
-     "overUnder": 3.5,
-     "provider": "DraftKings"
+   "corners_final": null,
+   "odds": null,
+   "corner_history": {
+    "home": {
+     "team": "Örgryte IS",
+     "last5": [
+      {
+       "match": "Varbergs BoIS FC at Örgryte IS",
+       "date": "2026-12-06T13:00Z",
+       "for": 7,
+       "against": 6
+      },
+      {
+       "match": "Örgryte IS at Varbergs BoIS FC",
+       "date": "2026-12-03T18:00Z",
+       "for": 2,
+       "against": 7
+      },
+      {
+       "match": "Örgryte IS at Degerfors IF",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 5
+      },
+      {
+       "match": "Kalmar FF at Örgryte IS",
+       "date": "2026-11-23T18:00Z",
+       "for": 1,
+       "against": 1
+      },
+      {
+       "match": "Västerås SK at Örgryte IS",
+       "date": "2026-11-07T16:30Z",
+       "for": 5,
+       "against": 11
+      }
+     ],
+     "last10": [
+      {
+       "match": "Varbergs BoIS FC at Örgryte IS",
+       "date": "2026-12-06T13:00Z",
+       "for": 7,
+       "against": 6
+      },
+      {
+       "match": "Örgryte IS at Varbergs BoIS FC",
+       "date": "2026-12-03T18:00Z",
+       "for": 2,
+       "against": 7
+      },
+      {
+       "match": "Örgryte IS at Degerfors IF",
+       "date": "2026-11-29T14:00Z",
+       "for": 2,
+       "against": 5
+      },
+      {
+       "match": "Kalmar FF at Örgryte IS",
+       "date": "2026-11-23T18:00Z",
+       "for": 1,
+       "against": 1
+      },
+      {
+       "match": "Västerås SK at Örgryte IS",
+       "date": "2026-11-07T16:30Z",
+       "for": 5,
+       "against": 11
+      },
+      {
+       "match": "Örgryte IS at IF Elfsborg",
+       "date": "2026-11-01T15:30Z",
+       "for": 1,
+       "against": 12
+      },
+      {
+       "match": "Mjällby AIF at Örgryte IS",
+       "date": "2026-10-29T18:00Z",
+       "for": 3,
+       "against": 3
+      },
+      {
+       "match": "Örgryte IS at Djurgården",
+       "date": "2026-10-24T15:30Z",
+       "for": 4,
+       "against": 3
+      },
+      {
+       "match": "GAIS at Örgryte IS",
+       "date": "2026-10-18T14:30Z",
+       "for": 3,
+       "against": 6
+      },
+      {
+       "match": "Örgryte IS at BK Häcken",
+       "date": "2026-10-11T14:30Z",
+       "for": 2,
+       "against": 9
+      }
+     ]
+    },
+    "away": {
+     "team": "Hammarby IF",
+     "last5": [
+      {
+       "match": "Hammarby IF at Västerås SK",
+       "date": "2026-11-29T14:00Z",
+       "for": 8,
+       "against": 2
+      },
+      {
+       "match": "IFK Göteborg at Hammarby IF",
+       "date": "2026-11-23T18:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "IF Elfsborg at Hammarby IF",
+       "date": "2026-11-06T18:00Z",
+       "for": 4,
+       "against": 2
+      },
+      {
+       "match": "Hammarby IF at Malmö FF",
+       "date": "2026-11-01T13:00Z",
+       "for": 5,
+       "against": 1
+      },
+      {
+       "match": "IK Sirius at Hammarby IF",
+       "date": "2026-10-29T17:30Z",
+       "for": 10,
+       "against": 8
+      }
+     ],
+     "last10": [
+      {
+       "match": "Hammarby IF at Västerås SK",
+       "date": "2026-11-29T14:00Z",
+       "for": 8,
+       "against": 2
+      },
+      {
+       "match": "IFK Göteborg at Hammarby IF",
+       "date": "2026-11-23T18:00Z",
+       "for": 6,
+       "against": 4
+      },
+      {
+       "match": "IF Elfsborg at Hammarby IF",
+       "date": "2026-11-06T18:00Z",
+       "for": 4,
+       "against": 2
+      },
+      {
+       "match": "Hammarby IF at Malmö FF",
+       "date": "2026-11-01T13:00Z",
+       "for": 5,
+       "against": 1
+      },
+      {
+       "match": "IK Sirius at Hammarby IF",
+       "date": "2026-10-29T17:30Z",
+       "for": 10,
+       "against": 8
+      },
+      {
+       "match": "Hammarby IF at Mjällby AIF",
+       "date": "2026-10-25T15:30Z",
+       "for": 8,
+       "against": 5
+      },
+      {
+       "match": "Hammarby IF at Halmstads BK",
+       "date": "2026-10-18T14:30Z",
+       "for": 11,
+       "against": 3
+      },
+      {
+       "match": "Djurgården at Hammarby IF",
+       "date": "2026-10-11T12:00Z",
+       "for": 5,
+       "against": 2
+      },
+      {
+       "match": "Hammarby IF at Degerfors IF",
+       "date": "2026-09-20T14:30Z",
+       "for": 6,
+       "against": 1
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "id": "744443",
