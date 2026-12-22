@@ -773,6 +773,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880833"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-22T12:48:39.270091+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401945609",
+     "home": "Tigres UANL",
+     "away": "FC Juárez",
+     "kickoff_ist": "22.12.2026 17:00",
+     "league": "2026 Club Friendly",
+     "pick": 10.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401945609"
+    },
+    {
+     "id": "401936575",
+     "home": "Notts County",
+     "away": "Blackpool",
+     "kickoff_ist": "22.12.2026 22:00",
+     "league": "2026-27 EFL Trophy, Round of 32",
+     "pick": 8.5,
+     "pick_prob": 69,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401936575"
+    }
+   ]
   }
  ],
  "results": [
@@ -1434,13 +1464,43 @@
    "won": false,
    "score": "2-2",
    "checked_at": "2026-12-21T12:54:42.933440+03:00"
+  },
+  {
+   "id": "401879202",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "pick": 9.5,
+   "pick_prob": 63,
+   "final_corners": {
+    "Chelsea": 8,
+    "Aston Villa": 0
+   },
+   "total": 8,
+   "won": false,
+   "score": "0-2",
+   "checked_at": "2026-12-22T12:48:40.169840+03:00"
+  },
+  {
+   "id": "401882765",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "pick": 9.5,
+   "pick_prob": 63,
+   "final_corners": {
+    "Athletic Club": 5,
+    "Real Betis": 3
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2026-12-22T12:48:40.384567+03:00"
   }
  ],
  "stats": {
-  "total": 44,
+  "total": 46,
   "won": 19,
-  "lost": 25,
-  "rate": 43,
-  "updated_at": "2026-12-22T00:29:06.694075+03:00"
+  "lost": 27,
+  "rate": 41,
+  "updated_at": "2026-12-22T12:48:41.018312+03:00"
  }
 }
