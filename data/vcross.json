@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:55:19.744723+03:00",
+ "generated_at": "2026-12-24T00:33:59.667783+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
@@ -89,18 +89,6 @@
    "cross": null
   },
   {
-   "id": "401942555",
-   "home": "Puebla",
-   "away": "Necaxa",
-   "kickoff_ist": "24.12.2026 00:30",
-   "league": "2026 Club Friendly",
-   "our_pick": 9.5,
-   "our_prob": 69,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942555",
-   "cross": null
-  },
-  {
    "id": "401880073",
    "home": "Charlton Athletic",
    "away": "Southampton",
@@ -182,18 +170,6 @@
    "our_prob": 67,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401949907",
-   "cross": null
-  },
-  {
-   "id": "401896717",
-   "home": "Olympiacos",
-   "away": "AEK Athens",
-   "kickoff_ist": "23.12.2026 21:00",
-   "league": "Super League (Yunanistan)",
-   "our_pick": 8.5,
-   "our_prob": 66,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401896717",
    "cross": null
   },
   {
@@ -566,30 +542,6 @@
    "our_prob": 60,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880076",
-   "cross": null
-  },
-  {
-   "id": "401878501",
-   "home": "Arbroath",
-   "away": "Inverness Caledonian Thistle",
-   "kickoff_ist": "23.12.2026 22:30",
-   "league": "2026-27 Scottish Championship",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878501",
-   "cross": null
-  },
-  {
-   "id": "401878500",
-   "home": "Ayr United",
-   "away": "Greenock Morton",
-   "kickoff_ist": "23.12.2026 22:45",
-   "league": "2026-27 Scottish Championship",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878500",
    "cross": null
   },
   {

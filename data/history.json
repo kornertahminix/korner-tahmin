@@ -821,6 +821,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401944636"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-24T00:33:57.461147+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401942562",
+     "home": "Querétaro",
+     "away": "Atlante",
+     "kickoff_ist": "24.12.2026 00:00",
+     "league": "2026 Club Friendly",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942562"
+    }
+   ]
   }
  ],
  "results": [
@@ -1564,6 +1582,6 @@
   "won": 22,
   "lost": 27,
   "rate": 45,
-  "updated_at": "2026-12-23T12:55:19.141396+03:00"
+  "updated_at": "2026-12-24T00:33:58.927283+03:00"
  }
 }

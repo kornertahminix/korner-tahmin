@@ -1,20 +1,114 @@
 {
- "generated_at": "2026-12-23T12:55:18.147971+03:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T00:33:57.458297+03:00",
+ "today": "2026-12-24",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
   "scanned": 144,
-  "today_scanned": 11,
-  "analyzed": 58,
-  "eligible": 58,
-  "confident": 29,
+  "today_scanned": 5,
+  "analyzed": 54,
+  "eligible": 54,
+  "confident": 28,
   "skipped": 0,
-  "today_analyzed": 3,
-  "today_eligible": 3,
-  "today_confident": 0
+  "today_analyzed": 1,
+  "today_eligible": 1,
+  "today_confident": 1
  },
- "top3": [],
- "best_pick": null,
+ "top3": [
+  {
+   "id": "401942562",
+   "home": "Querétaro",
+   "away": "Atlante",
+   "date_utc": "2026-12-23T21:00Z",
+   "kickoff_ist": "24.12.2026 00:00",
+   "is_today": true,
+   "league": "2026 Club Friendly",
+   "expected_total": 11.5,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 81,
+    "9.5": 71,
+    "10.5": 60,
+    "11.5": 48
+   },
+   "pick": 9.5,
+   "pick_prob": 71,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Atlante 7.0 kazandı / 5.0 verdi",
+    "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.5 → birleşik 11.5",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 7.2,
+     "agst5": 4.0,
+     "for10": 5.7,
+     "agst10": 5.3,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.4,
+     "agst5": 5.4,
+     "for10": 7.0,
+     "agst10": 5.0,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401942562",
+   "skip": null
+  }
+ ],
+ "best_pick": {
+  "id": "401942562",
+  "home": "Querétaro",
+  "away": "Atlante",
+  "date_utc": "2026-12-23T21:00Z",
+  "kickoff_ist": "24.12.2026 00:00",
+  "is_today": true,
+  "league": "2026 Club Friendly",
+  "expected_total": 11.5,
+  "expected_range": "11-12",
+  "probs": {
+   "8.5": 81,
+   "9.5": 71,
+   "10.5": 60,
+   "11.5": 48
+  },
+  "pick": 9.5,
+  "pick_prob": 71,
+  "confidence": "Yüksek",
+  "reasons": [
+   "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Atlante 7.0 kazandı / 5.0 verdi",
+   "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.5 → birleşik 11.5",
+   "Veri derinliği: 9 maç (min takımda)"
+  ],
+  "min_data_matches": 9,
+  "form_tension": 0.0,
+  "rates": {
+   "home": {
+    "for5": 7.2,
+    "agst5": 4.0,
+    "for10": 5.7,
+    "agst10": 5.3,
+    "n10": 9,
+    "n5": 5
+   },
+   "away": {
+    "for5": 6.4,
+    "agst5": 5.4,
+    "for10": 7.0,
+    "agst10": 5.0,
+    "n10": 9,
+    "n5": 5
+   }
+  },
+  "url": "https://www.espn.com/soccer/match/_/gameId/401942562",
+  "skip": null
+ },
  "all_eligible": [
   {
    "id": "401876364",
@@ -69,7 +163,7 @@
    "away": "Atlante",
    "date_utc": "2026-12-23T21:00Z",
    "kickoff_ist": "24.12.2026 00:00",
-   "is_today": false,
+   "is_today": true,
    "league": "2026 Club Friendly",
    "expected_total": 11.5,
    "expected_range": "11-12",
@@ -343,53 +437,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401949916",
-   "skip": null
-  },
-  {
-   "id": "401942555",
-   "home": "Puebla",
-   "away": "Necaxa",
-   "date_utc": "2026-12-23T21:30Z",
-   "kickoff_ist": "24.12.2026 00:30",
-   "is_today": false,
-   "league": "2026 Club Friendly",
-   "expected_total": 11.3,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 80,
-    "9.5": 69,
-    "10.5": 58,
-    "11.5": 46
-   },
-   "pick": 9.5,
-   "pick_prob": 69,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Puebla 3.2 korner kazandı / 7.7 verdi; Necaxa 5.6 kazandı / 6.1 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.3 → birleşik 11.3",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 2.8,
-     "agst5": 6.8,
-     "for10": 3.2,
-     "agst10": 7.7,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.8,
-     "agst5": 7.4,
-     "for10": 5.6,
-     "agst10": 6.1,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942555",
    "skip": null
   },
   {
@@ -719,53 +766,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401949907",
-   "skip": null
-  },
-  {
-   "id": "401896717",
-   "home": "Olympiacos",
-   "away": "AEK Athens",
-   "date_utc": "2026-12-23T18:00Z",
-   "kickoff_ist": "23.12.2026 21:00",
-   "is_today": true,
-   "league": "Super League (Yunanistan)",
-   "expected_total": 9.9,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 66,
-    "9.5": 53,
-    "10.5": 41,
-    "11.5": 29
-   },
-   "pick": 8.5,
-   "pick_prob": 66,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Olympiacos 6.4 korner kazandı / 3.2 verdi; AEK Athens 5.5 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 9.6 → birleşik 9.9",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.8,
-   "rates": {
-    "home": {
-     "for5": 8.2,
-     "agst5": 3.0,
-     "for10": 6.4,
-     "agst10": 3.2,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.0,
-     "agst5": 3.6,
-     "for10": 5.5,
-     "agst10": 4.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401896717",
    "skip": null
   },
   {
@@ -2226,100 +2226,6 @@
    "skip": null
   },
   {
-   "id": "401878501",
-   "home": "Arbroath",
-   "away": "Inverness Caledonian Thistle",
-   "date_utc": "2026-12-23T19:30Z",
-   "kickoff_ist": "23.12.2026 22:30",
-   "is_today": true,
-   "league": "2026-27 Scottish Championship",
-   "expected_total": 8.3,
-   "expected_range": "8-9",
-   "probs": {
-    "8.5": 45,
-    "9.5": 32,
-    "10.5": 21,
-    "11.5": 13
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Arbroath 3.4 korner kazandı / 3.1 verdi; Inverness Caledonian Thistle 4.9 kazandı / 1.7 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 6.6 → birleşik 8.3",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 4.3,
-   "rates": {
-    "home": {
-     "for5": 5.0,
-     "agst5": 5.0,
-     "for10": 3.4,
-     "agst10": 3.1,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 8.8,
-     "agst5": 3.0,
-     "for10": 4.9,
-     "agst10": 1.7,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878501",
-   "skip": null
-  },
-  {
-   "id": "401878500",
-   "home": "Ayr United",
-   "away": "Greenock Morton",
-   "date_utc": "2026-12-23T19:45Z",
-   "kickoff_ist": "23.12.2026 22:45",
-   "is_today": true,
-   "league": "2026-27 Scottish Championship",
-   "expected_total": 6.5,
-   "expected_range": "6-7",
-   "probs": {
-    "8.5": 21,
-    "9.5": 12,
-    "10.5": 7,
-    "11.5": 3
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Ayr United 2.1 korner kazandı / 2.9 verdi; Greenock Morton 1.9 kazandı / 3.5 verdi",
-    "Son 5 form ağırlığı: beklenen 8.4 vs sezon-10 ort 5.2 → birleşik 6.5",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 3.2,
-   "rates": {
-    "home": {
-     "for5": 3.6,
-     "agst5": 4.6,
-     "for10": 2.1,
-     "agst10": 2.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.6,
-     "for10": 1.9,
-     "agst10": 3.5,
-     "n10": 8,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878500",
-   "skip": null
-  },
-  {
    "id": "401878734",
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
@@ -2745,144 +2651,50 @@
  ],
  "today_eligible": [
   {
-   "id": "401896717",
-   "home": "Olympiacos",
-   "away": "AEK Athens",
-   "date_utc": "2026-12-23T18:00Z",
-   "kickoff_ist": "23.12.2026 21:00",
+   "id": "401942562",
+   "home": "Querétaro",
+   "away": "Atlante",
+   "date_utc": "2026-12-23T21:00Z",
+   "kickoff_ist": "24.12.2026 00:00",
    "is_today": true,
-   "league": "Super League (Yunanistan)",
-   "expected_total": 9.9,
-   "expected_range": "9-10",
+   "league": "2026 Club Friendly",
+   "expected_total": 11.5,
+   "expected_range": "11-12",
    "probs": {
-    "8.5": 66,
-    "9.5": 53,
-    "10.5": 41,
-    "11.5": 29
+    "8.5": 81,
+    "9.5": 71,
+    "10.5": 60,
+    "11.5": 48
    },
-   "pick": 8.5,
-   "pick_prob": 66,
-   "confidence": "Düşük",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Olympiacos 6.4 korner kazandı / 3.2 verdi; AEK Athens 5.5 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 9.6 → birleşik 9.9",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.8,
-   "rates": {
-    "home": {
-     "for5": 8.2,
-     "agst5": 3.0,
-     "for10": 6.4,
-     "agst10": 3.2,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.0,
-     "agst5": 3.6,
-     "for10": 5.5,
-     "agst10": 4.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401896717",
-   "skip": null
-  },
-  {
-   "id": "401878501",
-   "home": "Arbroath",
-   "away": "Inverness Caledonian Thistle",
-   "date_utc": "2026-12-23T19:30Z",
-   "kickoff_ist": "23.12.2026 22:30",
-   "is_today": true,
-   "league": "2026-27 Scottish Championship",
-   "expected_total": 8.3,
-   "expected_range": "8-9",
-   "probs": {
-    "8.5": 45,
-    "9.5": 32,
-    "10.5": 21,
-    "11.5": 13
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Arbroath 3.4 korner kazandı / 3.1 verdi; Inverness Caledonian Thistle 4.9 kazandı / 1.7 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 6.6 → birleşik 8.3",
+    "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Atlante 7.0 kazandı / 5.0 verdi",
+    "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.5 → birleşik 11.5",
     "Veri derinliği: 9 maç (min takımda)"
    ],
    "min_data_matches": 9,
-   "form_tension": 4.3,
+   "form_tension": 0.0,
    "rates": {
     "home": {
-     "for5": 5.0,
-     "agst5": 5.0,
-     "for10": 3.4,
-     "agst10": 3.1,
+     "for5": 7.2,
+     "agst5": 4.0,
+     "for10": 5.7,
+     "agst10": 5.3,
      "n10": 9,
      "n5": 5
     },
     "away": {
-     "for5": 8.8,
-     "agst5": 3.0,
-     "for10": 4.9,
-     "agst10": 1.7,
+     "for5": 6.4,
+     "agst5": 5.4,
+     "for10": 7.0,
+     "agst10": 5.0,
      "n10": 9,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878501",
-   "skip": null
-  },
-  {
-   "id": "401878500",
-   "home": "Ayr United",
-   "away": "Greenock Morton",
-   "date_utc": "2026-12-23T19:45Z",
-   "kickoff_ist": "23.12.2026 22:45",
-   "is_today": true,
-   "league": "2026-27 Scottish Championship",
-   "expected_total": 6.5,
-   "expected_range": "6-7",
-   "probs": {
-    "8.5": 21,
-    "9.5": 12,
-    "10.5": 7,
-    "11.5": 3
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Ayr United 2.1 korner kazandı / 2.9 verdi; Greenock Morton 1.9 kazandı / 3.5 verdi",
-    "Son 5 form ağırlığı: beklenen 8.4 vs sezon-10 ort 5.2 → birleşik 6.5",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 3.2,
-   "rates": {
-    "home": {
-     "for5": 3.6,
-     "agst5": 4.6,
-     "for10": 2.1,
-     "agst10": 2.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.6,
-     "for10": 1.9,
-     "agst10": 3.5,
-     "n10": 8,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878500",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401942562",
    "skip": null
   }
  ],

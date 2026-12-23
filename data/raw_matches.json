@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T09:48:30.063570+00:00",
+ "fetched_at": "2026-12-23T21:27:32.939250+00:00",
  "matches": [
   {
    "id": "401939382",
@@ -39,7 +39,7 @@
    "id": "401945375",
    "name": "Gremio Prudente at Maringá",
    "date": "2026-12-23T13:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "17715",
@@ -49,40 +49,14 @@
     "id": "134303",
     "name": "Gremio Prudente"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Maringá",
-     "last5": [
-      {
-       "match": "Goiás at Maringá",
-       "date": "2026-03-19T22:30Z",
-       "for": 5,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Goiás at Maringá",
-       "date": "2026-03-19T22:30Z",
-       "for": 5,
-       "against": 4
-      }
-     ]
-    },
-    "away": {
-     "team": "Gremio Prudente",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401939380",
    "name": "Quinho FC at Botafogo PB",
    "date": "2026-12-23T18:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "17317",
@@ -92,20 +66,8 @@
     "id": "134207",
     "name": "Quinho FC"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Botafogo PB",
-     "last5": [],
-     "last10": []
-    },
-    "away": {
-     "team": "Quinho FC",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401943277",
@@ -156,8 +118,8 @@
   {
    "id": "401944366",
    "name": "Cruz Azul Hidalgo at Santos",
-   "date": "2026-12-23T20:00Z",
-   "state": "pre",
+   "date": "2026-12-23T18:30Z",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "225",
@@ -167,118 +129,14 @@
     "id": "9371",
     "name": "Cruz Azul Hidalgo"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Santos",
-     "last5": [
-      {
-       "match": "León at Santos",
-       "date": "2026-11-21T23:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Santos at Atlante",
-       "date": "2026-11-07T03:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 12,
-       "against": 6
-      },
-      {
-       "match": "Santos at Tijuana",
-       "date": "2026-10-26T03:10Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Pumas UNAM at Santos",
-       "date": "2026-10-22T03:10Z",
-       "for": 9,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "León at Santos",
-       "date": "2026-11-21T23:00Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Santos at Atlante",
-       "date": "2026-11-07T03:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 12,
-       "against": 6
-      },
-      {
-       "match": "Santos at Tijuana",
-       "date": "2026-10-26T03:10Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Pumas UNAM at Santos",
-       "date": "2026-10-22T03:10Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Querétaro at Santos",
-       "date": "2026-10-17T23:00Z",
-       "for": 3,
-       "against": 1
-      },
-      {
-       "match": "Santos at Atlético de San Luis",
-       "date": "2026-10-11T23:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Pachuca at Santos",
-       "date": "2026-09-27T03:05Z",
-       "for": 10,
-       "against": 5
-      },
-      {
-       "match": "Santos at Toluca",
-       "date": "2026-09-21T00:00Z",
-       "for": 7,
-       "against": 6
-      },
-      {
-       "match": "FC Juárez at Santos",
-       "date": "2026-09-14T01:00Z",
-       "for": 12,
-       "against": 6
-      }
-     ]
-    },
-    "away": {
-     "team": "Cruz Azul Hidalgo",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401942560",
    "name": "Club Jaiba Brava at Atlético de San Luis",
    "date": "2026-12-23T21:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "15720",
@@ -288,106 +146,8 @@
     "id": "10131",
     "name": "Club Jaiba Brava"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Atlético de San Luis",
-     "last5": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Atlas at Atlético de San Luis",
-       "date": "2026-10-31T01:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Atlético de San Luis at Atlante",
-       "date": "2026-10-24T03:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Querétaro at Atlético de San Luis",
-       "date": "2026-10-21T01:00Z",
-       "for": 5,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Atlas at Atlético de San Luis",
-       "date": "2026-10-31T01:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Atlético de San Luis at Atlante",
-       "date": "2026-10-24T03:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Querétaro at Atlético de San Luis",
-       "date": "2026-10-21T01:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Atlético de San Luis at Toluca",
-       "date": "2026-10-18T01:00Z",
-       "for": 2,
-       "against": 15
-      },
-      {
-       "match": "Santos at Atlético de San Luis",
-       "date": "2026-10-11T23:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Atlético de San Luis at Pumas UNAM",
-       "date": "2026-09-27T18:00Z",
-       "for": 2,
-       "against": 11
-      },
-      {
-       "match": "Necaxa at Atlético de San Luis",
-       "date": "2026-09-19T23:00Z",
-       "for": 2,
-       "against": 5
-      }
-     ]
-    },
-    "away": {
-     "team": "Club Jaiba Brava",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401942562",
@@ -594,7 +354,7 @@
    "id": "401942555",
    "name": "Necaxa at Puebla",
    "date": "2026-12-23T21:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "231",
@@ -604,192 +364,8 @@
     "id": "229",
     "name": "Necaxa"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Puebla",
-     "last5": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Puebla at Querétaro",
-       "date": "2026-11-09T00:00Z",
-       "for": 0,
-       "against": 9
-      },
-      {
-       "match": "Pumas UNAM at Puebla",
-       "date": "2026-10-31T03:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Puebla at Atlas",
-       "date": "2026-10-25T23:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Monterrey at Puebla",
-       "date": "2026-10-22T01:00Z",
-       "for": 2,
-       "against": 8
-      }
-     ],
-     "last10": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Puebla at Querétaro",
-       "date": "2026-11-09T00:00Z",
-       "for": 0,
-       "against": 9
-      },
-      {
-       "match": "Pumas UNAM at Puebla",
-       "date": "2026-10-31T03:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Puebla at Atlas",
-       "date": "2026-10-25T23:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Monterrey at Puebla",
-       "date": "2026-10-22T01:00Z",
-       "for": 2,
-       "against": 8
-      },
-      {
-       "match": "Puebla at Tijuana",
-       "date": "2026-10-17T03:05Z",
-       "for": 3,
-       "against": 13
-      },
-      {
-       "match": "León at Puebla",
-       "date": "2026-10-10T01:00Z",
-       "for": 6,
-       "against": 6
-      },
-      {
-       "match": "Puebla at Tigres UANL",
-       "date": "2026-09-27T03:10Z",
-       "for": 0,
-       "against": 5
-      },
-      {
-       "match": "Atlante at Puebla",
-       "date": "2026-09-19T01:00Z",
-       "for": 6,
-       "against": 11
-      }
-     ]
-    },
-    "away": {
-     "team": "Necaxa",
-     "last5": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Atlas at Necaxa",
-       "date": "2026-10-17T01:00Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Pachuca",
-       "date": "2026-10-11T23:10Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "América at Necaxa",
-       "date": "2026-09-28T03:10Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Atlético de San Luis",
-       "date": "2026-09-19T23:00Z",
-       "for": 5,
-       "against": 2
-      }
-     ]
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401942563",
@@ -910,7 +486,7 @@
    "id": "401896717",
    "name": "AEK Athens at Olympiacos",
    "date": "2026-12-23T18:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "435",
@@ -920,216 +496,33 @@
     "id": "887",
     "name": "AEK Athens"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Olympiacos": 4,
+    "AEK Athens": 5
+   },
    "odds": [
     {
-     "details": "OLY -110",
+     "details": "OLY -130",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Olympiacos",
-     "last5": [
-      {
-       "match": "Panetolikos at Olympiacos",
-       "date": "2026-12-20T15:00Z",
-       "for": 16,
-       "against": 3
-      },
-      {
-       "match": "Olympiacos at Atromitos",
-       "date": "2026-12-13T15:00Z",
-       "for": 11,
-       "against": 5
-      },
-      {
-       "match": "Olympiacos at NK Celje",
-       "date": "2026-12-10T17:45Z",
-       "for": 7,
-       "against": 1
-      },
-      {
-       "match": "Olympiacos at Aris",
-       "date": "2026-11-29T17:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "AC Milan at Olympiacos",
-       "date": "2026-11-26T17:45Z",
-       "for": 6,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Panetolikos at Olympiacos",
-       "date": "2026-12-20T15:00Z",
-       "for": 16,
-       "against": 3
-      },
-      {
-       "match": "Olympiacos at Atromitos",
-       "date": "2026-12-13T15:00Z",
-       "for": 11,
-       "against": 5
-      },
-      {
-       "match": "Olympiacos at NK Celje",
-       "date": "2026-12-10T17:45Z",
-       "for": 7,
-       "against": 1
-      },
-      {
-       "match": "Olympiacos at Aris",
-       "date": "2026-11-29T17:00Z",
-       "for": 1,
-       "against": 5
-      },
-      {
-       "match": "AC Milan at Olympiacos",
-       "date": "2026-11-26T17:45Z",
-       "for": 6,
-       "against": 1
-      },
-      {
-       "match": "Iraklis at Olympiacos",
-       "date": "2026-11-22T17:00Z",
-       "for": 9,
-       "against": 0
-      },
-      {
-       "match": "PAOK at Olympiacos",
-       "date": "2026-11-08T19:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Olympiacos at Stade Rennais",
-       "date": "2026-11-04T15:30Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Olympiacos at Kifisia",
-       "date": "2026-10-31T17:00Z",
-       "for": 6,
-       "against": 10
-      },
-      {
-       "match": "Kalamata at Olympiacos",
-       "date": "2026-10-25T14:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "AEK Athens",
-     "last5": [
-      {
-       "match": "AEK Athens at Aris",
-       "date": "2026-12-20T17:30Z",
-       "for": 8,
-       "against": 5
-      },
-      {
-       "match": "AEK Athens at Atromitos",
-       "date": "2026-12-16T17:00Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Volos NFC at AEK Athens",
-       "date": "2026-12-13T17:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Galatasaray at AEK Athens",
-       "date": "2026-12-08T20:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "PAOK at AEK Athens",
-       "date": "2026-11-29T19:00Z",
-       "for": 4,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "AEK Athens at Aris",
-       "date": "2026-12-20T17:30Z",
-       "for": 8,
-       "against": 5
-      },
-      {
-       "match": "AEK Athens at Atromitos",
-       "date": "2026-12-16T17:00Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Volos NFC at AEK Athens",
-       "date": "2026-12-13T17:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Galatasaray at AEK Athens",
-       "date": "2026-12-08T20:00Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "PAOK at AEK Athens",
-       "date": "2026-11-29T19:00Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "AEK Athens at Como",
-       "date": "2026-11-24T20:00Z",
-       "for": 1,
-       "against": 2
-      },
-      {
-       "match": "AEK Athens at Kalamata",
-       "date": "2026-11-21T17:30Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Levadiakos at AEK Athens",
-       "date": "2026-11-08T15:00Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Real Madrid at AEK Athens",
-       "date": "2026-11-04T17:45Z",
-       "for": 0,
-       "against": 7
-      },
-      {
-       "match": "AEK Athens at Panathinaikos",
-       "date": "2026-11-01T17:30Z",
-       "for": 6,
-       "against": 6
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "OLY -0.5",
+     "overUnder": 1.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401878501",
    "name": "Inverness Caledonian Thistle at Arbroath",
    "date": "2026-12-23T19:30Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "252",
@@ -1139,204 +532,33 @@
     "id": "253",
     "name": "Inverness Caledonian Thistle"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Arbroath": 2,
+    "Inverness Caledonian Thistle": 9
+   },
    "odds": [
     {
      "details": "ICT -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Arbroath",
-     "last5": [
-      {
-       "match": "Arbroath at Greenock Morton",
-       "date": "2026-12-19T15:00Z",
-       "for": 8,
-       "against": 6
-      },
-      {
-       "match": "Partick Thistle at Arbroath",
-       "date": "2026-12-11T19:30Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Arbroath at Queen's Park",
-       "date": "2026-12-05T15:00Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Arbroath at Dunfermline Athletic",
-       "date": "2026-12-01T19:45Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Arbroath at Cumnock",
-       "date": "2026-11-28T15:00Z",
-       "for": 8,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Arbroath at Greenock Morton",
-       "date": "2026-12-19T15:00Z",
-       "for": 8,
-       "against": 6
-      },
-      {
-       "match": "Partick Thistle at Arbroath",
-       "date": "2026-12-11T19:30Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Arbroath at Queen's Park",
-       "date": "2026-12-05T15:00Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Arbroath at Dunfermline Athletic",
-       "date": "2026-12-01T19:45Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Arbroath at Cumnock",
-       "date": "2026-11-28T15:00Z",
-       "for": 8,
-       "against": 1
-      },
-      {
-       "match": "Stenhousemuir at Arbroath",
-       "date": "2026-11-21T15:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Ayr United at Arbroath",
-       "date": "2026-11-07T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Queen of the South at Arbroath",
-       "date": "2026-11-03T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Raith Rovers at Arbroath",
-       "date": "2026-10-31T15:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Inverness Caledonian Thistle",
-     "last5": [
-      {
-       "match": "Inverness Caledonian Thistle at Stenhousemuir",
-       "date": "2026-12-19T15:00Z",
-       "for": 8,
-       "against": 1
-      },
-      {
-       "match": "Queen's Park at Inverness Caledonian Thistle",
-       "date": "2026-12-12T15:00Z",
-       "for": 17,
-       "against": 3
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Greenock Morton",
-       "date": "2026-12-05T15:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Ayr United",
-       "date": "2026-11-24T19:45Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Ayr United at Inverness Caledonian Thistle",
-       "date": "2026-11-20T19:30Z",
-       "for": 6,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Inverness Caledonian Thistle at Stenhousemuir",
-       "date": "2026-12-19T15:00Z",
-       "for": 8,
-       "against": 1
-      },
-      {
-       "match": "Queen's Park at Inverness Caledonian Thistle",
-       "date": "2026-12-12T15:00Z",
-       "for": 17,
-       "against": 3
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Greenock Morton",
-       "date": "2026-12-05T15:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Ayr United",
-       "date": "2026-11-24T19:45Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Ayr United at Inverness Caledonian Thistle",
-       "date": "2026-11-20T19:30Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Partick Thistle",
-       "date": "2026-11-14T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Livingston at Inverness Caledonian Thistle",
-       "date": "2026-11-07T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Montrose at Inverness Caledonian Thistle",
-       "date": "2026-11-03T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Inverness Caledonian Thistle at Dunfermline Athletic",
-       "date": "2026-10-31T15:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ICT -1.5",
+     "overUnder": 1.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401878500",
    "name": "Greenock Morton at Ayr United",
    "date": "2026-12-23T19:45Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "248",
@@ -1352,6 +574,16 @@
      "details": "AYR -145",
      "overUnder": 2.5,
      "provider": "DraftKings"
+    },
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "AYR -8000",
+     "overUnder": 1.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -1556,7 +788,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ALA +115",
+     "details": "ALA +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -1664,7 +896,10 @@
     "id": "11913",
     "name": "Chippa United"
    },
-   "corners_final": {},
+   "corners_final": {
+    "Durban City": 0,
+    "Chippa United": 0
+   },
    "odds": [
     {
      "details": "DUR -0.5",
@@ -1690,7 +925,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AVL +115",
+     "details": "AVL +120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2138,7 +1373,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BHA -115",
+     "details": "BHA -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2586,7 +1821,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TOT +120",
+     "details": "TOT +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2810,7 +2045,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LIV -195",
+     "details": "LIV -190",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3258,7 +2493,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BOL +125",
+     "details": "BOL +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3482,7 +2717,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MID +115",
+     "details": "MID +120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -5050,7 +4285,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "QPR -150",
+     "details": "QPR -145",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -5498,7 +4733,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WHU -140",
+     "details": "WHU -135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -6384,7 +5619,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DON +110",
+     "details": "DON +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6603,7 +5838,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HUD -295",
+     "details": "HUD -290",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -6822,7 +6057,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LEI -350",
+     "details": "LEI -340",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -8137,7 +7372,7 @@
    "odds": [
     {
      "details": "WYC +140",
-     "overUnder": 3.5,
+     "overUnder": 2.5,
      "provider": "DraftKings"
     }
    ],
@@ -8355,7 +7590,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "REA +100",
+     "details": "REA +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -8811,7 +8046,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AVE -120",
+     "details": "AVE -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -10690,7 +9925,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BRU -265",
+     "details": "BRU -260",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -10909,7 +10144,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "KVK +140",
+     "details": "KVK +145",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -11128,8 +10363,8 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OHL -105",
-     "overUnder": 2.5,
+     "details": "OHL -110",
+     "overUnder": 3.5,
      "provider": "DraftKings"
     }
    ],
@@ -11560,7 +10795,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "USG -200",
+     "details": "USG -195",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -13099,7 +12334,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DUN +145",
+     "details": "DUN +150",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
