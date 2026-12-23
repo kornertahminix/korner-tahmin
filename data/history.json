@@ -1527,13 +1527,43 @@
    "won": true,
    "score": "2-2",
    "checked_at": "2026-12-23T00:25:45.095525+03:00"
+  },
+  {
+   "id": "401880833",
+   "home": "Mansfield Town",
+   "away": "Leyton Orient",
+   "pick": 8.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Mansfield Town": 7,
+    "Leyton Orient": 8
+   },
+   "total": 15,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-23T12:55:18.894822+03:00"
+  },
+  {
+   "id": "401944636",
+   "home": "América",
+   "away": "Monterrey",
+   "pick": 9.5,
+   "pick_prob": 65,
+   "final_corners": {
+    "América": 6,
+    "Monterrey": 4
+   },
+   "total": 10,
+   "won": true,
+   "score": "3-3",
+   "checked_at": "2026-12-23T12:55:19.141353+03:00"
   }
  ],
  "stats": {
-  "total": 47,
-  "won": 20,
+  "total": 49,
+  "won": 22,
   "lost": 27,
-  "rate": 43,
-  "updated_at": "2026-12-23T00:25:45.230933+03:00"
+  "rate": 45,
+  "updated_at": "2026-12-23T12:55:19.141396+03:00"
  }
 }
