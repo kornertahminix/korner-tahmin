@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:33:59.667783+03:00",
+ "generated_at": "2026-12-24T12:53:32.717747+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
@@ -14,18 +14,6 @@
    "our_prob": 72,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401876364",
-   "cross": null
-  },
-  {
-   "id": "401942562",
-   "home": "Querétaro",
-   "away": "Atlante",
-   "kickoff_ist": "24.12.2026 00:00",
-   "league": "2026 Club Friendly",
-   "our_pick": 9.5,
-   "our_prob": 71,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942562",
    "cross": null
   },
   {
@@ -113,6 +101,18 @@
    "cross": null
   },
   {
+   "id": "401876660",
+   "home": "Grenoble",
+   "away": "Sochaux",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": 8.5,
+   "our_prob": 69,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876660",
+   "cross": null
+  },
+  {
    "id": "401880038",
    "home": "Stevenage",
    "away": "Reading",
@@ -158,6 +158,18 @@
    "our_prob": 67,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880039",
+   "cross": null
+  },
+  {
+   "id": "401885351",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "kickoff_ist": "27.12.2026 18:30",
+   "league": "Primeira Liga (Portekiz)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885351",
    "cross": null
   },
   {
@@ -302,6 +314,18 @@
    "our_prob": 64,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880041",
+   "cross": null
+  },
+  {
+   "id": "401876656",
+   "home": "Rodez Aveyron",
+   "away": "Red Star FC 93",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876656",
    "cross": null
   },
   {
@@ -626,6 +650,54 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401876360",
+   "cross": null
+  },
+  {
+   "id": "401876663",
+   "home": "Clermont Foot",
+   "away": "Pau",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876663",
+   "cross": null
+  },
+  {
+   "id": "401876662",
+   "home": "Dijon FCO",
+   "away": "Nantes",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876662",
+   "cross": null
+  },
+  {
+   "id": "401876661",
+   "home": "Dunkerque",
+   "away": "Boulogne",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876661",
+   "cross": null
+  },
+  {
+   "id": "401876658",
+   "home": "Montpellier",
+   "away": "Guingamp",
+   "kickoff_ist": "02.01.2027 21:00",
+   "league": "Ligue 2 (Fransa)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876658",
    "cross": null
   },
   {
