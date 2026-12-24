@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T09:49:03.490568+00:00",
+ "fetched_at": "2026-12-24T21:24:55.228275+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -2258,7 +2258,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CAR +105",
+     "details": "CAR +110",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -3378,7 +3378,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "QPR -145",
+     "details": "QPR -150",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4931,7 +4931,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HUD -290",
+     "details": "HUD -285",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
