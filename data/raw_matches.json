@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T09:44:06.472387+00:00",
+ "fetched_at": "2026-12-25T21:24:38.681750+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -18,7 +18,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AVL +120",
+     "details": "AVL +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -242,7 +242,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "EVE -115",
+     "details": "EVE -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -466,7 +466,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BHA -110",
+     "details": "BHA -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -690,7 +690,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BRE -145",
+     "details": "BRE -150",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -1138,8 +1138,8 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LIV -185",
-     "overUnder": 2.5,
+     "details": "LIV -210",
+     "overUnder": 3.5,
      "provider": "DraftKings"
     },
     {
@@ -1362,7 +1362,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MNC -115",
+     "details": "MNC -110",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -2034,7 +2034,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BIR +105",
+     "details": "BIR +110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2930,7 +2930,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "POR -110",
+     "details": "POR -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3154,7 +3154,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PNE +145",
+     "details": "PNE +160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3826,7 +3826,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WHU -135",
+     "details": "WHU -140",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4050,7 +4050,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WOL -185",
+     "details": "WOL -190",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4274,7 +4274,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "STO +115",
+     "details": "STO +120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -4931,7 +4931,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HUD -285",
+     "details": "HUD -320",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -5150,7 +5150,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LEI -340",
+     "details": "LEI -330",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -5369,7 +5369,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LTN -425",
+     "details": "LTN -400",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -5807,7 +5807,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MKD -120",
+     "details": "MKD -125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6026,7 +6026,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "NCO -115",
+     "details": "NCO -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6245,7 +6245,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OXF -115",
+     "details": "OXF -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6683,7 +6683,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "REA +105",
+     "details": "REA +110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -10280,7 +10280,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BRU -290",
+     "details": "BRU -285",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -10499,7 +10499,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "KVK +145",
+     "details": "KVK +150",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -10718,7 +10718,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OHL -110",
+     "details": "OHL +100",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -11150,7 +11150,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "USG -195",
+     "details": "USG -205",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -12277,7 +12277,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CEL -525",
+     "details": "CEL -500",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -12949,7 +12949,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "STJ +135",
+     "details": "STJ +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -13167,7 +13167,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "RAN -340",
+     "details": "RAN -330",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },

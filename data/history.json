@@ -839,6 +839,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401942562"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-26T00:26:50.194302+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401880070",
+     "home": "Preston North End",
+     "away": "Derby County",
+     "kickoff_ist": "26.12.2026 18:00",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880070"
+    },
+    {
+     "id": "401880040",
+     "home": "Oxford United",
+     "away": "Plymouth Argyle",
+     "kickoff_ist": "26.12.2026 18:00",
+     "league": "League One (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880040"
+    },
+    {
+     "id": "401880073",
+     "home": "Charlton Athletic",
+     "away": "Southampton",
+     "kickoff_ist": "26.12.2026 18:00",
+     "league": "Championship (İngiltere)",
+     "pick": 10.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880073"
+    }
+   ]
   }
  ],
  "results": [
@@ -1582,6 +1624,6 @@
   "won": 22,
   "lost": 27,
   "rate": 45,
-  "updated_at": "2026-12-25T12:46:22.744917+03:00"
+  "updated_at": "2026-12-26T00:26:50.827761+03:00"
  }
 }
