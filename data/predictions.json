@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T00:30:58.639980+03:00",
+ "generated_at": "2026-12-25T12:46:22.263741+03:00",
  "today": "2026-12-25",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
-  "scanned": 133,
+  "scanned": 135,
   "today_scanned": 0,
   "analyzed": 60,
   "eligible": 60,

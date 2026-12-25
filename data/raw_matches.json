@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T21:24:55.228275+00:00",
+ "fetched_at": "2026-12-25T09:44:06.472387+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -2930,7 +2930,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "POR -105",
+     "details": "POR -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4493,7 +4493,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SHW +100",
+     "details": "SHW +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6245,7 +6245,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OXF -110",
+     "details": "OXF -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -10080,7 +10080,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CDSC +100",
+     "details": "CDSC -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -10280,7 +10280,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BRU -260",
+     "details": "BRU -290",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -12501,7 +12501,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DUN +150",
+     "details": "DUN +155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -15466,18 +15466,18 @@
    "odds": null
   },
   {
-   "id": "707257",
-   "name": "Ironi Tiberias at Beitar Jerusalem",
-   "date": "2024-12-23T18:00Z",
+   "id": "734353",
+   "name": "Hapoel Haifa at Hapoel Be'er",
+   "date": "2025-05-24T17:30Z",
    "state": "post",
    "leagues": [],
    "home": {
-    "id": "5218",
-    "name": "Beitar Jerusalem"
+    "id": "13083",
+    "name": "Hapoel Be'er"
    },
    "away": {
-    "id": "22311",
-    "name": "Ironi Tiberias"
+    "id": "9577",
+    "name": "Hapoel Haifa"
    },
    "corners_final": {},
    "odds": [
@@ -15487,13 +15487,79 @@
      "provider": "Bet 365"
     },
     {
-     "details": "BJE -280",
-     "overUnder": 2.5,
+     "details": "HBE -600",
+     "overUnder": 3.5,
      "provider": "ESPN BET"
     },
     {
-     "details": "BJE +215",
-     "overUnder": 2.5,
+     "details": "HBE -5.5",
+     "overUnder": 5.5,
+     "provider": "ESPN BET - Live Odds"
+    }
+   ]
+  },
+  {
+   "id": "734352",
+   "name": "Maccabi Haifa at Maccabi Netanya",
+   "date": "2025-05-24T17:30Z",
+   "state": "post",
+   "leagues": [],
+   "home": {
+    "id": "5945",
+    "name": "Maccabi Netanya"
+   },
+   "away": {
+    "id": "611",
+    "name": "Maccabi Haifa"
+   },
+   "corners_final": {},
+   "odds": [
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "NET +135",
+     "overUnder": 3.5,
+     "provider": "ESPN BET"
+    },
+    {
+     "details": "HAI -1800",
+     "overUnder": 5.5,
+     "provider": "ESPN BET - Live Odds"
+    }
+   ]
+  },
+  {
+   "id": "734354",
+   "name": "Beitar Jerusalem at Maccabi Tel-Aviv",
+   "date": "2025-05-24T17:30Z",
+   "state": "post",
+   "leagues": [],
+   "home": {
+    "id": "524",
+    "name": "Maccabi Tel-Aviv"
+   },
+   "away": {
+    "id": "5218",
+    "name": "Beitar Jerusalem"
+   },
+   "corners_final": {},
+   "odds": [
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "MTA -425",
+     "overUnder": 3.5,
+     "provider": "ESPN BET"
+    },
+    {
+     "details": "MTA -5.5",
+     "overUnder": 5.5,
      "provider": "ESPN BET - Live Odds"
     }
    ]
