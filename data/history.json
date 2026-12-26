@@ -881,6 +881,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880073"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-27T00:22:40.734004+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401885351",
+     "home": "Santa Clara",
+     "away": "Estrela",
+     "kickoff_ist": "27.12.2026 18:30",
+     "league": "Primeira Liga (Portekiz)",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885351"
+    }
+   ]
   }
  ],
  "results": [
@@ -1617,13 +1635,73 @@
    "won": true,
    "score": "3-3",
    "checked_at": "2026-12-23T12:55:19.141353+03:00"
+  },
+  {
+   "id": "401878300",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "pick": 9.5,
+   "pick_prob": 64,
+   "final_corners": {
+    "Falkirk": 4,
+    "Dundee United": 9
+   },
+   "total": 13,
+   "won": true,
+   "score": "0-1",
+   "checked_at": "2026-12-27T00:22:40.894928+03:00"
+  },
+  {
+   "id": "401880070",
+   "home": "Preston North End",
+   "away": "Derby County",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Preston North End": 6,
+    "Derby County": 2
+   },
+   "total": 8,
+   "won": false,
+   "score": "1-1",
+   "checked_at": "2026-12-27T00:22:41.292309+03:00"
+  },
+  {
+   "id": "401880040",
+   "home": "Oxford United",
+   "away": "Plymouth Argyle",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Oxford United": 13,
+    "Plymouth Argyle": 3
+   },
+   "total": 16,
+   "won": true,
+   "score": "0-2",
+   "checked_at": "2026-12-27T00:22:41.439898+03:00"
+  },
+  {
+   "id": "401880073",
+   "home": "Charlton Athletic",
+   "away": "Southampton",
+   "pick": 10.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Charlton Athletic": 3,
+    "Southampton": 7
+   },
+   "total": 10,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2026-12-27T00:22:41.529874+03:00"
   }
  ],
  "stats": {
-  "total": 49,
-  "won": 22,
-  "lost": 27,
+  "total": 53,
+  "won": 24,
+  "lost": 29,
   "rate": 45,
-  "updated_at": "2026-12-26T12:35:43.794585+03:00"
+  "updated_at": "2026-12-27T00:22:41.603143+03:00"
  }
 }
