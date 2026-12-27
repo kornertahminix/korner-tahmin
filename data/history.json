@@ -899,6 +899,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401885351"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-27T12:37:30.041919+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401899472",
+     "home": "Sampdoria",
+     "away": "Hellas Verona",
+     "kickoff_ist": "27.12.2026 21:30",
+     "league": "Serie B (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401899472"
+    },
+    {
+     "id": "401899476",
+     "home": "Cesena",
+     "away": "Pisa",
+     "kickoff_ist": "27.12.2026 19:15",
+     "league": "Serie B (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "11-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401899476"
+    }
+   ]
   }
  ],
  "results": [
@@ -1702,6 +1732,6 @@
   "won": 24,
   "lost": 29,
   "rate": 45,
-  "updated_at": "2026-12-27T00:22:41.603143+03:00"
+  "updated_at": "2026-12-27T12:37:30.939245+03:00"
  }
 }
