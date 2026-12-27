@@ -1725,13 +1725,58 @@
    "won": false,
    "score": "2-1",
    "checked_at": "2026-12-27T00:22:41.529874+03:00"
+  },
+  {
+   "id": "401885351",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "pick": 9.5,
+   "pick_prob": 67,
+   "final_corners": {
+    "Santa Clara": 6,
+    "Estrela": 2
+   },
+   "total": 8,
+   "won": false,
+   "score": "4-0",
+   "checked_at": "2026-12-28T00:25:02.009342+03:00"
+  },
+  {
+   "id": "401899472",
+   "home": "Sampdoria",
+   "away": "Hellas Verona",
+   "pick": 9.5,
+   "pick_prob": 69,
+   "final_corners": {
+    "Sampdoria": 6,
+    "Hellas Verona": 8
+   },
+   "total": 14,
+   "won": true,
+   "score": "2-3",
+   "checked_at": "2026-12-28T00:25:02.115531+03:00"
+  },
+  {
+   "id": "401899476",
+   "home": "Cesena",
+   "away": "Pisa",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Cesena": 4,
+    "Pisa": 4
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-0",
+   "checked_at": "2026-12-28T00:25:02.280448+03:00"
   }
  ],
  "stats": {
-  "total": 53,
-  "won": 24,
-  "lost": 29,
+  "total": 56,
+  "won": 25,
+  "lost": 31,
   "rate": 45,
-  "updated_at": "2026-12-27T12:37:30.939245+03:00"
+  "updated_at": "2026-12-28T00:25:02.280495+03:00"
  }
 }
