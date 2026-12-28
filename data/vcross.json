@@ -1,21 +1,9 @@
 {
- "generated_at": "2026-12-28T12:57:34.185129+03:00",
+ "generated_at": "2026-12-29T00:35:04.980787+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
  "matches": [
-  {
-   "id": "401885354",
-   "home": "Maritimo",
-   "away": "Braga",
-   "kickoff_ist": "28.12.2026 21:00",
-   "league": "Primeira Liga (Portekiz)",
-   "our_pick": 8.5,
-   "our_prob": 72,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885354",
-   "cross": null
-  },
   {
    "id": "401882748",
    "home": "Real Sociedad",
@@ -305,22 +293,10 @@
    "cross": null
   },
   {
-   "id": "401885352",
-   "home": "FC Porto",
-   "away": "C.D. Nacional",
-   "kickoff_ist": "28.12.2026 23:45",
-   "league": "Primeira Liga (Portekiz)",
-   "our_pick": 8.5,
-   "our_prob": 67,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885352",
-   "cross": null
-  },
-  {
    "id": "401942565",
    "home": "Tijuana",
    "away": "Puebla",
-   "kickoff_ist": "28.12.2026 12:00",
+   "kickoff_ist": "29.12.2026 00:00",
    "league": "2026 Club Friendly",
    "our_pick": 9.5,
    "our_prob": 67,
@@ -554,18 +530,6 @@
    "our_prob": 63,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401949939",
-   "cross": null
-  },
-  {
-   "id": "401885355",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "kickoff_ist": "28.12.2026 21:45",
-   "league": "Primeira Liga (Portekiz)",
-   "our_pick": 8.5,
-   "our_prob": 62,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885355",
    "cross": null
   },
   {

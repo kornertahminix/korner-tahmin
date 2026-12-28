@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T09:54:56.151945+00:00",
+ "fetched_at": "2026-12-28T21:27:58.246147+00:00",
  "matches": [
   {
    "id": "401892113",
@@ -72,7 +72,7 @@
    "id": "401885354",
    "name": "Braga at Maritimo",
    "date": "2026-12-28T18:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "552",
@@ -82,10 +82,13 @@
     "id": "2994",
     "name": "Braga"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Maritimo": 4,
+    "Braga": 3
+   },
    "odds": [
     {
-     "details": "SCB -160",
+     "details": "SCB -155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -93,186 +96,19 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Maritimo",
-     "last5": [
-      {
-       "match": "Maritimo at Estrela",
-       "date": "2026-12-20T18:00Z",
-       "for": 1,
-       "against": 6
-      },
-      {
-       "match": "Rio Ave at Maritimo",
-       "date": "2026-12-12T18:00Z",
-       "for": 10,
-       "against": 2
-      },
-      {
-       "match": "Maritimo at Sporting CP",
-       "date": "2026-12-04T20:15Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "C.D. Nacional at Maritimo",
-       "date": "2026-11-27T20:15Z",
-       "for": 9,
-       "against": 1
-      },
-      {
-       "match": "Santa Clara at Maritimo",
-       "date": "2026-11-01T18:00Z",
-       "for": 5,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Maritimo at Estrela",
-       "date": "2026-12-20T18:00Z",
-       "for": 1,
-       "against": 6
-      },
-      {
-       "match": "Rio Ave at Maritimo",
-       "date": "2026-12-12T18:00Z",
-       "for": 10,
-       "against": 2
-      },
-      {
-       "match": "Maritimo at Sporting CP",
-       "date": "2026-12-04T20:15Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "C.D. Nacional at Maritimo",
-       "date": "2026-11-27T20:15Z",
-       "for": 9,
-       "against": 1
-      },
-      {
-       "match": "Santa Clara at Maritimo",
-       "date": "2026-11-01T18:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Maritimo at Vitória de Guimaraes",
-       "date": "2026-10-23T19:45Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "FC Porto at Maritimo",
-       "date": "2026-10-10T17:00Z",
-       "for": 2,
-       "against": 6
-      }
-     ]
     },
-    "away": {
-     "team": "Braga",
-     "last5": [
-      {
-       "match": "Académico de Viseu at Braga",
-       "date": "2026-12-22T18:45Z",
-       "for": 10,
-       "against": 5
-      },
-      {
-       "match": "Egnatia at Braga",
-       "date": "2026-12-17T20:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Braga at Benfica",
-       "date": "2026-12-14T20:15Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Braga at SK Brann",
-       "date": "2026-12-10T17:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 7,
-       "against": 3
-      }
-     ],
-     "last10": [
-      {
-       "match": "Académico de Viseu at Braga",
-       "date": "2026-12-22T18:45Z",
-       "for": 10,
-       "against": 5
-      },
-      {
-       "match": "Egnatia at Braga",
-       "date": "2026-12-17T20:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Braga at Benfica",
-       "date": "2026-12-14T20:15Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Braga at SK Brann",
-       "date": "2026-12-10T17:45Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Braga at Casa Pia",
-       "date": "2026-11-30T20:15Z",
-       "for": 12,
-       "against": 2
-      },
-      {
-       "match": "KuPS Kuopio at Braga",
-       "date": "2026-11-26T20:00Z",
-       "for": 7,
-       "against": 3
-      },
-      {
-       "match": "Braga at Rio Ave",
-       "date": "2026-11-08T20:30Z",
-       "for": 8,
-       "against": 0
-      },
-      {
-       "match": "Braga at AGF",
-       "date": "2026-11-05T17:45Z",
-       "for": 7,
-       "against": 2
-      }
-     ]
+    {
+     "details": "SCB -1.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401885355",
    "name": "Arouca at Gil Vicente",
    "date": "2026-12-28T18:45Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "3699",
@@ -282,10 +118,13 @@
     "id": "15784",
     "name": "Arouca"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Gil Vicente": 8,
+    "Arouca": 4
+   },
    "odds": [
     {
-     "details": "GVFC +105",
+     "details": "GVFC +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -293,186 +132,19 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Gil Vicente",
-     "last5": [
-      {
-       "match": "Gil Vicente at Alverca",
-       "date": "2026-12-19T18:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Sporting CP at Gil Vicente",
-       "date": "2026-12-12T20:30Z",
-       "for": 1,
-       "against": 6
-      },
-      {
-       "match": "Gil Vicente at Estrela",
-       "date": "2026-12-06T15:30Z",
-       "for": 7,
-       "against": 1
-      },
-      {
-       "match": "Estoril at Gil Vicente",
-       "date": "2026-11-29T18:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Gil Vicente at Santa Clara",
-       "date": "2026-11-08T15:30Z",
-       "for": 9,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Gil Vicente at Alverca",
-       "date": "2026-12-19T18:00Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Sporting CP at Gil Vicente",
-       "date": "2026-12-12T20:30Z",
-       "for": 1,
-       "against": 6
-      },
-      {
-       "match": "Gil Vicente at Estrela",
-       "date": "2026-12-06T15:30Z",
-       "for": 7,
-       "against": 1
-      },
-      {
-       "match": "Estoril at Gil Vicente",
-       "date": "2026-11-29T18:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "Gil Vicente at Santa Clara",
-       "date": "2026-11-08T15:30Z",
-       "for": 9,
-       "against": 1
-      },
-      {
-       "match": "Vitória de Guimaraes at Gil Vicente",
-       "date": "2026-11-02T20:15Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "FC Porto at Gil Vicente",
-       "date": "2026-10-24T19:30Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Gil Vicente at Braga",
-       "date": "2026-10-19T19:15Z",
-       "for": 1,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "Arouca",
-     "last5": [
-      {
-       "match": "Casa Pia at Arouca",
-       "date": "2026-12-19T20:30Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Académico de Viseu",
-       "date": "2026-12-11T20:15Z",
-       "for": 3,
-       "against": 11
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Rio Ave at Arouca",
-       "date": "2026-11-28T15:30Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Arouca at FC Famalicao",
-       "date": "2026-11-06T20:45Z",
-       "for": 2,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Casa Pia at Arouca",
-       "date": "2026-12-19T20:30Z",
-       "for": 9,
-       "against": 3
-      },
-      {
-       "match": "Arouca at Académico de Viseu",
-       "date": "2026-12-11T20:15Z",
-       "for": 3,
-       "against": 11
-      },
-      {
-       "match": "Arouca at Braga",
-       "date": "2026-12-05T20:30Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Rio Ave at Arouca",
-       "date": "2026-11-28T15:30Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Arouca at FC Famalicao",
-       "date": "2026-11-06T20:45Z",
-       "for": 2,
-       "against": 9
-      },
-      {
-       "match": "C.D. Nacional at Arouca",
-       "date": "2026-11-01T15:30Z",
-       "for": 8,
-       "against": 2
-      },
-      {
-       "match": "Arouca at Alverca",
-       "date": "2026-10-24T17:00Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Estrela at Arouca",
-       "date": "2026-10-11T19:30Z",
-       "for": 5,
-       "against": 6
-      }
-     ]
+    {
+     "details": "GVFC -0.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401885352",
    "name": "C.D. Nacional at FC Porto",
    "date": "2026-12-28T20:45Z",
-   "state": "pre",
+   "state": "in",
    "leagues": [],
    "home": {
     "id": "437",
@@ -485,7 +157,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "FCP -1100",
+     "details": "FCP -900",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -493,6 +165,11 @@
      "details": null,
      "overUnder": null,
      "provider": "Bet 365"
+    },
+    {
+     "details": "FCP -3500",
+     "overUnder": 5.5,
+     "provider": "DraftKings - Live Odds"
     }
    ],
    "corner_history": {
@@ -681,9 +358,26 @@
    }
   },
   {
+   "id": "401942557",
+   "name": "Club Atlético Morelia at Necaxa",
+   "date": "2026-12-28T16:00Z",
+   "state": "post",
+   "leagues": [],
+   "home": {
+    "id": "229",
+    "name": "Necaxa"
+   },
+   "away": {
+    "id": "221",
+    "name": "Club Atlético Morelia"
+   },
+   "corners_final": {},
+   "odds": null
+  },
+  {
    "id": "401942565",
    "name": "Puebla at Tijuana",
-   "date": "2026-12-28T09:00Z",
+   "date": "2026-12-28T21:00Z",
    "state": "pre",
    "leagues": [],
    "home": {
@@ -882,119 +576,10 @@
    }
   },
   {
-   "id": "401942557",
-   "name": "Club Atlético Morelia at Necaxa",
-   "date": "2026-12-28T16:00Z",
-   "state": "pre",
-   "leagues": [],
-   "home": {
-    "id": "229",
-    "name": "Necaxa"
-   },
-   "away": {
-    "id": "221",
-    "name": "Club Atlético Morelia"
-   },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Necaxa",
-     "last5": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Atlas at Necaxa",
-       "date": "2026-10-17T01:00Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Pachuca",
-       "date": "2026-10-11T23:10Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "América at Necaxa",
-       "date": "2026-09-28T03:10Z",
-       "for": 3,
-       "against": 5
-      }
-     ]
-    },
-    "away": {
-     "team": "Club Atlético Morelia",
-     "last5": [],
-     "last10": []
-    }
-   }
-  },
-  {
    "id": "401889124",
    "name": "Gateshead at AFC Fylde",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "13884",
@@ -1004,108 +589,33 @@
     "id": "3138",
     "name": "Gateshead"
    },
-   "corners_final": null,
+   "corners_final": {
+    "AFC Fylde": 0,
+    "Gateshead": 0
+   },
    "odds": [
     {
-     "details": "FYL -290",
+     "details": "FYL -300",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "AFC Fylde",
-     "last5": [
-      {
-       "match": "Southend United at AFC Fylde",
-       "date": "2026-12-18T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Luton Town at AFC Fylde",
-       "date": "2026-12-06T14:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "FC Halifax Town at AFC Fylde",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Fylde at Harrogate Town",
-       "date": "2026-11-07T15:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Southend United at AFC Fylde",
-       "date": "2026-12-18T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Luton Town at AFC Fylde",
-       "date": "2026-12-06T14:30Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "FC Halifax Town at AFC Fylde",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Fylde at Harrogate Town",
-       "date": "2026-11-07T15:00Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Gateshead",
-     "last5": [
-      {
-       "match": "Carlisle United at Gateshead",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Hornchurch at Gateshead",
-       "date": "2026-12-05T12:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Carlisle United at Gateshead",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Hornchurch at Gateshead",
-       "date": "2026-12-05T12:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "FYL -0.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889410",
    "name": "Boreham Wood at AFC Hornchurch",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "10167",
@@ -1115,120 +625,28 @@
     "id": "2595",
     "name": "Boreham Wood"
    },
-   "corners_final": null,
+   "corners_final": {
+    "AFC Hornchurch": 0,
+    "Boreham Wood": 0
+   },
    "odds": [
     {
-     "details": "BOR -190",
-     "overUnder": 2.5,
+     "details": "BOR -205",
+     "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "AFC Hornchurch",
-     "last5": [
-      {
-       "match": "AFC Hornchurch at Southend United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Harrogate Town at AFC Hornchurch",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Hornchurch at Gateshead",
-       "date": "2026-12-05T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Blackpool at AFC Hornchurch",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 8
-      }
-     ],
-     "last10": [
-      {
-       "match": "AFC Hornchurch at Southend United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Harrogate Town at AFC Hornchurch",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "AFC Hornchurch at Gateshead",
-       "date": "2026-12-05T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Blackpool at AFC Hornchurch",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 8
-      }
-     ]
     },
-    "away": {
-     "team": "Boreham Wood",
-     "last5": [
-      {
-       "match": "Wealdstone at Boreham Wood",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Boreham Wood",
-       "date": "2026-11-25T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Wigan Athletic at Boreham Wood",
-       "date": "2026-11-07T15:00Z",
-       "for": 3,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "Wealdstone at Boreham Wood",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Boreham Wood",
-       "date": "2026-11-25T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Wigan Athletic at Boreham Wood",
-       "date": "2026-11-07T15:00Z",
-       "for": 3,
-       "against": 7
-      }
-     ]
+    {
+     "details": "BOR -3.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889123",
    "name": "Barrow at Altrincham",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "633",
@@ -1238,108 +656,33 @@
     "id": "642",
     "name": "Barrow"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Altrincham": 0,
+    "Barrow": 0
+   },
    "odds": [
     {
-     "details": "BRW +140",
+     "details": "BRW +150",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Altrincham",
-     "last5": [
-      {
-       "match": "Notts County at Altrincham",
-       "date": "2026-11-07T17:30Z",
-       "for": 8,
-       "against": 11
-      }
-     ],
-     "last10": [
-      {
-       "match": "Notts County at Altrincham",
-       "date": "2026-11-07T17:30Z",
-       "for": 8,
-       "against": 11
-      }
-     ]
     },
-    "away": {
-     "team": "Barrow",
-     "last5": [
-      {
-       "match": "Barrow at Wealdstone",
-       "date": "2026-12-20T14:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Barrow",
-       "date": "2026-12-09T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Kidderminster Harriers at Barrow",
-       "date": "2026-12-05T20:00Z",
-       "for": 15,
-       "against": 5
-      },
-      {
-       "match": "Barrow at Boston United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Barrow at Gillingham",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Barrow at Wealdstone",
-       "date": "2026-12-20T14:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Barrow",
-       "date": "2026-12-09T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Kidderminster Harriers at Barrow",
-       "date": "2026-12-05T20:00Z",
-       "for": 15,
-       "against": 5
-      },
-      {
-       "match": "Barrow at Boston United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Barrow at Gillingham",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 5
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ALT -0.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889121",
    "name": "Hartlepool United at Carlisle United",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "322",
@@ -1349,144 +692,30 @@
     "id": "323",
     "name": "Hartlepool United"
    },
-   "corners_final": null,
+   "corners_final": {},
    "odds": [
     {
-     "details": "CAR -235",
-     "overUnder": 2.5,
+     "details": "CAR -200",
+     "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Carlisle United",
-     "last5": [
-      {
-       "match": "Carlisle United at Gateshead",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Carlisle United at York City",
-       "date": "2026-12-05T15:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Sutton United at Carlisle United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Carlisle United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Salford City at Carlisle United",
-       "date": "2026-11-07T15:00Z",
-       "for": 6,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Carlisle United at Gateshead",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Carlisle United at York City",
-       "date": "2026-12-05T15:00Z",
-       "for": 3,
-       "against": 5
-      },
-      {
-       "match": "Sutton United at Carlisle United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Carlisle United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Salford City at Carlisle United",
-       "date": "2026-11-07T15:00Z",
-       "for": 6,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "Hartlepool United",
-     "last5": [
-      {
-       "match": "Boston United at Hartlepool United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Hartlepool United at Tamworth",
-       "date": "2026-12-19T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Forest Green Rovers at Hartlepool United",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at Hartlepool United",
-       "date": "2026-11-28T17:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Boston United at Hartlepool United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Hartlepool United at Tamworth",
-       "date": "2026-12-19T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Forest Green Rovers at Hartlepool United",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at Hartlepool United",
-       "date": "2026-11-28T17:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "HAR -0.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889120",
    "name": "Scunthorpe United at FC Halifax Town",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "312",
@@ -1496,108 +725,30 @@
     "id": "313",
     "name": "Scunthorpe United"
    },
-   "corners_final": null,
+   "corners_final": {},
    "odds": [
     {
-     "details": "HAL -160",
+     "details": "HAL -185",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "FC Halifax Town",
-     "last5": [
-      {
-       "match": "Solihull Moors at FC Halifax Town",
-       "date": "2026-12-20T12:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at Eastleigh",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at AFC Fylde",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at Cheltenham Town",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Solihull Moors at FC Halifax Town",
-       "date": "2026-12-20T12:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at Eastleigh",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at AFC Fylde",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "FC Halifax Town at Cheltenham Town",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 2
-      }
-     ]
     },
-    "away": {
-     "team": "Scunthorpe United",
-     "last5": [
-      {
-       "match": "Wealdstone at Scunthorpe United",
-       "date": "2026-11-27T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Scunthorpe United at Port Vale",
-       "date": "2026-11-07T15:00Z",
-       "for": 3,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Wealdstone at Scunthorpe United",
-       "date": "2026-11-27T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Scunthorpe United at Port Vale",
-       "date": "2026-11-07T15:00Z",
-       "for": 3,
-       "against": 4
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "SCU -0.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889118",
    "name": "Southend United at Sutton United",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "3231",
@@ -1607,108 +758,33 @@
     "id": "310",
     "name": "Southend United"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Sutton United": 0,
+    "Southend United": 0
+   },
    "odds": [
     {
      "details": "SOUT -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Sutton United",
-     "last5": [
-      {
-       "match": "Kidderminster Harriers at Sutton United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Sutton United at Carlisle United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Sutton United at Guiseley",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "Kidderminster Harriers at Sutton United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Sutton United at Carlisle United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Sutton United at Guiseley",
-       "date": "2026-11-07T15:00Z",
-       "for": 7,
-       "against": 7
-      }
-     ]
     },
-    "away": {
-     "team": "Southend United",
-     "last5": [
-      {
-       "match": "AFC Hornchurch at Southend United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at AFC Fylde",
-       "date": "2026-12-18T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at Hartlepool United",
-       "date": "2026-11-28T17:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "AFC Hornchurch at Southend United",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at AFC Fylde",
-       "date": "2026-12-18T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Southend United at Hartlepool United",
-       "date": "2026-11-28T17:30Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "SOUT -3.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889117",
    "name": "Kidderminster Harriers at Tamworth",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "645",
@@ -1718,144 +794,33 @@
     "id": "319",
     "name": "Kidderminster Harriers"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Tamworth": 0,
+    "Kidderminster Harriers": 0
+   },
    "odds": [
     {
-     "details": "TAM +135",
+     "details": "TAM +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Tamworth",
-     "last5": [
-      {
-       "match": "Tamworth at Solihull Moors",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Hartlepool United at Tamworth",
-       "date": "2026-12-19T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Barrow",
-       "date": "2026-12-09T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Forest Green Rovers",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Carlisle United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Tamworth at Solihull Moors",
-       "date": "2026-12-26T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Hartlepool United at Tamworth",
-       "date": "2026-12-19T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Barrow",
-       "date": "2026-12-09T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Forest Green Rovers",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Tamworth at Carlisle United",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Kidderminster Harriers",
-     "last5": [
-      {
-       "match": "Kidderminster Harriers at Sutton United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Kidderminster Harriers at Barrow",
-       "date": "2026-12-05T20:00Z",
-       "for": 5,
-       "against": 15
-      },
-      {
-       "match": "Kidderminster Harriers at Boston United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Doncaster Rovers at Kidderminster Harriers",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Kidderminster Harriers at Sutton United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Kidderminster Harriers at Barrow",
-       "date": "2026-12-05T20:00Z",
-       "for": 5,
-       "against": 15
-      },
-      {
-       "match": "Kidderminster Harriers at Boston United",
-       "date": "2026-11-28T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Doncaster Rovers at Kidderminster Harriers",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 4
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "KID -2.5",
+     "overUnder": 7.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889115",
    "name": "Yeovil Town at Woking",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "290",
@@ -1865,96 +830,30 @@
     "id": "284",
     "name": "Yeovil Town"
    },
-   "corners_final": null,
+   "corners_final": {},
    "odds": [
     {
-     "details": "WOK +125",
+     "details": "WOK +115",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Woking",
-     "last5": [
-      {
-       "match": "Woking at Aldershot Town",
-       "date": "2026-12-26T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Woking at Harrogate Town",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Worthing at Woking",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Woking at Aldershot Town",
-       "date": "2026-12-26T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Woking at Harrogate Town",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Worthing at Woking",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Yeovil Town",
-     "last5": [
-      {
-       "match": "Yeovil Town at Boston United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Yeovil Town at Chesterfield",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 12
-      }
-     ],
-     "last10": [
-      {
-       "match": "Yeovil Town at Boston United",
-       "date": "2026-12-19T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Yeovil Town at Chesterfield",
-       "date": "2026-11-07T15:00Z",
-       "for": 2,
-       "against": 12
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "WOK -0.5",
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401889114",
    "name": "Aldershot Town at Worthing",
    "date": "2026-12-28T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "128663",
@@ -1964,102 +863,19 @@
     "id": "632",
     "name": "Aldershot Town"
    },
-   "corners_final": null,
+   "corners_final": {},
    "odds": [
     {
-     "details": "WOR -165",
+     "details": "WOR -175",
      "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Worthing",
-     "last5": [
-      {
-       "match": "Worthing at Solihull Moors",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Worthing at Woking",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ],
-     "last10": [
-      {
-       "match": "Worthing at Solihull Moors",
-       "date": "2026-12-08T19:45Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Worthing at Woking",
-       "date": "2026-11-24T19:45Z",
-       "for": 0,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Aldershot Town",
-     "last5": [
-      {
-       "match": "Woking at Aldershot Town",
-       "date": "2026-12-26T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Forest Green Rovers at Aldershot Town",
-       "date": "2026-12-05T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Boreham Wood",
-       "date": "2026-11-25T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Barnsley",
-       "date": "2026-11-07T15:00Z",
-       "for": 1,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "Woking at Aldershot Town",
-       "date": "2026-12-26T12:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Forest Green Rovers at Aldershot Town",
-       "date": "2026-12-05T15:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Boreham Wood",
-       "date": "2026-11-25T19:00Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Aldershot Town at Barnsley",
-       "date": "2026-11-07T15:00Z",
-       "for": 1,
-       "against": 4
-      }
-     ]
+    {
+     "details": "WOR -2.5",
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401879190",
@@ -2526,7 +1342,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MNC -155",
+     "details": "MNC -160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3870,7 +2686,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MIL +110",
+     "details": "MIL +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4318,7 +3134,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SWA +125",
+     "details": "SWA +110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4542,7 +3358,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WOL -200",
+     "details": "WOL -180",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4766,7 +3582,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WBA -260",
+     "details": "WBA -230",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -5214,7 +4030,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WHU +145",
+     "details": "WHU +150",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -5657,7 +4473,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BAR -140",
+     "details": "BAR -135",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -6095,7 +4911,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OXF -140",
+     "details": "OXF -135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6752,7 +5568,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "PLY +125",
+     "details": "PLY +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7190,7 +6006,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "STO +105",
+     "details": "STO +110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7628,7 +6444,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WYC -110",
+     "details": "WYC -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7847,7 +6663,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "REA -200",
+     "details": "REA -195",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -9813,7 +8629,7 @@
    "odds": [
     {
      "details": "CAG +165",
-     "overUnder": 1.5,
+     "overUnder": 2.5,
      "provider": "DraftKings"
     },
     {
@@ -11691,7 +10507,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MON -110",
+     "details": "MON -105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -11915,7 +10731,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LOR -140",
+     "details": "LOR -135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -12363,7 +11179,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "REN -105",
+     "details": "REN +100",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -15345,7 +14161,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ETT -115",
+     "details": "ETT -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -15564,7 +14380,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "KHO +100",
+     "details": "KHO +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -15783,7 +14599,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "ITT -185",
+     "details": "ITT -195",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }

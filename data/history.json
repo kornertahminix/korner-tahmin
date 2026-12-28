@@ -959,6 +959,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401942565"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-29T00:35:01.838744+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401879669",
+     "home": "Swansea City",
+     "away": "Queens Park Rangers",
+     "kickoff_ist": "29.12.2026 22:45",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879669"
+    },
+    {
+     "id": "401879667",
+     "home": "West Bromwich Albion",
+     "away": "Preston North End",
+     "kickoff_ist": "29.12.2026 22:45",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879667"
+    },
+    {
+     "id": "401879672",
+     "home": "Millwall",
+     "away": "Portsmouth",
+     "kickoff_ist": "29.12.2026 22:45",
+     "league": "Championship (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879672"
+    }
+   ]
   }
  ],
  "results": [
@@ -1800,13 +1842,28 @@
    "won": false,
    "score": "2-0",
    "checked_at": "2026-12-28T00:25:02.280448+03:00"
+  },
+  {
+   "id": "401885354",
+   "home": "Maritimo",
+   "away": "Braga",
+   "pick": 8.5,
+   "pick_prob": 72,
+   "final_corners": {
+    "Maritimo": 4,
+    "Braga": 3
+   },
+   "total": 7,
+   "won": false,
+   "score": "0-2",
+   "checked_at": "2026-12-29T00:35:03.078813+03:00"
   }
  ],
  "stats": {
-  "total": 56,
+  "total": 57,
   "won": 25,
-  "lost": 31,
-  "rate": 45,
-  "updated_at": "2026-12-28T12:57:33.745264+03:00"
+  "lost": 32,
+  "rate": 44,
+  "updated_at": "2026-12-29T00:35:03.729783+03:00"
  }
 }
