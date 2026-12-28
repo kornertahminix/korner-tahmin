@@ -929,6 +929,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401899476"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-28T12:57:33.280593+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401885354",
+     "home": "Maritimo",
+     "away": "Braga",
+     "kickoff_ist": "28.12.2026 21:00",
+     "league": "Primeira Liga (Portekiz)",
+     "pick": 8.5,
+     "pick_prob": 72,
+     "confidence": "Orta",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401885354"
+    },
+    {
+     "id": "401942565",
+     "home": "Tijuana",
+     "away": "Puebla",
+     "kickoff_ist": "28.12.2026 12:00",
+     "league": "2026 Club Friendly",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Orta",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942565"
+    }
+   ]
   }
  ],
  "results": [
@@ -1777,6 +1807,6 @@
   "won": 25,
   "lost": 31,
   "rate": 45,
-  "updated_at": "2026-12-28T00:25:02.280495+03:00"
+  "updated_at": "2026-12-28T12:57:33.745264+03:00"
  }
 }
