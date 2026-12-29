@@ -1001,6 +1001,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401879672"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-29T12:56:56.358435+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401880684",
+     "home": "Grimsby Town",
+     "away": "Oldham Athletic",
+     "kickoff_ist": "29.12.2026 22:45",
+     "league": "2026-27 English League Two, Regular Season",
+     "pick": 10.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880684"
+    }
+   ]
   }
  ],
  "results": [
@@ -1864,6 +1882,6 @@
   "won": 25,
   "lost": 32,
   "rate": 44,
-  "updated_at": "2026-12-29T00:35:03.729783+03:00"
+  "updated_at": "2026-12-29T12:56:58.297822+03:00"
  }
 }
