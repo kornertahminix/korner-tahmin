@@ -1019,6 +1019,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880684"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-30T00:31:43.548703+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401878291",
+     "home": "St Johnstone",
+     "away": "Heart of Midlothian",
+     "kickoff_ist": "30.12.2026 22:45",
+     "league": " Premiership (İskoçya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878291"
+    },
+    {
+     "id": "401878293",
+     "home": "Kilmarnock",
+     "away": "Falkirk",
+     "kickoff_ist": "30.12.2026 22:45",
+     "league": " Premiership (İskoçya)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878293"
+    },
+    {
+     "id": "401878296",
+     "home": "Aberdeen",
+     "away": "Motherwell",
+     "kickoff_ist": "30.12.2026 22:45",
+     "league": " Premiership (İskoçya)",
+     "pick": 10.5,
+     "pick_prob": 62,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878296"
+    }
+   ]
   }
  ],
  "results": [
@@ -1882,6 +1924,6 @@
   "won": 25,
   "lost": 32,
   "rate": 44,
-  "updated_at": "2026-12-29T12:56:58.297822+03:00"
+  "updated_at": "2026-12-30T00:31:44.677443+03:00"
  }
 }
