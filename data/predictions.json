@@ -1,206 +1,112 @@
 {
- "generated_at": "2026-12-30T12:53:03.623846+03:00",
- "today": "2026-12-30",
+ "generated_at": "2026-12-31T00:36:46.834851+03:00",
+ "today": "2026-12-31",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
   "scanned": 164,
-  "today_scanned": 31,
-  "analyzed": 85,
-  "eligible": 85,
-  "confident": 47,
+  "today_scanned": 10,
+  "analyzed": 69,
+  "eligible": 69,
+  "confident": 37,
   "skipped": 0,
-  "today_analyzed": 16,
-  "today_eligible": 16,
-  "today_confident": 10
+  "today_analyzed": 3,
+  "today_eligible": 3,
+  "today_confident": 1
  },
  "top3": [
   {
-   "id": "401878291",
-   "home": "St Johnstone",
-   "away": "Heart of Midlothian",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
+   "id": "401900842",
+   "home": "Al Kholood",
+   "away": "Al Hazem",
+   "date_utc": "2026-12-31T15:10Z",
+   "kickoff_ist": "31.12.2026 18:10",
    "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.4,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 11.6,
    "expected_range": "11-12",
    "probs": {
-    "8.5": 81,
-    "9.5": 71,
-    "10.5": 59,
-    "11.5": 47
+    "8.5": 82,
+    "9.5": 73,
+    "10.5": 62,
+    "11.5": 50
    },
-   "pick": 9.5,
-   "pick_prob": 71,
+   "pick": 10.5,
+   "pick_prob": 62,
    "confidence": "Yüksek",
    "reasons": [
-    "Son 10: St Johnstone 4.2 korner kazandı / 7.8 verdi; Heart of Midlothian 5.7 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 11.9 vs sezon-10 ort 11.2 → birleşik 11.4",
+    "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
+    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 0.7,
+   "form_tension": 1.3,
    "rates": {
     "home": {
-     "for5": 5.2,
-     "agst5": 7.8,
-     "for10": 4.2,
-     "agst10": 7.8,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.6,
-     "agst5": 5.2,
-     "for10": 5.7,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878291",
-   "skip": null
-  },
-  {
-   "id": "401879194",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 11.0,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 76,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Aston Villa 5.5 korner kazandı / 4.7 verdi; Liverpool 7.6 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.6 vs sezon-10 ort 11.2 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 6.0,
-     "agst5": 4.4,
+     "for5": 5.4,
+     "agst5": 8.6,
      "for10": 5.5,
-     "agst10": 4.7,
+     "agst10": 6.1,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 7.0,
-     "agst5": 3.8,
-     "for10": 7.6,
-     "agst10": 4.6,
+     "for5": 4.4,
+     "agst5": 6.4,
+     "for10": 3.8,
+     "agst10": 6.9,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879194",
-   "skip": null
-  },
-  {
-   "id": "401878293",
-   "home": "Kilmarnock",
-   "away": "Falkirk",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.0,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 77,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Kilmarnock 5.5 korner kazandı / 5.4 verdi; Falkirk 3.6 kazandı / 7.7 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 11.1 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.2,
-   "rates": {
-    "home": {
-     "for5": 3.4,
-     "agst5": 6.8,
-     "for10": 5.5,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.6,
-     "agst5": 7.0,
-     "for10": 3.6,
-     "agst10": 7.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878293",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
    "skip": null
   }
  ],
  "best_pick": {
-  "id": "401878291",
-  "home": "St Johnstone",
-  "away": "Heart of Midlothian",
-  "date_utc": "2026-12-30T19:45Z",
-  "kickoff_ist": "30.12.2026 22:45",
+  "id": "401900842",
+  "home": "Al Kholood",
+  "away": "Al Hazem",
+  "date_utc": "2026-12-31T15:10Z",
+  "kickoff_ist": "31.12.2026 18:10",
   "is_today": true,
-  "league": " Premiership (İskoçya)",
-  "expected_total": 11.4,
+  "league": "Süper Lig (Suudi Arabistan)",
+  "expected_total": 11.6,
   "expected_range": "11-12",
   "probs": {
-   "8.5": 81,
-   "9.5": 71,
-   "10.5": 59,
-   "11.5": 47
+   "8.5": 82,
+   "9.5": 73,
+   "10.5": 62,
+   "11.5": 50
   },
-  "pick": 9.5,
-  "pick_prob": 71,
+  "pick": 10.5,
+  "pick_prob": 62,
   "confidence": "Yüksek",
   "reasons": [
-   "Son 10: St Johnstone 4.2 korner kazandı / 7.8 verdi; Heart of Midlothian 5.7 kazandı / 4.6 verdi",
-   "Son 5 form ağırlığı: beklenen 11.9 vs sezon-10 ort 11.2 → birleşik 11.4",
+   "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
+   "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
    "Veri derinliği: 10 maç (min takımda)"
   ],
   "min_data_matches": 10,
-  "form_tension": 0.7,
+  "form_tension": 1.3,
   "rates": {
    "home": {
-    "for5": 5.2,
-    "agst5": 7.8,
-    "for10": 4.2,
-    "agst10": 7.8,
+    "for5": 5.4,
+    "agst5": 8.6,
+    "for10": 5.5,
+    "agst10": 6.1,
     "n10": 10,
     "n5": 5
    },
    "away": {
-    "for5": 5.6,
-    "agst5": 5.2,
-    "for10": 5.7,
-    "agst10": 4.6,
+    "for5": 4.4,
+    "agst5": 6.4,
+    "for10": 3.8,
+    "agst10": 6.9,
     "n10": 10,
     "n5": 5
    }
   },
-  "url": "https://www.espn.com/soccer/match/_/gameId/401878291",
+  "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
   "skip": null
  },
  "all_eligible": [
@@ -296,147 +202,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401876364",
-   "skip": null
-  },
-  {
-   "id": "401879193",
-   "home": "Crystal Palace",
-   "away": "AFC Bournemouth",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 10.4,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 71,
-    "9.5": 60,
-    "10.5": 47,
-    "11.5": 35
-   },
-   "pick": 8.5,
-   "pick_prob": 71,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Crystal Palace 2.7 korner kazandı / 7.4 verdi; AFC Bournemouth 6.7 kazandı / 4.0 verdi",
-    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.4 → birleşik 10.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 2.6,
-     "agst5": 6.8,
-     "for10": 2.7,
-     "agst10": 7.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 8.0,
-     "agst5": 3.6,
-     "for10": 6.7,
-     "agst10": 4.0,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879193",
-   "skip": null
-  },
-  {
-   "id": "401878291",
-   "home": "St Johnstone",
-   "away": "Heart of Midlothian",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.4,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 81,
-    "9.5": 71,
-    "10.5": 59,
-    "11.5": 47
-   },
-   "pick": 9.5,
-   "pick_prob": 71,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: St Johnstone 4.2 korner kazandı / 7.8 verdi; Heart of Midlothian 5.7 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 11.9 vs sezon-10 ort 11.2 → birleşik 11.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.7,
-   "rates": {
-    "home": {
-     "for5": 5.2,
-     "agst5": 7.8,
-     "for10": 4.2,
-     "agst10": 7.8,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.6,
-     "agst5": 5.2,
-     "for10": 5.7,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878291",
-   "skip": null
-  },
-  {
-   "id": "401885356",
-   "home": "Estoril",
-   "away": "Alverca",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Primeira Liga (Portekiz)",
-   "expected_total": 10.4,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 71,
-    "9.5": 59,
-    "10.5": 46,
-    "11.5": 34
-   },
-   "pick": 8.5,
-   "pick_prob": 71,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Estoril 5.1 korner kazandı / 5.5 verdi; Alverca 4.3 kazandı / 5.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.3 → birleşik 10.4",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.2,
-   "rates": {
-    "home": {
-     "for5": 4.6,
-     "agst5": 6.8,
-     "for10": 5.1,
-     "agst10": 5.5,
-     "n10": 8,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.0,
-     "agst5": 5.6,
-     "for10": 4.3,
-     "agst10": 5.6,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885356",
    "skip": null
   },
   {
@@ -769,53 +534,6 @@
    "skip": null
   },
   {
-   "id": "401878292",
-   "home": "Rangers",
-   "away": "Dundee",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 10.2,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 69,
-    "9.5": 56,
-    "10.5": 44,
-    "11.5": 32
-   },
-   "pick": 8.5,
-   "pick_prob": 69,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Rangers 7.8 korner kazandı / 4.0 verdi; Dundee 3.7 kazandı / 5.4 verdi",
-    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 10.4 → birleşik 10.2",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 7.4,
-     "agst5": 4.2,
-     "for10": 7.8,
-     "agst10": 4.0,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.0,
-     "for10": 3.7,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878292",
-   "skip": null
-  },
-  {
    "id": "401880018",
    "home": "Reading",
    "away": "Milton Keynes Dons",
@@ -1145,53 +863,6 @@
    "skip": null
   },
   {
-   "id": "401879191",
-   "home": "Fulham",
-   "away": "Arsenal",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 10.1,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 68,
-    "9.5": 55,
-    "10.5": 43,
-    "11.5": 31
-   },
-   "pick": 8.5,
-   "pick_prob": 68,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Fulham 4.7 korner kazandı / 5.4 verdi; Arsenal 5.7 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 10.0 → birleşik 10.1",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 3.8,
-     "agst5": 6.8,
-     "for10": 4.7,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.0,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 4.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879191",
-   "skip": null
-  },
-  {
    "id": "401879661",
    "home": "Middlesbrough",
    "away": "Preston North End",
@@ -1432,7 +1103,7 @@
    "away": "Al Taawoun",
    "date_utc": "2026-12-31T17:00Z",
    "kickoff_ist": "31.12.2026 20:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Süper Lig (Suudi Arabistan)",
    "expected_total": 10.1,
    "expected_range": "10-11",
@@ -1471,53 +1142,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401900843",
-   "skip": null
-  },
-  {
-   "id": "401878294",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 10.0,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 67,
-    "9.5": 54,
-    "10.5": 42,
-    "11.5": 30
-   },
-   "pick": 8.5,
-   "pick_prob": 67,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Hibernian 4.7 korner kazandı / 5.1 verdi; St Mirren 4.5 kazandı / 5.3 verdi",
-    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 9.8 → birleşik 10.0",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.5,
-   "rates": {
-    "home": {
-     "for5": 5.0,
-     "agst5": 5.0,
-     "for10": 4.7,
-     "agst10": 5.1,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.0,
-     "agst5": 5.6,
-     "for10": 4.5,
-     "agst10": 5.3,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878294",
    "skip": null
   },
   {
@@ -1803,100 +1427,6 @@
    "skip": null
   },
   {
-   "id": "401879194",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 11.0,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 76,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Aston Villa 5.5 korner kazandı / 4.7 verdi; Liverpool 7.6 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.6 vs sezon-10 ort 11.2 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 6.0,
-     "agst5": 4.4,
-     "for10": 5.5,
-     "agst10": 4.7,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 7.0,
-     "agst5": 3.8,
-     "for10": 7.6,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879194",
-   "skip": null
-  },
-  {
-   "id": "401878293",
-   "home": "Kilmarnock",
-   "away": "Falkirk",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.0,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 77,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Kilmarnock 5.5 korner kazandı / 5.4 verdi; Falkirk 3.6 kazandı / 7.7 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 11.1 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.2,
-   "rates": {
-    "home": {
-     "for5": 3.4,
-     "agst5": 6.8,
-     "for10": 5.5,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.6,
-     "agst5": 7.0,
-     "for10": 3.6,
-     "agst10": 7.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878293",
-   "skip": null
-  },
-  {
    "id": "401880022",
    "home": "Bromley",
    "away": "Stevenage",
@@ -2035,53 +1565,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401949904",
-   "skip": null
-  },
-  {
-   "id": "401944163",
-   "home": "América",
-   "away": "Santos",
-   "date_utc": "2026-12-30T20:00Z",
-   "kickoff_ist": "30.12.2026 23:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 10.9,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 76,
-    "9.5": 65,
-    "10.5": 53,
-    "11.5": 41
-   },
-   "pick": 9.5,
-   "pick_prob": 65,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: América 6.0 korner kazandı / 5.1 verdi; Santos 6.4 kazandı / 4.2 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.9 → birleşik 10.9",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.0,
-   "rates": {
-    "home": {
-     "for5": 5.8,
-     "agst5": 5.0,
-     "for10": 6.0,
-     "agst10": 5.1,
-     "n10": 8,
-     "n5": 5
-    },
-    "away": {
-     "for5": 7.0,
-     "agst5": 4.0,
-     "for10": 6.4,
-     "agst10": 4.2,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401944163",
    "skip": null
   },
   {
@@ -2367,6 +1850,53 @@
    "skip": null
   },
   {
+   "id": "401946979",
+   "home": "Atlético-MG",
+   "away": "Juventude",
+   "date_utc": "2027-01-27T20:00Z",
+   "kickoff_ist": "27.01.2027 23:00",
+   "is_today": false,
+   "league": "Serie A (Brezilya)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Atlético-MG 6.7 korner kazandı / 4.5 verdi; Juventude 4.6 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 9.9 → birleşik 9.8",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 7.0,
+     "agst5": 3.8,
+     "for10": 6.7,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.2,
+     "agst5": 4.2,
+     "for10": 4.6,
+     "agst10": 4.0,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401946979",
+   "skip": null
+  },
+  {
    "id": "401946976",
    "home": "Vitória",
    "away": "Cruzeiro",
@@ -2458,100 +1988,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401949909",
-   "skip": null
-  },
-  {
-   "id": "401879188",
-   "home": "Manchester United",
-   "away": "Sunderland",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.7,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 63,
-    "9.5": 50,
-    "10.5": 38,
-    "11.5": 27
-   },
-   "pick": 8.5,
-   "pick_prob": 63,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Manchester United 5.2 korner kazandı / 4.4 verdi; Sunderland 3.6 kazandı / 6.7 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.9 → birleşik 9.7",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 5.8,
-     "agst5": 3.2,
-     "for10": 5.2,
-     "agst10": 4.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.6,
-     "agst5": 5.0,
-     "for10": 3.6,
-     "agst10": 6.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879188",
-   "skip": null
-  },
-  {
-   "id": "401945608",
-   "home": "Tijuana",
-   "away": "FC Juárez",
-   "date_utc": "2026-12-30T18:00Z",
-   "kickoff_ist": "30.12.2026 21:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 12.8,
-   "expected_range": "12-13",
-   "probs": {
-    "8.5": 89,
-    "9.5": 82,
-    "10.5": 73,
-    "11.5": 63
-   },
-   "pick": 11.5,
-   "pick_prob": 63,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Tijuana 5.2 korner kazandı / 8.4 verdi; FC Juárez 6.0 kazandı / 6.5 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 13.1 → birleşik 12.8",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.7,
-   "rates": {
-    "home": {
-     "for5": 3.6,
-     "agst5": 7.2,
-     "for10": 5.2,
-     "agst10": 8.4,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.4,
-     "agst5": 8.6,
-     "for10": 6.0,
-     "agst10": 6.5,
-     "n10": 8,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401945608",
    "skip": null
   },
   {
@@ -2649,53 +2085,6 @@
    "skip": null
   },
   {
-   "id": "401946979",
-   "home": "Atlético-MG",
-   "away": "Juventude",
-   "date_utc": "2027-01-27T20:00Z",
-   "kickoff_ist": "27.01.2027 23:00",
-   "is_today": false,
-   "league": "Serie A (Brezilya)",
-   "expected_total": 9.7,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 63,
-    "9.5": 50,
-    "10.5": 37,
-    "11.5": 27
-   },
-   "pick": 8.5,
-   "pick_prob": 63,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Atlético-MG 6.7 korner kazandı / 4.5 verdi; Juventude 4.4 kazandı / 3.8 verdi",
-    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 9.7 → birleşik 9.7",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 7.0,
-     "agst5": 3.8,
-     "for10": 6.7,
-     "agst10": 4.5,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.2,
-     "agst5": 4.2,
-     "for10": 4.4,
-     "agst10": 3.8,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401946979",
-   "skip": null
-  },
-  {
    "id": "401946981",
    "home": "São Paulo",
    "away": "Bahia",
@@ -2787,53 +2176,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401949939",
-   "skip": null
-  },
-  {
-   "id": "401878296",
-   "home": "Aberdeen",
-   "away": "Motherwell",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.7,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 82,
-    "9.5": 73,
-    "10.5": 62,
-    "11.5": 50
-   },
-   "pick": 10.5,
-   "pick_prob": 62,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Aberdeen 5.3 korner kazandı / 7.4 verdi; Motherwell 5.7 kazandı / 5.3 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.9 → birleşik 11.7",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.5,
-   "rates": {
-    "home": {
-     "for5": 5.8,
-     "agst5": 7.6,
-     "for10": 5.3,
-     "agst10": 7.4,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.4,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 5.3,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878296",
    "skip": null
   },
   {
@@ -2936,7 +2278,7 @@
    "away": "Al Hazem",
    "date_utc": "2026-12-31T15:10Z",
    "kickoff_ist": "31.12.2026 18:10",
-   "is_today": false,
+   "is_today": true,
    "league": "Süper Lig (Suudi Arabistan)",
    "expected_total": 11.6,
    "expected_range": "11-12",
@@ -3213,100 +2555,6 @@
    "skip": null
   },
   {
-   "id": "401879189",
-   "home": "Ipswich Town",
-   "away": "Chelsea",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.5,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 60,
-    "9.5": 47,
-    "10.5": 35,
-    "11.5": 24
-   },
-   "pick": 8.5,
-   "pick_prob": 60,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Ipswich Town 3.2 korner kazandı / 5.9 verdi; Chelsea 5.3 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.2 → birleşik 9.5",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 3.4,
-     "agst5": 5.2,
-     "for10": 3.2,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 6.6,
-     "agst5": 4.4,
-     "for10": 5.3,
-     "agst10": 4.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879189",
-   "skip": null
-  },
-  {
-   "id": "401878295",
-   "home": "Dundee United",
-   "away": "Celtic",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 12.6,
-   "expected_range": "12-13",
-   "probs": {
-    "8.5": 88,
-    "9.5": 80,
-    "10.5": 71,
-    "11.5": 60
-   },
-   "pick": 11.5,
-   "pick_prob": 60,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Dundee United 7.5 korner kazandı / 6.8 verdi; Celtic 7.2 kazandı / 3.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 12.7 → birleşik 12.6",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.2,
-     "agst5": 5.2,
-     "for10": 7.5,
-     "agst10": 6.8,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 8.8,
-     "agst5": 3.6,
-     "for10": 7.2,
-     "agst10": 3.9,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878295",
-   "skip": null
-  },
-  {
    "id": "401880014",
    "home": "Wycombe Wanderers",
    "away": "Leicester City",
@@ -3351,100 +2599,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401880014",
-   "skip": null
-  },
-  {
-   "id": "401878730",
-   "home": "Coventry City",
-   "away": "Brentford",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.3,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 58,
-    "9.5": 45,
-    "10.5": 33,
-    "11.5": 22
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Coventry City 3.8 korner kazandı / 5.9 verdi; Brentford 4.0 kazandı / 4.4 verdi",
-    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 9.1 → birleşik 9.3",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.5,
-   "rates": {
-    "home": {
-     "for5": 4.2,
-     "agst5": 6.4,
-     "for10": 3.8,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.6,
-     "agst5": 5.0,
-     "for10": 4.0,
-     "agst10": 4.4,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878730",
-   "skip": null
-  },
-  {
-   "id": "401879187",
-   "home": "Newcastle United",
-   "away": "Nottingham Forest",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 8.9,
-   "expected_range": "8-9",
-   "probs": {
-    "8.5": 54,
-    "9.5": 40,
-    "10.5": 29,
-    "11.5": 19
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Newcastle United 6.6 korner kazandı / 3.3 verdi; Nottingham Forest 3.2 kazandı / 4.3 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 8.7 → birleşik 8.9",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 7.6,
-     "agst5": 3.0,
-     "for10": 6.6,
-     "agst10": 3.3,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.0,
-     "for10": 3.2,
-     "agst10": 4.3,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879187",
    "skip": null
   },
   {
@@ -4158,7 +3312,7 @@
    "away": "Al Fayha",
    "date_utc": "2026-12-31T13:10Z",
    "kickoff_ist": "31.12.2026 16:10",
-   "is_today": false,
+   "is_today": true,
    "league": "Süper Lig (Suudi Arabistan)",
    "expected_total": 9.4,
    "expected_range": "9-10",
@@ -4202,531 +3356,61 @@
  ],
  "today_eligible": [
   {
-   "id": "401879193",
-   "home": "Crystal Palace",
-   "away": "AFC Bournemouth",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
+   "id": "401900843",
+   "home": "Al Ittihad",
+   "away": "Al Taawoun",
+   "date_utc": "2026-12-31T17:00Z",
+   "kickoff_ist": "31.12.2026 20:00",
    "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 10.4,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 71,
-    "9.5": 60,
-    "10.5": 47,
-    "11.5": 35
-   },
-   "pick": 8.5,
-   "pick_prob": 71,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Crystal Palace 2.7 korner kazandı / 7.4 verdi; AFC Bournemouth 6.7 kazandı / 4.0 verdi",
-    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.4 → birleşik 10.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 2.6,
-     "agst5": 6.8,
-     "for10": 2.7,
-     "agst10": 7.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 8.0,
-     "agst5": 3.6,
-     "for10": 6.7,
-     "agst10": 4.0,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879193",
-   "skip": null
-  },
-  {
-   "id": "401878291",
-   "home": "St Johnstone",
-   "away": "Heart of Midlothian",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.4,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 81,
-    "9.5": 71,
-    "10.5": 59,
-    "11.5": 47
-   },
-   "pick": 9.5,
-   "pick_prob": 71,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: St Johnstone 4.2 korner kazandı / 7.8 verdi; Heart of Midlothian 5.7 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 11.9 vs sezon-10 ort 11.2 → birleşik 11.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.7,
-   "rates": {
-    "home": {
-     "for5": 5.2,
-     "agst5": 7.8,
-     "for10": 4.2,
-     "agst10": 7.8,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.6,
-     "agst5": 5.2,
-     "for10": 5.7,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878291",
-   "skip": null
-  },
-  {
-   "id": "401885356",
-   "home": "Estoril",
-   "away": "Alverca",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Primeira Liga (Portekiz)",
-   "expected_total": 10.4,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 71,
-    "9.5": 59,
-    "10.5": 46,
-    "11.5": 34
-   },
-   "pick": 8.5,
-   "pick_prob": 71,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Estoril 5.1 korner kazandı / 5.5 verdi; Alverca 4.3 kazandı / 5.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.3 → birleşik 10.4",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.2,
-   "rates": {
-    "home": {
-     "for5": 4.6,
-     "agst5": 6.8,
-     "for10": 5.1,
-     "agst10": 5.5,
-     "n10": 8,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.0,
-     "agst5": 5.6,
-     "for10": 4.3,
-     "agst10": 5.6,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401885356",
-   "skip": null
-  },
-  {
-   "id": "401878292",
-   "home": "Rangers",
-   "away": "Dundee",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 10.2,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 69,
-    "9.5": 56,
-    "10.5": 44,
-    "11.5": 32
-   },
-   "pick": 8.5,
-   "pick_prob": 69,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Rangers 7.8 korner kazandı / 4.0 verdi; Dundee 3.7 kazandı / 5.4 verdi",
-    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 10.4 → birleşik 10.2",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 7.4,
-     "agst5": 4.2,
-     "for10": 7.8,
-     "agst10": 4.0,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.0,
-     "for10": 3.7,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878292",
-   "skip": null
-  },
-  {
-   "id": "401879191",
-   "home": "Fulham",
-   "away": "Arsenal",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
+   "league": "Süper Lig (Suudi Arabistan)",
    "expected_total": 10.1,
    "expected_range": "10-11",
    "probs": {
     "8.5": 68,
-    "9.5": 55,
+    "9.5": 56,
     "10.5": 43,
-    "11.5": 31
+    "11.5": 32
    },
    "pick": 8.5,
    "pick_prob": 68,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Fulham 4.7 korner kazandı / 5.4 verdi; Arsenal 5.7 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 10.0 → birleşik 10.1",
+    "Son 10: Al Ittihad 7.3 korner kazandı / 3.6 verdi; Al Taawoun 3.9 kazandı / 5.7 verdi",
+    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 10.2 → birleşik 10.1",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
    "form_tension": 0.3,
    "rates": {
     "home": {
-     "for5": 3.8,
-     "agst5": 6.8,
-     "for10": 4.7,
-     "agst10": 5.4,
+     "for5": 7.4,
+     "agst5": 3.4,
+     "for10": 7.3,
+     "agst10": 3.6,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 6.0,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 4.1,
+     "for5": 3.0,
+     "agst5": 6.0,
+     "for10": 3.9,
+     "agst10": 5.7,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879191",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900843",
    "skip": null
   },
   {
-   "id": "401878294",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
+   "id": "401900842",
+   "home": "Al Kholood",
+   "away": "Al Hazem",
+   "date_utc": "2026-12-31T15:10Z",
+   "kickoff_ist": "31.12.2026 18:10",
    "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 10.0,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 67,
-    "9.5": 54,
-    "10.5": 42,
-    "11.5": 30
-   },
-   "pick": 8.5,
-   "pick_prob": 67,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Hibernian 4.7 korner kazandı / 5.1 verdi; St Mirren 4.5 kazandı / 5.3 verdi",
-    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 9.8 → birleşik 10.0",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.5,
-   "rates": {
-    "home": {
-     "for5": 5.0,
-     "agst5": 5.0,
-     "for10": 4.7,
-     "agst10": 5.1,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.0,
-     "agst5": 5.6,
-     "for10": 4.5,
-     "agst10": 5.3,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878294",
-   "skip": null
-  },
-  {
-   "id": "401879194",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 11.0,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 76,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Aston Villa 5.5 korner kazandı / 4.7 verdi; Liverpool 7.6 kazandı / 4.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.6 vs sezon-10 ort 11.2 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 6.0,
-     "agst5": 4.4,
-     "for10": 5.5,
-     "agst10": 4.7,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 7.0,
-     "agst5": 3.8,
-     "for10": 7.6,
-     "agst10": 4.6,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879194",
-   "skip": null
-  },
-  {
-   "id": "401878293",
-   "home": "Kilmarnock",
-   "away": "Falkirk",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.0,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 77,
-    "9.5": 66,
-    "10.5": 54,
-    "11.5": 42
-   },
-   "pick": 9.5,
-   "pick_prob": 66,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Kilmarnock 5.5 korner kazandı / 5.4 verdi; Falkirk 3.6 kazandı / 7.7 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 11.1 → birleşik 11.0",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.2,
-   "rates": {
-    "home": {
-     "for5": 3.4,
-     "agst5": 6.8,
-     "for10": 5.5,
-     "agst10": 5.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.6,
-     "agst5": 7.0,
-     "for10": 3.6,
-     "agst10": 7.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878293",
-   "skip": null
-  },
-  {
-   "id": "401944163",
-   "home": "América",
-   "away": "Santos",
-   "date_utc": "2026-12-30T20:00Z",
-   "kickoff_ist": "30.12.2026 23:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 10.9,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 76,
-    "9.5": 65,
-    "10.5": 53,
-    "11.5": 41
-   },
-   "pick": 9.5,
-   "pick_prob": 65,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: América 6.0 korner kazandı / 5.1 verdi; Santos 6.4 kazandı / 4.2 verdi",
-    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.9 → birleşik 10.9",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.0,
-   "rates": {
-    "home": {
-     "for5": 5.8,
-     "agst5": 5.0,
-     "for10": 6.0,
-     "agst10": 5.1,
-     "n10": 8,
-     "n5": 5
-    },
-    "away": {
-     "for5": 7.0,
-     "agst5": 4.0,
-     "for10": 6.4,
-     "agst10": 4.2,
-     "n10": 9,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401944163",
-   "skip": null
-  },
-  {
-   "id": "401879188",
-   "home": "Manchester United",
-   "away": "Sunderland",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.7,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 63,
-    "9.5": 50,
-    "10.5": 38,
-    "11.5": 27
-   },
-   "pick": 8.5,
-   "pick_prob": 63,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Manchester United 5.2 korner kazandı / 4.4 verdi; Sunderland 3.6 kazandı / 6.7 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.9 → birleşik 9.7",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 5.8,
-     "agst5": 3.2,
-     "for10": 5.2,
-     "agst10": 4.4,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.6,
-     "agst5": 5.0,
-     "for10": 3.6,
-     "agst10": 6.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879188",
-   "skip": null
-  },
-  {
-   "id": "401945608",
-   "home": "Tijuana",
-   "away": "FC Juárez",
-   "date_utc": "2026-12-30T18:00Z",
-   "kickoff_ist": "30.12.2026 21:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 12.8,
-   "expected_range": "12-13",
-   "probs": {
-    "8.5": 89,
-    "9.5": 82,
-    "10.5": 73,
-    "11.5": 63
-   },
-   "pick": 11.5,
-   "pick_prob": 63,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Tijuana 5.2 korner kazandı / 8.4 verdi; FC Juárez 6.0 kazandı / 6.5 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 13.1 → birleşik 12.8",
-    "Veri derinliği: 8 maç (min takımda)"
-   ],
-   "min_data_matches": 8,
-   "form_tension": 0.7,
-   "rates": {
-    "home": {
-     "for5": 3.6,
-     "agst5": 7.2,
-     "for10": 5.2,
-     "agst10": 8.4,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.4,
-     "agst5": 8.6,
-     "for10": 6.0,
-     "agst10": 6.5,
-     "n10": 8,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401945608",
-   "skip": null
-  },
-  {
-   "id": "401878296",
-   "home": "Aberdeen",
-   "away": "Motherwell",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 11.7,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 11.6,
    "expected_range": "11-12",
    "probs": {
     "8.5": 82,
@@ -4738,219 +3422,78 @@
    "pick_prob": 62,
    "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Aberdeen 5.3 korner kazandı / 7.4 verdi; Motherwell 5.7 kazandı / 5.3 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.9 → birleşik 11.7",
-    "Veri derinliği: 9 maç (min takımda)"
+    "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
+    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
+    "Veri derinliği: 10 maç (min takımda)"
    ],
-   "min_data_matches": 9,
-   "form_tension": 0.5,
+   "min_data_matches": 10,
+   "form_tension": 1.3,
    "rates": {
     "home": {
-     "for5": 5.8,
-     "agst5": 7.6,
-     "for10": 5.3,
-     "agst10": 7.4,
-     "n10": 9,
+     "for5": 5.4,
+     "agst5": 8.6,
+     "for10": 5.5,
+     "agst10": 6.1,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.4,
-     "agst5": 4.0,
-     "for10": 5.7,
+     "for5": 4.4,
+     "agst5": 6.4,
+     "for10": 3.8,
+     "agst10": 6.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
+   "skip": null
+  },
+  {
+   "id": "401900844",
+   "home": "Al Ettifaq",
+   "away": "Al Fayha",
+   "date_utc": "2026-12-31T13:10Z",
+   "kickoff_ist": "31.12.2026 16:10",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Al Ettifaq 4.1 korner kazandı / 5.3 verdi; Al Fayha 3.3 kazandı / 6.1 verdi",
+    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.4 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 5.0,
+     "for10": 4.1,
      "agst10": 5.3,
      "n10": 10,
      "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878296",
-   "skip": null
-  },
-  {
-   "id": "401879189",
-   "home": "Ipswich Town",
-   "away": "Chelsea",
-   "date_utc": "2026-12-30T20:15Z",
-   "kickoff_ist": "30.12.2026 23:15",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.5,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 60,
-    "9.5": 47,
-    "10.5": 35,
-    "11.5": 24
-   },
-   "pick": 8.5,
-   "pick_prob": 60,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Ipswich Town 3.2 korner kazandı / 5.9 verdi; Chelsea 5.3 kazandı / 4.1 verdi",
-    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.2 → birleşik 9.5",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 3.4,
-     "agst5": 5.2,
-     "for10": 3.2,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
     },
     "away": {
-     "for5": 6.6,
-     "agst5": 4.4,
-     "for10": 5.3,
-     "agst10": 4.1,
+     "for5": 2.8,
+     "agst5": 6.0,
+     "for10": 3.3,
+     "agst10": 6.1,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879189",
-   "skip": null
-  },
-  {
-   "id": "401878295",
-   "home": "Dundee United",
-   "away": "Celtic",
-   "date_utc": "2026-12-30T19:45Z",
-   "kickoff_ist": "30.12.2026 22:45",
-   "is_today": true,
-   "league": " Premiership (İskoçya)",
-   "expected_total": 12.6,
-   "expected_range": "12-13",
-   "probs": {
-    "8.5": 88,
-    "9.5": 80,
-    "10.5": 71,
-    "11.5": 60
-   },
-   "pick": 11.5,
-   "pick_prob": 60,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Dundee United 7.5 korner kazandı / 6.8 verdi; Celtic 7.2 kazandı / 3.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 12.7 → birleşik 12.6",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.2,
-     "agst5": 5.2,
-     "for10": 7.5,
-     "agst10": 6.8,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 8.8,
-     "agst5": 3.6,
-     "for10": 7.2,
-     "agst10": 3.9,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878295",
-   "skip": null
-  },
-  {
-   "id": "401878730",
-   "home": "Coventry City",
-   "away": "Brentford",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 9.3,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 58,
-    "9.5": 45,
-    "10.5": 33,
-    "11.5": 22
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Coventry City 3.8 korner kazandı / 5.9 verdi; Brentford 4.0 kazandı / 4.4 verdi",
-    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 9.1 → birleşik 9.3",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.5,
-   "rates": {
-    "home": {
-     "for5": 4.2,
-     "agst5": 6.4,
-     "for10": 3.8,
-     "agst10": 5.9,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.6,
-     "agst5": 5.0,
-     "for10": 4.0,
-     "agst10": 4.4,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401878730",
-   "skip": null
-  },
-  {
-   "id": "401879187",
-   "home": "Newcastle United",
-   "away": "Nottingham Forest",
-   "date_utc": "2026-12-30T19:30Z",
-   "kickoff_ist": "30.12.2026 22:30",
-   "is_today": true,
-   "league": "Premier League (İngiltere)",
-   "expected_total": 8.9,
-   "expected_range": "8-9",
-   "probs": {
-    "8.5": 54,
-    "9.5": 40,
-    "10.5": 29,
-    "11.5": 19
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Newcastle United 6.6 korner kazandı / 3.3 verdi; Nottingham Forest 3.2 kazandı / 4.3 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 8.7 → birleşik 8.9",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.6,
-   "rates": {
-    "home": {
-     "for5": 7.6,
-     "agst5": 3.0,
-     "for10": 6.6,
-     "agst10": 3.3,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 5.0,
-     "for10": 3.2,
-     "agst10": 4.3,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401879187",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900844",
    "skip": null
   }
  ],

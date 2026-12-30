@@ -1079,6 +1079,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401879194"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-31T00:36:46.838865+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401900842",
+     "home": "Al Kholood",
+     "away": "Al Hazem",
+     "kickoff_ist": "31.12.2026 18:10",
+     "league": "Süper Lig (Suudi Arabistan)",
+     "pick": 10.5,
+     "pick_prob": 62,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401900842"
+    }
+   ]
   }
  ],
  "results": [
@@ -2002,6 +2020,6 @@
   "won": 28,
   "lost": 33,
   "rate": 46,
-  "updated_at": "2026-12-30T12:53:06.063700+03:00"
+  "updated_at": "2026-12-31T00:36:48.958393+03:00"
  }
 }
