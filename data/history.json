@@ -1061,6 +1061,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401878296"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-30T12:53:03.628737+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401879194",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "kickoff_ist": "30.12.2026 23:15",
+     "league": "Premier League (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 66,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879194"
+    }
+   ]
   }
  ],
  "results": [
@@ -1917,13 +1935,73 @@
    "won": false,
    "score": "0-2",
    "checked_at": "2026-12-29T00:35:03.078813+03:00"
+  },
+  {
+   "id": "401879669",
+   "home": "Swansea City",
+   "away": "Queens Park Rangers",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "Swansea City": 8,
+    "Queens Park Rangers": 3
+   },
+   "total": 11,
+   "won": true,
+   "score": "2-2",
+   "checked_at": "2026-12-30T12:53:04.816356+03:00"
+  },
+  {
+   "id": "401879667",
+   "home": "West Bromwich Albion",
+   "away": "Preston North End",
+   "pick": 9.5,
+   "pick_prob": 67,
+   "final_corners": {
+    "West Bromwich Albion": 8,
+    "Preston North End": 7
+   },
+   "total": 15,
+   "won": true,
+   "score": "0-6",
+   "checked_at": "2026-12-30T12:53:05.048694+03:00"
+  },
+  {
+   "id": "401879672",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Millwall": 4,
+    "Portsmouth": 9
+   },
+   "total": 13,
+   "won": true,
+   "score": "4-2",
+   "checked_at": "2026-12-30T12:53:05.160383+03:00"
+  },
+  {
+   "id": "401880684",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "pick": 10.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Grimsby Town": 4,
+    "Oldham Athletic": 4
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2026-12-30T12:53:05.360772+03:00"
   }
  ],
  "stats": {
-  "total": 57,
-  "won": 25,
-  "lost": 32,
-  "rate": 44,
-  "updated_at": "2026-12-30T00:31:44.677443+03:00"
+  "total": 61,
+  "won": 28,
+  "lost": 33,
+  "rate": 46,
+  "updated_at": "2026-12-30T12:53:06.063700+03:00"
  }
 }
