@@ -1,206 +1,206 @@
 {
- "generated_at": "2026-12-31T12:55:11.002099+03:00",
- "today": "2026-12-31",
+ "generated_at": "2027-01-01T00:29:31.866608+03:00",
+ "today": "2027-01-01",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
   "scanned": 138,
-  "today_scanned": 10,
-  "analyzed": 82,
-  "eligible": 82,
-  "confident": 47,
+  "today_scanned": 23,
+  "analyzed": 78,
+  "eligible": 78,
+  "confident": 45,
   "skipped": 0,
-  "today_analyzed": 5,
-  "today_eligible": 5,
-  "today_confident": 3
+  "today_analyzed": 23,
+  "today_eligible": 23,
+  "today_confident": 13
  },
  "top3": [
   {
-   "id": "401900842",
-   "home": "Al Kholood",
-   "away": "Al Hazem",
-   "date_utc": "2026-12-31T15:10Z",
-   "kickoff_ist": "31.12.2026 18:10",
+   "id": "401879658",
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
    "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 11.6,
-   "expected_range": "11-12",
+   "league": "Championship (İngiltere)",
+   "expected_total": 12.5,
+   "expected_range": "12-13",
    "probs": {
-    "8.5": 82,
-    "9.5": 73,
-    "10.5": 62,
-    "11.5": 50
+    "8.5": 88,
+    "9.5": 80,
+    "10.5": 71,
+    "11.5": 60
    },
    "pick": 10.5,
-   "pick_prob": 62,
+   "pick_prob": 71,
    "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
+    "Son 10: Southampton 6.6 korner kazandı / 5.5 verdi; Cardiff City 6.8 kazandı / 6.5 verdi",
+    "Son 5 form ağırlığı: beklenen 12.3 vs sezon-10 ort 12.7 → birleşik 12.5",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 1.3,
+   "form_tension": 0.4,
    "rates": {
     "home": {
-     "for5": 5.4,
-     "agst5": 8.6,
-     "for10": 5.5,
-     "agst10": 6.1,
+     "for5": 5.8,
+     "agst5": 5.4,
+     "for10": 6.6,
+     "agst10": 5.5,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 4.4,
-     "agst5": 6.4,
-     "for10": 3.8,
-     "agst10": 6.9,
+     "for5": 8.8,
+     "agst5": 4.6,
+     "for10": 6.8,
+     "agst10": 6.5,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879658",
    "skip": null
   },
   {
-   "id": "401942566",
-   "home": "Atlante",
-   "away": "Puebla",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
+   "id": "401879661",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
    "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 11.1,
+   "league": "Championship (İngiltere)",
+   "expected_total": 11.2,
    "expected_range": "11-12",
    "probs": {
     "8.5": 78,
-    "9.5": 67,
+    "9.5": 68,
     "10.5": 56,
     "11.5": 44
    },
    "pick": 9.5,
-   "pick_prob": 67,
-   "confidence": "Orta",
+   "pick_prob": 68,
+   "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Atlante 7.0 korner kazandı / 5.0 verdi; Puebla 3.3 kazandı / 7.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 11.4 → birleşik 11.1",
-    "Veri derinliği: 7 maç (min takımda)"
+    "Son 10: Middlesbrough 4.7 korner kazandı / 4.8 verdi; Preston North End 5.6 kazandı / 7.4 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 11.2 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
    ],
-   "min_data_matches": 7,
-   "form_tension": 0.7,
+   "min_data_matches": 10,
+   "form_tension": 0.2,
    "rates": {
     "home": {
-     "for5": 6.4,
-     "agst5": 5.4,
-     "for10": 7.0,
-     "agst10": 5.0,
-     "n10": 9,
+     "for5": 4.0,
+     "agst5": 6.0,
+     "for10": 4.7,
+     "agst10": 4.8,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 2.8,
-     "agst5": 6.8,
-     "for10": 3.3,
-     "agst10": 7.6,
-     "n10": 7,
+     "for5": 7.2,
+     "agst5": 5.0,
+     "for10": 5.6,
+     "agst10": 7.4,
+     "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942566",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879661",
    "skip": null
   },
   {
-   "id": "401942535",
-   "home": "Querétaro",
-   "away": "Necaxa",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
+   "id": "401880023",
+   "home": "Blackpool",
+   "away": "Doncaster Rovers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
    "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 12.0,
-   "expected_range": "12-13",
+   "league": "League One (İngiltere)",
+   "expected_total": 11.2,
+   "expected_range": "11-12",
    "probs": {
-    "8.5": 85,
-    "9.5": 76,
-    "10.5": 66,
-    "11.5": 54
+    "8.5": 79,
+    "9.5": 68,
+    "10.5": 57,
+    "11.5": 45
    },
-   "pick": 10.5,
-   "pick_prob": 66,
-   "confidence": "Orta",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Necaxa 6.0 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.2 vs sezon-10 ort 11.9 → birleşik 12.0",
-    "Veri derinliği: 7 maç (min takımda)"
+    "Son 10: Blackpool 4.0 korner kazandı / 7.5 verdi; Doncaster Rovers 4.0 kazandı / 6.7 verdi",
+    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.1 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
    ],
-   "min_data_matches": 7,
+   "min_data_matches": 10,
    "form_tension": 0.3,
    "rates": {
     "home": {
-     "for5": 7.2,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 5.3,
-     "n10": 9,
+     "for5": 4.0,
+     "agst5": 8.0,
+     "for10": 4.0,
+     "agst10": 7.5,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 5.8,
-     "agst5": 7.4,
-     "for10": 6.0,
-     "agst10": 6.9,
-     "n10": 7,
+     "for5": 3.8,
+     "agst5": 7.0,
+     "for10": 4.0,
+     "agst10": 6.7,
+     "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942535",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880023",
    "skip": null
   }
  ],
  "best_pick": {
-  "id": "401900842",
-  "home": "Al Kholood",
-  "away": "Al Hazem",
-  "date_utc": "2026-12-31T15:10Z",
-  "kickoff_ist": "31.12.2026 18:10",
+  "id": "401879658",
+  "home": "Southampton",
+  "away": "Cardiff City",
+  "date_utc": "2027-01-01T15:00Z",
+  "kickoff_ist": "01.01.2027 18:00",
   "is_today": true,
-  "league": "Süper Lig (Suudi Arabistan)",
-  "expected_total": 11.6,
-  "expected_range": "11-12",
+  "league": "Championship (İngiltere)",
+  "expected_total": 12.5,
+  "expected_range": "12-13",
   "probs": {
-   "8.5": 82,
-   "9.5": 73,
-   "10.5": 62,
-   "11.5": 50
+   "8.5": 88,
+   "9.5": 80,
+   "10.5": 71,
+   "11.5": 60
   },
   "pick": 10.5,
-  "pick_prob": 62,
+  "pick_prob": 71,
   "confidence": "Yüksek",
   "reasons": [
-   "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
-   "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
+   "Son 10: Southampton 6.6 korner kazandı / 5.5 verdi; Cardiff City 6.8 kazandı / 6.5 verdi",
+   "Son 5 form ağırlığı: beklenen 12.3 vs sezon-10 ort 12.7 → birleşik 12.5",
    "Veri derinliği: 10 maç (min takımda)"
   ],
   "min_data_matches": 10,
-  "form_tension": 1.3,
+  "form_tension": 0.4,
   "rates": {
    "home": {
-    "for5": 5.4,
-    "agst5": 8.6,
-    "for10": 5.5,
-    "agst10": 6.1,
+    "for5": 5.8,
+    "agst5": 5.4,
+    "for10": 6.6,
+    "agst10": 5.5,
     "n10": 10,
     "n5": 5
    },
    "away": {
-    "for5": 4.4,
-    "agst5": 6.4,
-    "for10": 3.8,
-    "agst10": 6.9,
+    "for5": 8.8,
+    "agst5": 4.6,
+    "for10": 6.8,
+    "agst10": 6.5,
     "n10": 10,
     "n5": 5
    }
   },
-  "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
+  "url": "https://www.espn.com/soccer/match/_/gameId/401879658",
   "skip": null
  },
  "all_eligible": [
@@ -304,7 +304,7 @@
    "away": "Cardiff City",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 12.5,
    "expected_range": "12-13",
@@ -633,7 +633,7 @@
    "away": "Notts County",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 10.3,
    "expected_range": "10-11",
@@ -727,7 +727,7 @@
    "away": "Milton Keynes Dons",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 10.2,
    "expected_range": "10-11",
@@ -1051,59 +1051,12 @@
    "skip": null
   },
   {
-   "id": "401900843",
-   "home": "Al Ittihad",
-   "away": "Al Taawoun",
-   "date_utc": "2026-12-31T17:00Z",
-   "kickoff_ist": "31.12.2026 20:00",
-   "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 10.1,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 68,
-    "9.5": 56,
-    "10.5": 43,
-    "11.5": 32
-   },
-   "pick": 8.5,
-   "pick_prob": 68,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Al Ittihad 7.3 korner kazandı / 3.6 verdi; Al Taawoun 3.9 kazandı / 5.7 verdi",
-    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 10.2 → birleşik 10.1",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.4,
-     "agst5": 3.4,
-     "for10": 7.3,
-     "agst10": 3.6,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 6.0,
-     "for10": 3.9,
-     "agst10": 5.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900843",
-   "skip": null
-  },
-  {
    "id": "401879661",
    "home": "Middlesbrough",
    "away": "Preston North End",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 11.2,
    "expected_range": "11-12",
@@ -1150,7 +1103,7 @@
    "away": "Doncaster Rovers",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 11.2,
    "expected_range": "11-12",
@@ -1197,7 +1150,7 @@
    "away": "Bradford City",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 10.1,
    "expected_range": "10-11",
@@ -1338,7 +1291,7 @@
    "away": "Puebla",
    "date_utc": "2026-12-31T15:00Z",
    "kickoff_ist": "31.12.2026 18:00",
-   "is_today": true,
+   "is_today": false,
    "league": "2026 Club Friendly",
    "expected_total": 11.1,
    "expected_range": "11-12",
@@ -1385,7 +1338,7 @@
    "away": "Wolverhampton Wanderers",
    "date_utc": "2027-01-01T12:30Z",
    "kickoff_ist": "01.01.2027 15:30",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 12.2,
    "expected_range": "12-13",
@@ -1432,7 +1385,7 @@
    "away": "Blackburn Rovers",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 10.0,
    "expected_range": "10-11",
@@ -1662,59 +1615,12 @@
    "skip": null
   },
   {
-   "id": "401942535",
-   "home": "Querétaro",
-   "away": "Necaxa",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 12.0,
-   "expected_range": "12-13",
-   "probs": {
-    "8.5": 85,
-    "9.5": 76,
-    "10.5": 66,
-    "11.5": 54
-   },
-   "pick": 10.5,
-   "pick_prob": 66,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Necaxa 6.0 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.2 vs sezon-10 ort 11.9 → birleşik 12.0",
-    "Veri derinliği: 7 maç (min takımda)"
-   ],
-   "min_data_matches": 7,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.2,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 5.3,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.8,
-     "agst5": 7.4,
-     "for10": 6.0,
-     "agst10": 6.9,
-     "n10": 7,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942535",
-   "skip": null
-  },
-  {
    "id": "401880022",
    "home": "Bromley",
    "away": "Stevenage",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 9.9,
    "expected_range": "9-10",
@@ -1855,7 +1761,7 @@
    "away": "West Ham United",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 10.9,
    "expected_range": "10-11",
@@ -1902,7 +1808,7 @@
    "away": "Peterborough United",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 9.8,
    "expected_range": "9-10",
@@ -1996,7 +1902,7 @@
    "away": "Bolton Wanderers",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 9.8,
    "expected_range": "9-10",
@@ -2043,7 +1949,7 @@
    "away": "Oxford United",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 10.9,
    "expected_range": "10-11",
@@ -2090,7 +1996,7 @@
    "away": "Huddersfield Town",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 9.7,
    "expected_range": "9-10",
@@ -2372,7 +2278,7 @@
    "away": "Portsmouth",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 9.7,
    "expected_range": "9-10",
@@ -2419,7 +2325,7 @@
    "away": "Charlton Athletic",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 11.8,
    "expected_range": "11-12",
@@ -2602,59 +2508,12 @@
    "skip": null
   },
   {
-   "id": "401900842",
-   "home": "Al Kholood",
-   "away": "Al Hazem",
-   "date_utc": "2026-12-31T15:10Z",
-   "kickoff_ist": "31.12.2026 18:10",
-   "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 11.6,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 82,
-    "9.5": 73,
-    "10.5": 62,
-    "11.5": 50
-   },
-   "pick": 10.5,
-   "pick_prob": 62,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 1.3,
-   "rates": {
-    "home": {
-     "for5": 5.4,
-     "agst5": 8.6,
-     "for10": 5.5,
-     "agst10": 6.1,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 4.4,
-     "agst5": 6.4,
-     "for10": 3.8,
-     "agst10": 6.9,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
-   "skip": null
-  },
-  {
    "id": "401879659",
    "home": "Norwich City",
    "away": "Lincoln City",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 9.6,
    "expected_range": "9-10",
@@ -2842,7 +2701,7 @@
    "away": "Queens Park Rangers",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 10.5,
    "expected_range": "10-11",
@@ -2889,7 +2748,7 @@
    "away": "Stoke City",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 10.5,
    "expected_range": "10-11",
@@ -3124,7 +2983,7 @@
    "away": "Adelaide United FC",
    "date_utc": "2027-01-01T04:00Z",
    "kickoff_ist": "01.01.2027 07:00",
-   "is_today": false,
+   "is_today": true,
    "league": "2026-27 Australian A-League Men, Regular Season",
    "expected_total": 10.5,
    "expected_range": "10-11",
@@ -3171,7 +3030,7 @@
    "away": "Leicester City",
    "date_utc": "2027-01-01T15:00Z",
    "kickoff_ist": "01.01.2027 18:00",
-   "is_today": false,
+   "is_today": true,
    "league": "League One (İngiltere)",
    "expected_total": 9.5,
    "expected_range": "9-10",
@@ -3213,59 +3072,12 @@
    "skip": null
   },
   {
-   "id": "401900844",
-   "home": "Al Ettifaq",
-   "away": "Al Fayha",
-   "date_utc": "2026-12-31T13:10Z",
-   "kickoff_ist": "31.12.2026 16:10",
-   "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 9.4,
-   "expected_range": "9-10",
-   "probs": {
-    "8.5": 59,
-    "9.5": 46,
-    "10.5": 34,
-    "11.5": 23
-   },
-   "pick": null,
-   "pick_prob": null,
-   "confidence": "Düşük",
-   "reasons": [
-    "Son 10: Al Ettifaq 4.1 korner kazandı / 5.3 verdi; Al Fayha 3.3 kazandı / 6.1 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.4 → birleşik 9.4",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 4.8,
-     "agst5": 5.0,
-     "for10": 4.1,
-     "agst10": 5.3,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 2.8,
-     "agst5": 6.0,
-     "for10": 3.3,
-     "agst10": 6.1,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900844",
-   "skip": null
-  },
-  {
    "id": "401879182",
    "home": "Leeds United",
    "away": "Everton",
    "date_utc": "2027-01-01T20:00Z",
    "kickoff_ist": "01.01.2027 23:00",
-   "is_today": false,
+   "is_today": true,
    "league": "Premier League (İngiltere)",
    "expected_total": 9.1,
    "expected_range": "9-10",
@@ -3312,7 +3124,7 @@
    "away": "Sheffield United",
    "date_utc": "2027-01-01T17:30Z",
    "kickoff_ist": "01.01.2027 20:30",
-   "is_today": false,
+   "is_today": true,
    "league": "Championship (İngiltere)",
    "expected_total": 9.2,
    "expected_range": "9-10",
@@ -4061,13 +3873,248 @@
  ],
  "today_eligible": [
   {
-   "id": "401900843",
-   "home": "Al Ittihad",
-   "away": "Al Taawoun",
-   "date_utc": "2026-12-31T17:00Z",
-   "kickoff_ist": "31.12.2026 20:00",
+   "id": "401879658",
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
    "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
+   "league": "Championship (İngiltere)",
+   "expected_total": 12.5,
+   "expected_range": "12-13",
+   "probs": {
+    "8.5": 88,
+    "9.5": 80,
+    "10.5": 71,
+    "11.5": 60
+   },
+   "pick": 10.5,
+   "pick_prob": 71,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Southampton 6.6 korner kazandı / 5.5 verdi; Cardiff City 6.8 kazandı / 6.5 verdi",
+    "Son 5 form ağırlığı: beklenen 12.3 vs sezon-10 ort 12.7 → birleşik 12.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 5.4,
+     "for10": 6.6,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 4.6,
+     "for10": 6.8,
+     "agst10": 6.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879658",
+   "skip": null
+  },
+  {
+   "id": "401880024",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 58,
+    "10.5": 45,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Barnsley 5.5 korner kazandı / 5.1 verdi; Notts County 5.5 kazandı / 4.4 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 10.2 → birleşik 10.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 6.2,
+     "for10": 5.5,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 5.0,
+     "for10": 5.5,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880024",
+   "skip": null
+  },
+  {
+   "id": "401880018",
+   "home": "Reading",
+   "away": "Milton Keynes Dons",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 10.2,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 69,
+    "9.5": 57,
+    "10.5": 45,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 69,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Reading 5.3 korner kazandı / 4.9 verdi; Milton Keynes Dons 4.5 kazandı / 6.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 10.8 → birleşik 10.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.2,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 4.6,
+     "for10": 5.3,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 6.4,
+     "for10": 4.5,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880018",
+   "skip": null
+  },
+  {
+   "id": "401879661",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 11.2,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 68,
+    "10.5": 56,
+    "11.5": 44
+   },
+   "pick": 9.5,
+   "pick_prob": 68,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Middlesbrough 4.7 korner kazandı / 4.8 verdi; Preston North End 5.6 kazandı / 7.4 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 11.2 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 6.0,
+     "for10": 4.7,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.2,
+     "agst5": 5.0,
+     "for10": 5.6,
+     "agst10": 7.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879661",
+   "skip": null
+  },
+  {
+   "id": "401880023",
+   "home": "Blackpool",
+   "away": "Doncaster Rovers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 11.2,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 79,
+    "9.5": 68,
+    "10.5": 57,
+    "11.5": 45
+   },
+   "pick": 9.5,
+   "pick_prob": 68,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Blackpool 4.0 korner kazandı / 7.5 verdi; Doncaster Rovers 4.0 kazandı / 6.7 verdi",
+    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.1 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 8.0,
+     "for10": 4.0,
+     "agst10": 7.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 7.0,
+     "for10": 4.0,
+     "agst10": 6.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880023",
+   "skip": null
+  },
+  {
+   "id": "401880015",
+   "home": "Wigan Athletic",
+   "away": "Bradford City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
    "expected_total": 10.1,
    "expected_range": "10-11",
    "probs": {
@@ -4078,221 +4125,832 @@
    },
    "pick": 8.5,
    "pick_prob": 68,
-   "confidence": "Düşük",
+   "confidence": "Orta",
    "reasons": [
-    "Son 10: Al Ittihad 7.3 korner kazandı / 3.6 verdi; Al Taawoun 3.9 kazandı / 5.7 verdi",
-    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 10.2 → birleşik 10.1",
+    "Son 10: Wigan Athletic 4.8 korner kazandı / 5.3 verdi; Bradford City 5.9 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 10.4 → birleşik 10.1",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.4,
-     "agst5": 3.4,
-     "for10": 7.3,
-     "agst10": 3.6,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.0,
-     "agst5": 6.0,
-     "for10": 3.9,
-     "agst10": 5.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900843",
-   "skip": null
-  },
-  {
-   "id": "401942566",
-   "home": "Atlante",
-   "away": "Puebla",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
-   "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 11.1,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 78,
-    "9.5": 67,
-    "10.5": 56,
-    "11.5": 44
-   },
-   "pick": 9.5,
-   "pick_prob": 67,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Atlante 7.0 korner kazandı / 5.0 verdi; Puebla 3.3 kazandı / 7.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 11.4 → birleşik 11.1",
-    "Veri derinliği: 7 maç (min takımda)"
-   ],
-   "min_data_matches": 7,
    "form_tension": 0.7,
    "rates": {
     "home": {
-     "for5": 6.4,
-     "agst5": 5.4,
-     "for10": 7.0,
-     "agst10": 5.0,
-     "n10": 9,
+     "for5": 5.6,
+     "agst5": 4.0,
+     "for10": 4.8,
+     "agst10": 5.3,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 2.8,
-     "agst5": 6.8,
-     "for10": 3.3,
-     "agst10": 7.6,
-     "n10": 7,
+     "for5": 4.8,
+     "agst5": 5.0,
+     "for10": 5.9,
+     "agst10": 4.8,
+     "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942566",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880015",
    "skip": null
   },
   {
-   "id": "401942535",
-   "home": "Querétaro",
-   "away": "Necaxa",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
+   "id": "401879660",
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "date_utc": "2027-01-01T12:30Z",
+   "kickoff_ist": "01.01.2027 15:30",
    "is_today": true,
-   "league": "2026 Club Friendly",
-   "expected_total": 12.0,
+   "league": "Championship (İngiltere)",
+   "expected_total": 12.2,
    "expected_range": "12-13",
    "probs": {
-    "8.5": 85,
-    "9.5": 76,
-    "10.5": 66,
-    "11.5": 54
+    "8.5": 86,
+    "9.5": 77,
+    "10.5": 67,
+    "11.5": 56
    },
    "pick": 10.5,
-   "pick_prob": 66,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Querétaro 5.7 korner kazandı / 5.3 verdi; Necaxa 6.0 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.2 vs sezon-10 ort 11.9 → birleşik 12.0",
-    "Veri derinliği: 7 maç (min takımda)"
-   ],
-   "min_data_matches": 7,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 7.2,
-     "agst5": 4.0,
-     "for10": 5.7,
-     "agst10": 5.3,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 5.8,
-     "agst5": 7.4,
-     "for10": 6.0,
-     "agst10": 6.9,
-     "n10": 7,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942535",
-   "skip": null
-  },
-  {
-   "id": "401900842",
-   "home": "Al Kholood",
-   "away": "Al Hazem",
-   "date_utc": "2026-12-31T15:10Z",
-   "kickoff_ist": "31.12.2026 18:10",
-   "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 11.6,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 82,
-    "9.5": 73,
-    "10.5": 62,
-    "11.5": 50
-   },
-   "pick": 10.5,
-   "pick_prob": 62,
+   "pick_prob": 67,
    "confidence": "Yüksek",
    "reasons": [
-    "Son 10: Al Kholood 5.5 korner kazandı / 6.1 verdi; Al Hazem 3.8 kazandı / 6.9 verdi",
-    "Son 5 form ağırlığı: beklenen 12.4 vs sezon-10 ort 11.1 → birleşik 11.6",
+    "Son 10: Millwall 5.7 korner kazandı / 7.0 verdi; Wolverhampton Wanderers 7.3 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 12.5 vs sezon-10 ort 12.0 → birleşik 12.2",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
-   "form_tension": 1.3,
+   "form_tension": 0.5,
    "rates": {
     "home": {
+     "for5": 6.4,
+     "agst5": 7.6,
+     "for10": 5.7,
+     "agst10": 7.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 4.4,
+     "for10": 7.3,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879660",
+   "skip": null
+  },
+  {
+   "id": "401879662",
+   "home": "Derby County",
+   "away": "Blackburn Rovers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 10.0,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 67,
+    "9.5": 55,
+    "10.5": 42,
+    "11.5": 31
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Derby County 3.8 korner kazandı / 6.4 verdi; Blackburn Rovers 4.7 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 10.2 → birleşik 10.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 5.0,
+     "for10": 3.8,
+     "agst10": 6.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.8,
+     "for10": 4.7,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879662",
+   "skip": null
+  },
+  {
+   "id": "401880022",
+   "home": "Bromley",
+   "away": "Stevenage",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 9.9,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 66,
+    "9.5": 53,
+    "10.5": 41,
+    "11.5": 30
+   },
+   "pick": 8.5,
+   "pick_prob": 66,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Bromley 4.9 korner kazandı / 5.3 verdi; Stevenage 4.7 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.6 vs sezon-10 ort 10.2 → birleşik 9.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 4.8,
+     "for10": 4.9,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
      "for5": 5.4,
-     "agst5": 8.6,
-     "for10": 5.5,
-     "agst10": 6.1,
+     "agst5": 4.4,
+     "for10": 4.7,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880022",
+   "skip": null
+  },
+  {
+   "id": "401879664",
+   "home": "Bristol City",
+   "away": "West Ham United",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 65,
+    "10.5": 53,
+    "11.5": 41
+   },
+   "pick": 9.5,
+   "pick_prob": 65,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Bristol City 5.0 korner kazandı / 7.1 verdi; West Ham United 6.7 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 11.2 → birleşik 10.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 5.0,
+     "agst5": 6.8,
+     "for10": 5.0,
+     "agst10": 7.1,
      "n10": 10,
      "n5": 5
     },
     "away": {
      "for5": 4.4,
-     "agst5": 6.4,
-     "for10": 3.8,
-     "agst10": 6.9,
+     "agst5": 4.6,
+     "for10": 6.7,
+     "agst10": 3.6,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879664",
    "skip": null
   },
   {
-   "id": "401900844",
-   "home": "Al Ettifaq",
-   "away": "Al Fayha",
-   "date_utc": "2026-12-31T13:10Z",
-   "kickoff_ist": "31.12.2026 16:10",
+   "id": "401880025",
+   "home": "AFC Wimbledon",
+   "away": "Peterborough United",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
    "is_today": true,
-   "league": "Süper Lig (Suudi Arabistan)",
-   "expected_total": 9.4,
+   "league": "League One (İngiltere)",
+   "expected_total": 9.8,
    "expected_range": "9-10",
    "probs": {
-    "8.5": 59,
-    "9.5": 46,
-    "10.5": 34,
-    "11.5": 23
+    "8.5": 65,
+    "9.5": 52,
+    "10.5": 39,
+    "11.5": 28
    },
-   "pick": null,
-   "pick_prob": null,
+   "pick": 8.5,
+   "pick_prob": 65,
    "confidence": "Düşük",
    "reasons": [
-    "Son 10: Al Ettifaq 4.1 korner kazandı / 5.3 verdi; Al Fayha 3.3 kazandı / 6.1 verdi",
-    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 9.4 → birleşik 9.4",
+    "Son 10: AFC Wimbledon 5.1 korner kazandı / 6.0 verdi; Peterborough United 4.1 kazandı / 4.3 verdi",
+    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 9.8 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 6.6,
+     "for10": 5.1,
+     "agst10": 6.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.4,
+     "agst5": 4.8,
+     "for10": 4.1,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880025",
+   "skip": null
+  },
+  {
+   "id": "401880564",
+   "home": "Wrexham",
+   "away": "Bolton Wanderers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Wrexham 4.3 korner kazandı / 4.4 verdi; Bolton Wanderers 5.2 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 9.6 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 3.6,
+     "for10": 4.3,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 6.6,
+     "for10": 5.2,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880564",
+   "skip": null
+  },
+  {
+   "id": "401880020",
+   "home": "Leyton Orient",
+   "away": "Oxford United",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 75,
+    "9.5": 64,
+    "10.5": 52,
+    "11.5": 40
+   },
+   "pick": 9.5,
+   "pick_prob": 64,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Leyton Orient 5.0 korner kazandı / 5.3 verdi; Oxford United 6.7 kazandı / 4.1 verdi",
+    "Son 5 form ağırlığı: beklenen 11.3 vs sezon-10 ort 10.6 → birleşik 10.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 3.6,
+     "for10": 5.0,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 4.4,
+     "for10": 6.7,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880020",
+   "skip": null
+  },
+  {
+   "id": "401880017",
+   "home": "Sheffield Wednesday",
+   "away": "Huddersfield Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 9.7,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 38,
+    "11.5": 27
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Sheffield Wednesday 4.3 korner kazandı / 4.8 verdi; Huddersfield Town 6.4 kazandı / 3.5 verdi",
+    "Son 5 form ağırlığı: beklenen 10.1 vs sezon-10 ort 9.5 → birleşik 9.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 5.8,
+     "for10": 4.3,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.2,
+     "agst5": 3.8,
+     "for10": 6.4,
+     "agst10": 3.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880017",
+   "skip": null
+  },
+  {
+   "id": "401879665",
+   "home": "Birmingham City",
+   "away": "Portsmouth",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 9.7,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 63,
+    "9.5": 50,
+    "10.5": 38,
+    "11.5": 27
+   },
+   "pick": 8.5,
+   "pick_prob": 63,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Birmingham City 4.9 korner kazandı / 5.2 verdi; Portsmouth 5.3 kazandı / 4.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 9.8 → birleşik 9.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 4.0,
+     "for10": 4.9,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 4.8,
+     "for10": 5.3,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879665",
+   "skip": null
+  },
+  {
+   "id": "401879657",
+   "home": "Swansea City",
+   "away": "Charlton Athletic",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 11.8,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 83,
+    "9.5": 74,
+    "10.5": 63,
+    "11.5": 51
+   },
+   "pick": 10.5,
+   "pick_prob": 63,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Swansea City 6.5 korner kazandı / 4.8 verdi; Charlton Athletic 4.8 kazandı / 7.1 verdi",
+    "Son 5 form ağırlığı: beklenen 12.0 vs sezon-10 ort 11.6 → birleşik 11.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 7.8,
+     "agst5": 3.8,
+     "for10": 6.5,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 8.8,
+     "for10": 4.8,
+     "agst10": 7.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879657",
+   "skip": null
+  },
+  {
+   "id": "401879659",
+   "home": "Norwich City",
+   "away": "Lincoln City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 62,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Norwich City 4.8 korner kazandı / 5.2 verdi; Lincoln City 4.0 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.2 vs sezon-10 ort 9.9 → birleşik 9.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 6.6,
+     "for10": 4.8,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.2,
+     "agst5": 5.2,
+     "for10": 4.0,
+     "agst10": 5.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879659",
+   "skip": null
+  },
+  {
+   "id": "401880562",
+   "home": "Watford",
+   "away": "Queens Park Rangers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 10.5,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 61,
+    "10.5": 48,
+    "11.5": 36
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Watford 4.6 korner kazandı / 4.7 verdi; Queens Park Rangers 6.6 kazandı / 4.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 10.3 → birleşik 10.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 5.2,
+     "for10": 4.6,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.8,
+     "agst5": 6.2,
+     "for10": 6.6,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880562",
+   "skip": null
+  },
+  {
+   "id": "401880563",
+   "home": "West Bromwich Albion",
+   "away": "Stoke City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 10.5,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 61,
+    "10.5": 48,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: West Bromwich Albion 7.2 korner kazandı / 3.6 verdi; Stoke City 4.0 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 10.3 → birleşik 10.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 7.6,
+     "agst5": 4.0,
+     "for10": 7.2,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 5.2,
+     "for10": 4.0,
+     "agst10": 5.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880563",
+   "skip": null
+  },
+  {
+   "id": "401892109",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "date_utc": "2027-01-01T04:00Z",
+   "kickoff_ist": "01.01.2027 07:00",
+   "is_today": true,
+   "league": "2026-27 Australian A-League Men, Regular Season",
+   "expected_total": 10.5,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 60,
+    "10.5": 48,
+    "11.5": 36
+   },
+   "pick": 9.5,
+   "pick_prob": 60,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Auckland FC 4.3 korner kazandı / 5.2 verdi; Adelaide United FC 7.1 kazandı / 4.4 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.5 → birleşik 10.5",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 3.8,
+     "for10": 4.3,
+     "agst10": 5.2,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.8,
+     "agst5": 5.2,
+     "for10": 7.1,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401892109",
+   "skip": null
+  },
+  {
+   "id": "401880014",
+   "home": "Wycombe Wanderers",
+   "away": "Leicester City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "League One (İngiltere)",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 60,
+    "9.5": 47,
+    "10.5": 35,
+    "11.5": 24
+   },
+   "pick": 8.5,
+   "pick_prob": 60,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Wycombe Wanderers 6.3 korner kazandı / 4.6 verdi; Leicester City 4.6 kazandı / 3.5 verdi",
+    "Son 5 form ağırlığı: beklenen 9.4 vs sezon-10 ort 9.5 → birleşik 9.5",
     "Veri derinliği: 10 maç (min takımda)"
    ],
    "min_data_matches": 10,
    "form_tension": 0.1,
    "rates": {
     "home": {
-     "for5": 4.8,
-     "agst5": 5.0,
-     "for10": 4.1,
-     "agst10": 5.3,
+     "for5": 7.6,
+     "agst5": 3.4,
+     "for10": 6.3,
+     "agst10": 4.6,
      "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 2.8,
-     "agst5": 6.0,
-     "for10": 3.3,
-     "agst10": 6.1,
+     "for5": 4.0,
+     "agst5": 3.8,
+     "for10": 4.6,
+     "agst10": 3.5,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900844",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880014",
+   "skip": null
+  },
+  {
+   "id": "401879182",
+   "home": "Leeds United",
+   "away": "Everton",
+   "date_utc": "2027-01-01T20:00Z",
+   "kickoff_ist": "01.01.2027 23:00",
+   "is_today": true,
+   "league": "Premier League (İngiltere)",
+   "expected_total": 9.1,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 56,
+    "9.5": 43,
+    "10.5": 31,
+    "11.5": 21
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Leeds United 4.9 korner kazandı / 3.8 verdi; Everton 5.6 kazandı / 4.6 verdi",
+    "Son 5 form ağırlığı: beklenen 8.6 vs sezon-10 ort 9.4 → birleşik 9.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 3.8,
+     "for10": 4.9,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.8,
+     "agst5": 3.0,
+     "for10": 5.6,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879182",
+   "skip": null
+  },
+  {
+   "id": "401879663",
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "date_utc": "2027-01-01T17:30Z",
+   "kickoff_ist": "01.01.2027 20:30",
+   "is_today": true,
+   "league": "Championship (İngiltere)",
+   "expected_total": 9.2,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 57,
+    "9.5": 44,
+    "10.5": 32,
+    "11.5": 22
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Burnley 4.9 korner kazandı / 5.2 verdi; Sheffield United 4.5 kazandı / 4.7 verdi",
+    "Son 5 form ağırlığı: beklenen 8.6 vs sezon-10 ort 9.7 → birleşik 9.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 3.8,
+     "agst5": 4.6,
+     "for10": 4.9,
+     "agst10": 5.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.4,
+     "agst5": 4.4,
+     "for10": 4.5,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879663",
    "skip": null
   }
  ],

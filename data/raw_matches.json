@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-31T09:47:54.844894+00:00",
+ "fetched_at": "2026-12-31T21:26:32.080511+00:00",
  "matches": [
   {
    "id": "401892110",
    "name": "Melbourne City FC at Central Coast Mariners FC",
    "date": "2026-12-31T08:00Z",
-   "state": "in",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "5325",
@@ -15,7 +15,10 @@
     "id": "11143",
     "name": "Melbourne City FC"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Central Coast Mariners FC": 3,
+    "Melbourne City FC": 6
+   },
    "odds": [
     {
      "details": "MBC -135",
@@ -29,188 +32,10 @@
     },
     {
      "details": "MBC -3.5",
-     "overUnder": 7.5,
+     "overUnder": null,
      "provider": "DraftKings - Live Odds"
     }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Central Coast Mariners FC",
-     "last5": [
-      {
-       "match": "Central Coast Mariners FC at Adelaide United FC",
-       "date": "2026-12-27T09:00Z",
-       "for": 6,
-       "against": 10
-      },
-      {
-       "match": "Central Coast Mariners FC at Macarthur FC",
-       "date": "2026-12-21T08:00Z",
-       "for": 4,
-       "against": 11
-      },
-      {
-       "match": "Brisbane Roar FC at Central Coast Mariners FC",
-       "date": "2026-12-12T06:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Auckland FC at Central Coast Mariners FC",
-       "date": "2026-11-28T08:40Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Perth Glory FC at Central Coast Mariners FC",
-       "date": "2026-11-21T06:00Z",
-       "for": 3,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "Central Coast Mariners FC at Adelaide United FC",
-       "date": "2026-12-27T09:00Z",
-       "for": 6,
-       "against": 10
-      },
-      {
-       "match": "Central Coast Mariners FC at Macarthur FC",
-       "date": "2026-12-21T08:00Z",
-       "for": 4,
-       "against": 11
-      },
-      {
-       "match": "Brisbane Roar FC at Central Coast Mariners FC",
-       "date": "2026-12-12T06:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Auckland FC at Central Coast Mariners FC",
-       "date": "2026-11-28T08:40Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Perth Glory FC at Central Coast Mariners FC",
-       "date": "2026-11-21T06:00Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Central Coast Mariners FC at Sydney FC",
-       "date": "2026-11-06T08:40Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Central Coast Mariners FC at Melbourne Victory",
-       "date": "2026-11-01T04:00Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Central Coast Mariners FC at Wellington Phoenix",
-       "date": "2026-10-25T02:00Z",
-       "for": 2,
-       "against": 1
-      },
-      {
-       "match": "Newcastle Jets at Central Coast Mariners FC",
-       "date": "2026-10-17T08:40Z",
-       "for": 2,
-       "against": 9
-      }
-     ]
-    },
-    "away": {
-     "team": "Melbourne City FC",
-     "last5": [
-      {
-       "match": "Auckland FC at Melbourne City FC",
-       "date": "2026-12-27T07:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Melbourne Victory at Melbourne City FC",
-       "date": "2026-12-19T08:40Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Melbourne City FC at Perth Glory FC",
-       "date": "2026-12-11T10:45Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Melbourne City FC at Macarthur FC",
-       "date": "2026-11-27T08:40Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "Western Sydney Wanderers FC at Melbourne City FC",
-       "date": "2026-11-07T08:40Z",
-       "for": 3,
-       "against": 12
-      }
-     ],
-     "last10": [
-      {
-       "match": "Auckland FC at Melbourne City FC",
-       "date": "2026-12-27T07:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Melbourne Victory at Melbourne City FC",
-       "date": "2026-12-19T08:40Z",
-       "for": 9,
-       "against": 2
-      },
-      {
-       "match": "Melbourne City FC at Perth Glory FC",
-       "date": "2026-12-11T10:45Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Melbourne City FC at Macarthur FC",
-       "date": "2026-11-27T08:40Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "Western Sydney Wanderers FC at Melbourne City FC",
-       "date": "2026-11-07T08:40Z",
-       "for": 3,
-       "against": 12
-      },
-      {
-       "match": "Sydney FC at Melbourne City FC",
-       "date": "2026-10-31T06:00Z",
-       "for": 2,
-       "against": 3
-      },
-      {
-       "match": "Melbourne City FC at Melbourne Victory",
-       "date": "2026-10-24T08:40Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Melbourne City FC at Auckland FC",
-       "date": "2026-10-17T04:00Z",
-       "for": 6,
-       "against": 3
-      }
-     ]
-    }
-   }
+   ]
   },
   {
    "id": "401892109",
@@ -229,7 +54,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "AUC +105",
+     "details": "AUC +120",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -460,7 +285,7 @@
    "id": "401900844",
    "name": "Al Fayha at Al Ettifaq",
    "date": "2026-12-31T13:10Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "8363",
@@ -470,216 +295,33 @@
     "id": "21827",
     "name": "Al Fayha"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Al Ettifaq": 2,
+    "Al Fayha": 8
+   },
    "odds": [
     {
-     "details": "ETT -110",
+     "details": "ETT -125",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Al Ettifaq",
-     "last5": [
-      {
-       "match": "Al Ettifaq at Al Ahli",
-       "date": "2026-12-15T17:00Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Al Hazem at Al Ettifaq",
-       "date": "2026-12-12T14:25Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Ettifaq at Al Shabab",
-       "date": "2026-12-03T14:40Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Al Hilal at Al Ettifaq",
-       "date": "2026-11-28T14:20Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Al Ettifaq at Al Taawoun",
-       "date": "2026-10-31T13:30Z",
-       "for": 10,
-       "against": 1
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Ettifaq at Al Ahli",
-       "date": "2026-12-15T17:00Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Al Hazem at Al Ettifaq",
-       "date": "2026-12-12T14:25Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Ettifaq at Al Shabab",
-       "date": "2026-12-03T14:40Z",
-       "for": 4,
-       "against": 8
-      },
-      {
-       "match": "Al Hilal at Al Ettifaq",
-       "date": "2026-11-28T14:20Z",
-       "for": 4,
-       "against": 4
-      },
-      {
-       "match": "Al Ettifaq at Al Taawoun",
-       "date": "2026-10-31T13:30Z",
-       "for": 10,
-       "against": 1
-      },
-      {
-       "match": "Al Ettifaq at Al Kholood",
-       "date": "2026-10-24T15:05Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Al Ittihad at Al Ettifaq",
-       "date": "2026-10-20T18:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Al Ettifaq at Neom SC",
-       "date": "2026-10-17T15:40Z",
-       "for": 2,
-       "against": 10
-      },
-      {
-       "match": "Al Khaleej at Al Ettifaq",
-       "date": "2026-10-10T14:55Z",
-       "for": 11,
-       "against": 3
-      },
-      {
-       "match": "Al Ettifaq at Al Qadsiah",
-       "date": "2026-09-11T15:25Z",
-       "for": 0,
-       "against": 3
-      }
-     ]
     },
-    "away": {
-     "team": "Al Fayha",
-     "last5": [
-      {
-       "match": "Al Nassr at Al Fayha",
-       "date": "2026-12-16T16:00Z",
-       "for": 2,
-       "against": 17
-      },
-      {
-       "match": "Al Fayha at Al Diriyah",
-       "date": "2026-12-10T17:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Al Fateh at Al Fayha",
-       "date": "2026-12-05T12:15Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Al Fayha at Al Qadsiah",
-       "date": "2026-11-27T14:20Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Al Faisaly at Al Fayha",
-       "date": "2026-10-31T14:55Z",
-       "for": 4,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Nassr at Al Fayha",
-       "date": "2026-12-16T16:00Z",
-       "for": 2,
-       "against": 17
-      },
-      {
-       "match": "Al Fayha at Al Diriyah",
-       "date": "2026-12-10T17:30Z",
-       "for": 0,
-       "against": 0
-      },
-      {
-       "match": "Al Fateh at Al Fayha",
-       "date": "2026-12-05T12:15Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Al Fayha at Al Qadsiah",
-       "date": "2026-11-27T14:20Z",
-       "for": 5,
-       "against": 7
-      },
-      {
-       "match": "Al Faisaly at Al Fayha",
-       "date": "2026-10-31T14:55Z",
-       "for": 4,
-       "against": 2
-      },
-      {
-       "match": "Al Fayha at Al Hazem",
-       "date": "2026-10-22T13:40Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "Al Ahli at Al Fayha",
-       "date": "2026-10-19T15:05Z",
-       "for": 2,
-       "against": 1
-      },
-      {
-       "match": "Al Fayha at Al Khaleej",
-       "date": "2026-10-15T14:50Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Al Riyadh at Al Fayha",
-       "date": "2026-10-11T13:40Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Al Fayha at Al Shabab",
-       "date": "2026-09-12T18:00Z",
-       "for": 1,
-       "against": 8
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": "ETT -1.5",
+     "overUnder": 3.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401900842",
    "name": "Al Hazem at Al Kholood",
    "date": "2026-12-31T15:10Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "22028",
@@ -689,216 +331,28 @@
     "id": "21964",
     "name": "Al Hazem"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Al Kholood": 6,
+    "Al Hazem": 2
+   },
    "odds": [
     {
      "details": "KHO +105",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Al Kholood",
-     "last5": [
-      {
-       "match": "Al Kholood at Al Fateh",
-       "date": "2026-12-16T14:30Z",
-       "for": 9,
-       "against": 7
-      },
-      {
-       "match": "Al Hilal at Al Kholood",
-       "date": "2026-12-11T14:50Z",
-       "for": 3,
-       "against": 21
-      },
-      {
-       "match": "Al Kholood at Abha",
-       "date": "2026-12-07T13:40Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Al Kholood at Neom SC",
-       "date": "2026-12-04T12:40Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Al Khaleej at Al Kholood",
-       "date": "2026-11-27T12:15Z",
-       "for": 4,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Kholood at Al Fateh",
-       "date": "2026-12-16T14:30Z",
-       "for": 9,
-       "against": 7
-      },
-      {
-       "match": "Al Hilal at Al Kholood",
-       "date": "2026-12-11T14:50Z",
-       "for": 3,
-       "against": 21
-      },
-      {
-       "match": "Al Kholood at Abha",
-       "date": "2026-12-07T13:40Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Al Kholood at Neom SC",
-       "date": "2026-12-04T12:40Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Al Khaleej at Al Kholood",
-       "date": "2026-11-27T12:15Z",
-       "for": 4,
-       "against": 5
-      },
-      {
-       "match": "Al Kholood at Al Nassr",
-       "date": "2026-10-29T18:00Z",
-       "for": 0,
-       "against": 6
-      },
-      {
-       "match": "Al Ettifaq at Al Kholood",
-       "date": "2026-10-24T15:05Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Al Kholood at Al Faisaly",
-       "date": "2026-10-15T13:40Z",
-       "for": 2,
-       "against": 4
-      },
-      {
-       "match": "Al Qadsiah at Al Kholood",
-       "date": "2026-10-09T13:50Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Al Kholood at Al Riyadh",
-       "date": "2026-09-13T18:00Z",
-       "for": 11,
-       "against": 0
-      }
-     ]
     },
-    "away": {
-     "team": "Al Hazem",
-     "last5": [
-      {
-       "match": "Al Qadsiah at Al Hazem",
-       "date": "2026-12-15T14:50Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Al Hazem at Al Ettifaq",
-       "date": "2026-12-12T14:25Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Hazem at Al Riyadh",
-       "date": "2026-12-05T14:40Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Nassr at Al Hazem",
-       "date": "2026-11-28T12:15Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "Al Hazem at Al Khaleej",
-       "date": "2026-10-29T14:35Z",
-       "for": 2,
-       "against": 7
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Qadsiah at Al Hazem",
-       "date": "2026-12-15T14:50Z",
-       "for": 3,
-       "against": 7
-      },
-      {
-       "match": "Al Hazem at Al Ettifaq",
-       "date": "2026-12-12T14:25Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Hazem at Al Riyadh",
-       "date": "2026-12-05T14:40Z",
-       "for": 5,
-       "against": 5
-      },
-      {
-       "match": "Al Nassr at Al Hazem",
-       "date": "2026-11-28T12:15Z",
-       "for": 7,
-       "against": 8
-      },
-      {
-       "match": "Al Hazem at Al Khaleej",
-       "date": "2026-10-29T14:35Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Al Fayha at Al Hazem",
-       "date": "2026-10-22T13:40Z",
-       "for": 7,
-       "against": 7
-      },
-      {
-       "match": "Al Hazem at Al Hilal",
-       "date": "2026-10-19T18:00Z",
-       "for": 0,
-       "against": 10
-      },
-      {
-       "match": "Al Fateh at Al Hazem",
-       "date": "2026-10-15T15:15Z",
-       "for": 3,
-       "against": 10
-      },
-      {
-       "match": "Neom SC at Al Hazem",
-       "date": "2026-10-10T13:50Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Al Hazem at Al Ahli",
-       "date": "2026-09-11T18:00Z",
-       "for": 4,
-       "against": 5
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
     }
-   }
+   ]
   },
   {
    "id": "401900843",
    "name": "Al Taawoun at Al Ittihad",
    "date": "2026-12-31T17:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "2276",
@@ -908,216 +362,33 @@
     "id": "18459",
     "name": "Al Taawoun"
    },
-   "corners_final": null,
+   "corners_final": {
+    "Al Ittihad": 4,
+    "Al Taawoun": 2
+   },
    "odds": [
     {
-     "details": "ITT -205",
-     "overUnder": 2.5,
+     "details": "ITT -210",
+     "overUnder": 3.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Al Ittihad",
-     "last5": [
-      {
-       "match": "Al Shabab at Al Ittihad",
-       "date": "2026-12-21T17:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Al Ittihad at Al Riyadh",
-       "date": "2026-12-17T14:45Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Al Ahli at Al Ittihad",
-       "date": "2026-12-11T17:30Z",
-       "for": 14,
-       "against": 4
-      },
-      {
-       "match": "Al Ittihad at Al Wasl",
-       "date": "2026-12-07T16:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Al Ittihad at Al Khaleej",
-       "date": "2026-12-04T12:55Z",
-       "for": 7,
-       "against": 5
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Shabab at Al Ittihad",
-       "date": "2026-12-21T17:00Z",
-       "for": 4,
-       "against": 3
-      },
-      {
-       "match": "Al Ittihad at Al Riyadh",
-       "date": "2026-12-17T14:45Z",
-       "for": 5,
-       "against": 1
-      },
-      {
-       "match": "Al Ahli at Al Ittihad",
-       "date": "2026-12-11T17:30Z",
-       "for": 14,
-       "against": 4
-      },
-      {
-       "match": "Al Ittihad at Al Wasl",
-       "date": "2026-12-07T16:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Al Ittihad at Al Khaleej",
-       "date": "2026-12-04T12:55Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Neom SC at Al Ittihad",
-       "date": "2026-11-27T17:30Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Pakhtakor at Al Ittihad",
-       "date": "2026-11-23T18:15Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Al Ain at Al Ittihad",
-       "date": "2026-11-02T18:15Z",
-       "for": 11,
-       "against": 1
-      },
-      {
-       "match": "Al Ittihad at Abha",
-       "date": "2026-10-30T12:30Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Al Ittihad at Neftchi Fergana",
-       "date": "2026-10-26T13:45Z",
-       "for": 8,
-       "against": 4
-      }
-     ]
     },
-    "away": {
-     "team": "Al Taawoun",
-     "last5": [
-      {
-       "match": "Al Faisaly at Al Taawoun",
-       "date": "2026-12-18T14:45Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Al Taawoun at Neom SC",
-       "date": "2026-12-12T12:40Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Al Taawoun at Al-Rayyan SC",
-       "date": "2026-12-09T16:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Abha at Al Taawoun",
-       "date": "2026-12-03T14:45Z",
-       "for": 2,
-       "against": 2
-      },
-      {
-       "match": "Al Taawoun at Al Ahli",
-       "date": "2026-11-28T17:30Z",
-       "for": 4,
-       "against": 10
-      }
-     ],
-     "last10": [
-      {
-       "match": "Al Faisaly at Al Taawoun",
-       "date": "2026-12-18T14:45Z",
-       "for": 4,
-       "against": 7
-      },
-      {
-       "match": "Al Taawoun at Neom SC",
-       "date": "2026-12-12T12:40Z",
-       "for": 3,
-       "against": 4
-      },
-      {
-       "match": "Al Taawoun at Al-Rayyan SC",
-       "date": "2026-12-09T16:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Abha at Al Taawoun",
-       "date": "2026-12-03T14:45Z",
-       "for": 2,
-       "against": 2
-      },
-      {
-       "match": "Al Taawoun at Al Ahli",
-       "date": "2026-11-28T17:30Z",
-       "for": 4,
-       "against": 10
-      },
-      {
-       "match": "Al-Nahda Club at Al Taawoun",
-       "date": "2026-11-25T18:15Z",
-       "for": 4,
-       "against": 1
-      },
-      {
-       "match": "Al-Faisaly SC at Al Taawoun",
-       "date": "2026-11-04T18:15Z",
-       "for": 6,
-       "against": 6
-      },
-      {
-       "match": "Al Ettifaq at Al Taawoun",
-       "date": "2026-10-31T13:30Z",
-       "for": 1,
-       "against": 10
-      },
-      {
-       "match": "Al Taawoun at Al-Faisaly SC",
-       "date": "2026-10-28T18:15Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Al Taawoun at Al Riyadh",
-       "date": "2026-10-24T18:00Z",
-       "for": 10,
-       "against": 2
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 4.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401931826",
    "name": "Estrela at Felgueiras 1932",
    "date": "2026-12-31T11:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "21625",
@@ -1127,106 +398,24 @@
     "id": "21610",
     "name": "Estrela"
    },
-   "corners_final": null,
+   "corners_final": {},
    "odds": [
     {
-     "details": "EST +125",
+     "details": "EST +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
-    }
-   ],
-   "corner_history": {
-    "home": {
-     "team": "Felgueiras 1932",
-     "last5": [],
-     "last10": []
     },
-    "away": {
-     "team": "Estrela",
-     "last5": [
-      {
-       "match": "Estrela at Santa Clara",
-       "date": "2026-12-27T15:30Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Maritimo at Estrela",
-       "date": "2026-12-20T18:00Z",
-       "for": 6,
-       "against": 1
-      },
-      {
-       "match": "Estrela at FC Porto",
-       "date": "2026-12-13T20:30Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Gil Vicente at Estrela",
-       "date": "2026-12-06T15:30Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Estrela at Vitória de Guimaraes",
-       "date": "2026-11-28T20:30Z",
-       "for": 3,
-       "against": 8
-      }
-     ],
-     "last10": [
-      {
-       "match": "Estrela at Santa Clara",
-       "date": "2026-12-27T15:30Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "Maritimo at Estrela",
-       "date": "2026-12-20T18:00Z",
-       "for": 6,
-       "against": 1
-      },
-      {
-       "match": "Estrela at FC Porto",
-       "date": "2026-12-13T20:30Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Gil Vicente at Estrela",
-       "date": "2026-12-06T15:30Z",
-       "for": 1,
-       "against": 7
-      },
-      {
-       "match": "Estrela at Vitória de Guimaraes",
-       "date": "2026-11-28T20:30Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Benfica at Estrela",
-       "date": "2026-11-08T20:30Z",
-       "for": 1,
-       "against": 10
-      },
-      {
-       "match": "Estrela at Moreirense",
-       "date": "2026-10-31T15:30Z",
-       "for": 3,
-       "against": 3
-      },
-      {
-       "match": "Casa Pia at Estrela",
-       "date": "2026-10-24T14:30Z",
-       "for": 7,
-       "against": 5
-      }
-     ]
+    {
+     "details": null,
+     "overUnder": null,
+     "provider": "Bet 365"
+    },
+    {
+     "details": null,
+     "overUnder": 2.5,
+     "provider": "DraftKings - Live Odds"
     }
-   }
+   ]
   },
   {
    "id": "401942566",
@@ -1421,7 +610,7 @@
    "id": "401942559",
    "name": "Correcaminos UAT at Atlético de San Luis",
    "date": "2026-12-31T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "15720",
@@ -1431,106 +620,14 @@
     "id": "8931",
     "name": "Correcaminos UAT"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Atlético de San Luis",
-     "last5": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Atlas at Atlético de San Luis",
-       "date": "2026-10-31T01:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Atlético de San Luis at Atlante",
-       "date": "2026-10-24T03:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Querétaro at Atlético de San Luis",
-       "date": "2026-10-21T01:00Z",
-       "for": 5,
-       "against": 2
-      }
-     ],
-     "last10": [
-      {
-       "match": "Atlético de San Luis at Puebla",
-       "date": "2026-11-21T01:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "FC Juárez at Atlético de San Luis",
-       "date": "2026-11-07T01:00Z",
-       "for": 8,
-       "against": 3
-      },
-      {
-       "match": "Atlas at Atlético de San Luis",
-       "date": "2026-10-31T01:00Z",
-       "for": 7,
-       "against": 4
-      },
-      {
-       "match": "Atlético de San Luis at Atlante",
-       "date": "2026-10-24T03:00Z",
-       "for": 2,
-       "against": 7
-      },
-      {
-       "match": "Querétaro at Atlético de San Luis",
-       "date": "2026-10-21T01:00Z",
-       "for": 5,
-       "against": 2
-      },
-      {
-       "match": "Atlético de San Luis at Toluca",
-       "date": "2026-10-18T01:00Z",
-       "for": 2,
-       "against": 15
-      },
-      {
-       "match": "Santos at Atlético de San Luis",
-       "date": "2026-10-11T23:00Z",
-       "for": 6,
-       "against": 3
-      },
-      {
-       "match": "Atlético de San Luis at Pumas UNAM",
-       "date": "2026-09-27T18:00Z",
-       "for": 2,
-       "against": 11
-      }
-     ]
-    },
-    "away": {
-     "team": "Correcaminos UAT",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401956652",
    "name": "Tapatío at León",
    "date": "2026-12-31T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "228",
@@ -1540,118 +637,14 @@
     "id": "20720",
     "name": "Tapatío"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "León",
-     "last5": [
-      {
-       "match": "León at Cruz Azul",
-       "date": "2026-11-30T03:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Cruz Azul at León",
-       "date": "2026-11-27T03:10Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "León at Santos",
-       "date": "2026-11-21T23:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Guadalajara at León",
-       "date": "2026-11-09T02:10Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "León at Cruz Azul",
-       "date": "2026-11-02T01:10Z",
-       "for": 6,
-       "against": 4
-      }
-     ],
-     "last10": [
-      {
-       "match": "León at Cruz Azul",
-       "date": "2026-11-30T03:00Z",
-       "for": 3,
-       "against": 8
-      },
-      {
-       "match": "Cruz Azul at León",
-       "date": "2026-11-27T03:10Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "León at Santos",
-       "date": "2026-11-21T23:00Z",
-       "for": 5,
-       "against": 4
-      },
-      {
-       "match": "Guadalajara at León",
-       "date": "2026-11-09T02:10Z",
-       "for": 2,
-       "against": 6
-      },
-      {
-       "match": "León at Cruz Azul",
-       "date": "2026-11-02T01:10Z",
-       "for": 6,
-       "against": 4
-      },
-      {
-       "match": "Toluca at León",
-       "date": "2026-10-24T23:00Z",
-       "for": 3,
-       "against": 6
-      },
-      {
-       "match": "León at Tigres UANL",
-       "date": "2026-10-21T03:10Z",
-       "for": 4,
-       "against": 16
-      },
-      {
-       "match": "América at León",
-       "date": "2026-10-18T01:00Z",
-       "for": 7,
-       "against": 2
-      },
-      {
-       "match": "León at Puebla",
-       "date": "2026-10-10T01:00Z",
-       "for": 6,
-       "against": 6
-      },
-      {
-       "match": "FC Juárez at León",
-       "date": "2026-09-28T01:00Z",
-       "for": 1,
-       "against": 4
-      }
-     ]
-    },
-    "away": {
-     "team": "Tapatío",
-     "last5": [],
-     "last10": []
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401942535",
    "name": "Necaxa at Querétaro",
    "date": "2026-12-31T15:00Z",
-   "state": "pre",
+   "state": "post",
    "leagues": [],
    "home": {
     "id": "222",
@@ -1661,180 +654,8 @@
     "id": "229",
     "name": "Necaxa"
    },
-   "corners_final": null,
-   "odds": null,
-   "corner_history": {
-    "home": {
-     "team": "Querétaro",
-     "last5": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Monterrey at Querétaro",
-       "date": "2026-11-14T23:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Puebla at Querétaro",
-       "date": "2026-11-09T00:00Z",
-       "for": 9,
-       "against": 0
-      },
-      {
-       "match": "Querétaro at FC Juárez",
-       "date": "2026-10-31T01:00Z",
-       "for": 10,
-       "against": 2
-      },
-      {
-       "match": "Cruz Azul at Querétaro",
-       "date": "2026-10-26T01:00Z",
-       "for": 8,
-       "against": 6
-      }
-     ],
-     "last10": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Monterrey at Querétaro",
-       "date": "2026-11-14T23:00Z",
-       "for": 4,
-       "against": 6
-      },
-      {
-       "match": "Puebla at Querétaro",
-       "date": "2026-11-09T00:00Z",
-       "for": 9,
-       "against": 0
-      },
-      {
-       "match": "Querétaro at FC Juárez",
-       "date": "2026-10-31T01:00Z",
-       "for": 10,
-       "against": 2
-      },
-      {
-       "match": "Cruz Azul at Querétaro",
-       "date": "2026-10-26T01:00Z",
-       "for": 8,
-       "against": 6
-      },
-      {
-       "match": "Querétaro at Atlético de San Luis",
-       "date": "2026-10-21T01:00Z",
-       "for": 2,
-       "against": 5
-      },
-      {
-       "match": "Querétaro at Santos",
-       "date": "2026-10-17T23:00Z",
-       "for": 1,
-       "against": 3
-      },
-      {
-       "match": "Atlante at Querétaro",
-       "date": "2026-10-10T23:00Z",
-       "for": 6,
-       "against": 8
-      },
-      {
-       "match": "Querétaro at Guadalajara",
-       "date": "2026-09-26T23:07Z",
-       "for": 6,
-       "against": 12
-      }
-     ]
-    },
-    "away": {
-     "team": "Necaxa",
-     "last5": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      }
-     ],
-     "last10": [
-      {
-       "match": "Necaxa at Querétaro",
-       "date": "2026-11-23T01:10Z",
-       "for": 6,
-       "against": 5
-      },
-      {
-       "match": "Tijuana at Necaxa",
-       "date": "2026-11-07T01:00Z",
-       "for": 5,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Santos",
-       "date": "2026-11-01T23:00Z",
-       "for": 6,
-       "against": 12
-      },
-      {
-       "match": "FC Juárez at Necaxa",
-       "date": "2026-10-24T01:00Z",
-       "for": 7,
-       "against": 5
-      },
-      {
-       "match": "Necaxa at Guadalajara",
-       "date": "2026-10-21T00:07Z",
-       "for": 5,
-       "against": 9
-      },
-      {
-       "match": "Atlas at Necaxa",
-       "date": "2026-10-17T01:00Z",
-       "for": 10,
-       "against": 6
-      },
-      {
-       "match": "Necaxa at Pachuca",
-       "date": "2026-10-11T23:10Z",
-       "for": 3,
-       "against": 5
-      }
-     ]
-    }
-   }
+   "corners_final": {},
+   "odds": null
   },
   {
    "id": "401879182",
@@ -2525,7 +1346,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "WHU -160",
+     "details": "WHU -150",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2749,7 +1570,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DER +130",
+     "details": "DER +135",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -2973,7 +1794,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "MID -350",
+     "details": "MID -320",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -3197,7 +2018,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "NOR -145",
+     "details": "NOR -155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -3421,7 +2242,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SOU -105",
+     "details": "SOU +100",
      "overUnder": 3.5,
      "provider": "DraftKings"
     },
@@ -3869,7 +2690,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "QPR +135",
+     "details": "QPR +140",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -4984,7 +3805,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "NCO +150",
+     "details": "NCO +155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5203,7 +4024,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "DON +125",
+     "details": "DON +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -5641,7 +4462,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OXF +130",
+     "details": "OXF +155",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6079,7 +4900,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "HUD +110",
+     "details": "HUD +115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6298,7 +5119,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "BRA +125",
+     "details": "BRA +130",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6517,7 +5338,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LEI +120",
+     "details": "LEI +125",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -6955,7 +5776,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LEV +160",
+     "details": "LEV +165",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -7831,7 +6652,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "GIR -110",
+     "details": "GIR -115",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -8050,7 +6871,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "VLL -110",
+     "details": "VLL -120",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -8263,7 +7084,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "GRA +150",
+     "details": "GRA +160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -8482,7 +7303,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "CAG +165",
+     "details": "CAG +160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -8706,7 +7527,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "LAZ +100",
+     "details": "LAZ -110",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -10253,7 +9074,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "OLM +155",
+     "details": "OLM +145",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -10925,7 +9746,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TOU -195",
+     "details": "TOU -200",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },
@@ -12348,7 +11169,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "RSFC +150",
+     "details": "AVE +160",
      "overUnder": 2.5,
      "provider": "DraftKings"
     }
@@ -12579,7 +11400,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "TWE -550",
+     "details": "TWE -525",
      "overUnder": 3.5,
      "provider": "DraftKings"
     }
@@ -12798,7 +11619,7 @@
    "corners_final": null,
    "odds": [
     {
-     "details": "SCP -290",
+     "details": "SCP -310",
      "overUnder": 2.5,
      "provider": "DraftKings"
     },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:55:14.569060+03:00",
+ "generated_at": "2027-01-01T00:29:35.156383+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
@@ -221,18 +221,6 @@
    "cross": null
   },
   {
-   "id": "401900843",
-   "home": "Al Ittihad",
-   "away": "Al Taawoun",
-   "kickoff_ist": "31.12.2026 20:00",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 8.5,
-   "our_prob": 68,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900843",
-   "cross": null
-  },
-  {
    "id": "401879661",
    "home": "Middlesbrough",
    "away": "Preston North End",
@@ -374,18 +362,6 @@
    "our_prob": 67,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401949907",
-   "cross": null
-  },
-  {
-   "id": "401942535",
-   "home": "Querétaro",
-   "away": "Necaxa",
-   "kickoff_ist": "31.12.2026 18:00",
-   "league": "2026 Club Friendly",
-   "our_pick": 10.5,
-   "our_prob": 66,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942535",
    "cross": null
   },
   {
@@ -617,18 +593,6 @@
    "cross": null
   },
   {
-   "id": "401900842",
-   "home": "Al Kholood",
-   "away": "Al Hazem",
-   "kickoff_ist": "31.12.2026 18:10",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": 10.5,
-   "our_prob": 62,
-   "confidence": "Yüksek",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900842",
-   "cross": null
-  },
-  {
    "id": "401879659",
    "home": "Norwich City",
    "away": "Lincoln City",
@@ -770,18 +734,6 @@
    "our_prob": 60,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880014",
-   "cross": null
-  },
-  {
-   "id": "401900844",
-   "home": "Al Ettifaq",
-   "away": "Al Fayha",
-   "kickoff_ist": "31.12.2026 16:10",
-   "league": "Süper Lig (Suudi Arabistan)",
-   "our_pick": null,
-   "our_prob": null,
-   "confidence": "Düşük",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401900844",
    "cross": null
   },
   {
