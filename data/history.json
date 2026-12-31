@@ -1097,6 +1097,36 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401900842"
     }
    ]
+  },
+  {
+   "published_at": "2026-12-31T12:55:11.007042+03:00",
+   "note": "Analiz: 2 tahmin",
+   "picks": [
+    {
+     "id": "401942566",
+     "home": "Atlante",
+     "away": "Puebla",
+     "kickoff_ist": "31.12.2026 18:00",
+     "league": "2026 Club Friendly",
+     "pick": 9.5,
+     "pick_prob": 67,
+     "confidence": "Orta",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942566"
+    },
+    {
+     "id": "401942535",
+     "home": "Querétaro",
+     "away": "Necaxa",
+     "kickoff_ist": "31.12.2026 18:00",
+     "league": "2026 Club Friendly",
+     "pick": 10.5,
+     "pick_prob": 66,
+     "confidence": "Orta",
+     "expected_range": "12-13",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401942535"
+    }
+   ]
   }
  ],
  "results": [
@@ -2013,13 +2043,73 @@
    "won": false,
    "score": "2-1",
    "checked_at": "2026-12-30T12:53:05.360772+03:00"
+  },
+  {
+   "id": "401878291",
+   "home": "St Johnstone",
+   "away": "Heart of Midlothian",
+   "pick": 9.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "St Johnstone": 2,
+    "Heart of Midlothian": 7
+   },
+   "total": 9,
+   "won": false,
+   "score": "0-0",
+   "checked_at": "2026-12-31T12:55:12.253335+03:00"
+  },
+  {
+   "id": "401878293",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Kilmarnock": 4,
+    "Falkirk": 4
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2026-12-31T12:55:12.377402+03:00"
+  },
+  {
+   "id": "401878296",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "pick": 10.5,
+   "pick_prob": 62,
+   "final_corners": {
+    "Aberdeen": 7,
+    "Motherwell": 4
+   },
+   "total": 11,
+   "won": true,
+   "score": "1-1",
+   "checked_at": "2026-12-31T12:55:12.620276+03:00"
+  },
+  {
+   "id": "401879194",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "pick": 9.5,
+   "pick_prob": 66,
+   "final_corners": {
+    "Aston Villa": 9,
+    "Liverpool": 5
+   },
+   "total": 14,
+   "won": true,
+   "score": "2-5",
+   "checked_at": "2026-12-31T12:55:13.005622+03:00"
   }
  ],
  "stats": {
-  "total": 61,
-  "won": 28,
-  "lost": 33,
+  "total": 65,
+  "won": 30,
+  "lost": 35,
   "rate": 46,
-  "updated_at": "2026-12-31T00:36:48.958393+03:00"
+  "updated_at": "2026-12-31T12:55:13.474895+03:00"
  }
 }
