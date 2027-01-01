@@ -1169,6 +1169,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880023"
     }
    ]
+  },
+  {
+   "published_at": "2027-01-01T12:54:43.455165+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401880665",
+     "home": "York City",
+     "away": "Salford City",
+     "kickoff_ist": "01.01.2027 18:00",
+     "league": "2026-27 English League Two, Regular Season",
+     "pick": 9.5,
+     "pick_prob": 70,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880665"
+    }
+   ]
   }
  ],
  "results": [
@@ -2167,6 +2185,6 @@
   "won": 30,
   "lost": 36,
   "rate": 45,
-  "updated_at": "2027-01-01T00:29:32.742856+03:00"
+  "updated_at": "2027-01-01T12:54:45.548397+03:00"
  }
 }

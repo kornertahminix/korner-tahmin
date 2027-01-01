@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T00:29:31.866608+03:00",
+ "generated_at": "2027-01-01T12:54:43.447413+03:00",
  "today": "2027-01-01",
  "model": "Poisson(L5+L10 birleşik korner üretimi) — SADECE ÜST",
  "counts": {
-  "scanned": 138,
-  "today_scanned": 23,
-  "analyzed": 78,
-  "eligible": 78,
-  "confident": 45,
-  "skipped": 0,
-  "today_analyzed": 23,
-  "today_eligible": 23,
-  "today_confident": 13
+  "scanned": 160,
+  "today_scanned": 37,
+  "analyzed": 109,
+  "eligible": 107,
+  "confident": 57,
+  "skipped": 2,
+  "today_analyzed": 35,
+  "today_eligible": 35,
+  "today_confident": 20
  },
  "top3": [
   {
@@ -62,6 +62,53 @@
    "skip": null
   },
   {
+   "id": "401880665",
+   "home": "York City",
+   "away": "Salford City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.4,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 80,
+    "9.5": 70,
+    "10.5": 58,
+    "11.5": 46
+   },
+   "pick": 9.5,
+   "pick_prob": 70,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: York City 6.1 korner kazandı / 4.5 verdi; Salford City 4.8 kazandı / 7.1 verdi",
+    "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.2 → birleşik 11.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 5.0,
+     "for10": 6.1,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 7.8,
+     "for10": 4.8,
+     "agst10": 7.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880665",
+   "skip": null
+  },
+  {
    "id": "401879661",
    "home": "Middlesbrough",
    "away": "Preston North End",
@@ -106,53 +153,6 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401879661",
-   "skip": null
-  },
-  {
-   "id": "401880023",
-   "home": "Blackpool",
-   "away": "Doncaster Rovers",
-   "date_utc": "2027-01-01T15:00Z",
-   "kickoff_ist": "01.01.2027 18:00",
-   "is_today": true,
-   "league": "League One (İngiltere)",
-   "expected_total": 11.2,
-   "expected_range": "11-12",
-   "probs": {
-    "8.5": 79,
-    "9.5": 68,
-    "10.5": 57,
-    "11.5": 45
-   },
-   "pick": 9.5,
-   "pick_prob": 68,
-   "confidence": "Yüksek",
-   "reasons": [
-    "Son 10: Blackpool 4.0 korner kazandı / 7.5 verdi; Doncaster Rovers 4.0 kazandı / 6.7 verdi",
-    "Son 5 form ağırlığı: beklenen 11.4 vs sezon-10 ort 11.1 → birleşik 11.2",
-    "Veri derinliği: 10 maç (min takımda)"
-   ],
-   "min_data_matches": 10,
-   "form_tension": 0.3,
-   "rates": {
-    "home": {
-     "for5": 4.0,
-     "agst5": 8.0,
-     "for10": 4.0,
-     "agst10": 7.5,
-     "n10": 10,
-     "n5": 5
-    },
-    "away": {
-     "for5": 3.8,
-     "agst5": 7.0,
-     "for10": 4.0,
-     "agst10": 6.7,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401880023",
    "skip": null
   }
  ],
@@ -346,6 +346,53 @@
    "skip": null
   },
   {
+   "id": "401880668",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.4,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 71,
+    "9.5": 59,
+    "10.5": 47,
+    "11.5": 35
+   },
+   "pick": 8.5,
+   "pick_prob": 71,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Rochdale 3.0 korner kazandı / 8.1 verdi; Chesterfield 6.8 kazandı / 3.0 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.4 → birleşik 10.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 2.8,
+     "agst5": 6.0,
+     "for10": 3.0,
+     "agst10": 8.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 3.2,
+     "for10": 6.8,
+     "agst10": 3.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880668",
+   "skip": null
+  },
+  {
    "id": "401882750",
    "home": "Rayo Vallecano",
    "away": "Atlético Madrid",
@@ -484,6 +531,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946983",
+   "skip": null
+  },
+  {
+   "id": "401949771",
+   "home": "Tigre",
+   "away": "Vélez Sarsfield",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.4,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 71,
+    "9.5": 59,
+    "10.5": 47,
+    "11.5": 35
+   },
+   "pick": 8.5,
+   "pick_prob": 71,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Tigre 5.0 korner kazandı / 4.2 verdi; Vélez Sarsfield 5.1 kazandı / 5.7 verdi",
+    "Son 5 form ağırlığı: beklenen 11.0 vs sezon-10 ort 10.0 → birleşik 10.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 6.4,
+     "agst5": 4.4,
+     "for10": 5.0,
+     "agst10": 4.2,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 6.2,
+     "for10": 5.1,
+     "agst10": 5.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949771",
    "skip": null
   },
   {
@@ -672,6 +766,100 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401880024",
+   "skip": null
+  },
+  {
+   "id": "401880665",
+   "home": "York City",
+   "away": "Salford City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.4,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 80,
+    "9.5": 70,
+    "10.5": 58,
+    "11.5": 46
+   },
+   "pick": 9.5,
+   "pick_prob": 70,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: York City 6.1 korner kazandı / 4.5 verdi; Salford City 4.8 kazandı / 7.1 verdi",
+    "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.2 → birleşik 11.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 5.0,
+     "for10": 6.1,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 7.8,
+     "for10": 4.8,
+     "agst10": 7.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880665",
+   "skip": null
+  },
+  {
+   "id": "401949753",
+   "home": "Lanús",
+   "away": "San Lorenzo",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.3,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 70,
+    "9.5": 57,
+    "10.5": 45,
+    "11.5": 33
+   },
+   "pick": 8.5,
+   "pick_prob": 70,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Lanús 4.9 korner kazandı / 5.7 verdi; San Lorenzo 4.2 kazandı / 5.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.2 vs sezon-10 ort 10.3 → birleşik 10.3",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 6.4,
+     "for10": 4.9,
+     "agst10": 5.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 4.8,
+     "for10": 4.2,
+     "agst10": 5.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949753",
    "skip": null
   },
   {
@@ -1192,6 +1380,100 @@
    "skip": null
   },
   {
+   "id": "401880667",
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Swindon Town 4.4 korner kazandı / 5.9 verdi; Crawley Town 3.7 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.2 vs sezon-10 ort 10.1 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.2,
+     "agst5": 6.2,
+     "for10": 4.4,
+     "agst10": 5.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 6.2,
+     "for10": 3.7,
+     "agst10": 6.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880667",
+   "skip": null
+  },
+  {
+   "id": "401880666",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.2,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 68,
+    "10.5": 56,
+    "11.5": 44
+   },
+   "pick": 9.5,
+   "pick_prob": 68,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Walsall 5.7 korner kazandı / 5.3 verdi; Cheltenham Town 3.9 kazandı / 6.8 verdi",
+    "Son 5 form ağırlığı: beklenen 11.7 vs sezon-10 ort 10.8 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 7.2,
+     "agst5": 5.6,
+     "for10": 5.7,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 6.8,
+     "for10": 3.9,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880666",
+   "skip": null
+  },
+  {
    "id": "401876361",
    "home": "Toulouse",
    "away": "Angers",
@@ -1286,50 +1568,97 @@
    "skip": null
   },
   {
-   "id": "401942566",
-   "home": "Atlante",
-   "away": "Puebla",
-   "date_utc": "2026-12-31T15:00Z",
-   "kickoff_ist": "31.12.2026 18:00",
+   "id": "401949787",
+   "home": "Sarmiento (Junín)",
+   "away": "Atlético Tucumán",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
    "is_today": false,
-   "league": "2026 Club Friendly",
-   "expected_total": 11.1,
-   "expected_range": "11-12",
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
    "probs": {
-    "8.5": 78,
-    "9.5": 67,
-    "10.5": 56,
-    "11.5": 44
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
    },
-   "pick": 9.5,
-   "pick_prob": 67,
+   "pick": 8.5,
+   "pick_prob": 68,
    "confidence": "Orta",
    "reasons": [
-    "Son 10: Atlante 7.0 korner kazandı / 5.0 verdi; Puebla 3.3 kazandı / 7.6 verdi",
-    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 11.4 → birleşik 11.1",
-    "Veri derinliği: 7 maç (min takımda)"
+    "Son 10: Sarmiento (Junín) 3.0 korner kazandı / 6.9 verdi; Atlético Tucumán 4.3 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 9.9 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
    ],
-   "min_data_matches": 7,
-   "form_tension": 0.7,
+   "min_data_matches": 10,
+   "form_tension": 0.6,
    "rates": {
     "home": {
-     "for5": 6.4,
-     "agst5": 5.4,
-     "for10": 7.0,
-     "agst10": 5.0,
-     "n10": 9,
+     "for5": 3.8,
+     "agst5": 6.6,
+     "for10": 3.0,
+     "agst10": 6.9,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 2.8,
-     "agst5": 6.8,
-     "for10": 3.3,
-     "agst10": 7.6,
-     "n10": 7,
+     "for5": 4.6,
+     "agst5": 6.0,
+     "for10": 4.3,
+     "agst10": 5.6,
+     "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942566",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949787",
+   "skip": null
+  },
+  {
+   "id": "401949752",
+   "home": "Unión (Santa Fe)",
+   "away": "Belgrano (Córdoba)",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Unión (Santa Fe) 3.9 korner kazandı / 4.3 verdi; Belgrano (Córdoba) 6.0 kazandı / 5.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.7 vs sezon-10 ort 9.7 → birleşik 10.1",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 4.8,
+     "agst5": 3.6,
+     "for10": 3.9,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 6.4,
+     "for10": 6.0,
+     "agst10": 5.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949752",
    "skip": null
   },
   {
@@ -1427,6 +1756,53 @@
    "skip": null
   },
   {
+   "id": "401900840",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "date_utc": "2027-01-01T16:30Z",
+   "kickoff_ist": "01.01.2027 19:30",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 11.1,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 67,
+    "10.5": 55,
+    "11.5": 43
+   },
+   "pick": 9.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Al Nassr 7.9 korner kazandı / 4.4 verdi; Al Hilal 7.1 kazandı / 2.0 verdi",
+    "Son 5 form ağırlığı: beklenen 11.7 vs sezon-10 ort 10.7 → birleşik 11.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 9.8,
+     "agst5": 3.8,
+     "for10": 7.9,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 1.0,
+     "for10": 7.1,
+     "agst10": 2.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900840",
+   "skip": null
+  },
+  {
    "id": "401946982",
    "home": "Palmeiras",
    "away": "Fortaleza",
@@ -1471,6 +1847,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946982",
+   "skip": null
+  },
+  {
+   "id": "401949774",
+   "home": "Newell's Old Boys",
+   "away": "Barracas Central",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.0,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 67,
+    "9.5": 54,
+    "10.5": 42,
+    "11.5": 30
+   },
+   "pick": 8.5,
+   "pick_prob": 67,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Newell's Old Boys 4.8 korner kazandı / 4.1 verdi; Barracas Central 6.1 kazandı / 4.3 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 9.6 → birleşik 10.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.9,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 3.4,
+     "for10": 4.8,
+     "agst10": 4.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.8,
+     "agst5": 5.4,
+     "for10": 6.1,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949774",
    "skip": null
   },
   {
@@ -1803,6 +2226,53 @@
    "skip": null
   },
   {
+   "id": "401892107",
+   "home": "Wellington Phoenix",
+   "away": "Newcastle Jets",
+   "date_utc": "2027-01-02T04:00Z",
+   "kickoff_ist": "02.01.2027 07:00",
+   "is_today": false,
+   "league": "2026-27 Australian A-League Men, Regular Season",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 65,
+    "10.5": 53,
+    "11.5": 41
+   },
+   "pick": 9.5,
+   "pick_prob": 65,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Wellington Phoenix 3.8 korner kazandı / 5.4 verdi; Newcastle Jets 5.7 kazandı / 6.6 verdi",
+    "Son 5 form ağırlığı: beklenen 11.2 vs sezon-10 ort 10.8 → birleşik 10.9",
+    "Veri derinliği: 9 maç (min takımda)"
+   ],
+   "min_data_matches": 9,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 5.0,
+     "for10": 3.8,
+     "agst10": 5.4,
+     "n10": 9,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 7.6,
+     "for10": 5.7,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401892107",
+   "skip": null
+  },
+  {
    "id": "401880025",
    "home": "AFC Wimbledon",
    "away": "Peterborough United",
@@ -2038,6 +2508,53 @@
    "skip": null
   },
   {
+   "id": "401880674",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 64,
+    "10.5": 52,
+    "11.5": 40
+   },
+   "pick": 9.5,
+   "pick_prob": 64,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Crewe Alexandra 4.4 korner kazandı / 6.6 verdi; Oldham Athletic 4.9 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 10.7 → birleşik 10.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 6.8,
+     "for10": 4.4,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 5.4,
+     "for10": 4.9,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880674",
+   "skip": null
+  },
+  {
    "id": "401876656",
    "home": "Rodez Aveyron",
    "away": "Red Star FC 93",
@@ -2082,6 +2599,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401876656",
+   "skip": null
+  },
+  {
+   "id": "401896700",
+   "home": "Levadiakos",
+   "away": "OFI Crete",
+   "date_utc": "2027-01-09T15:00Z",
+   "kickoff_ist": "09.01.2027 18:00",
+   "is_today": false,
+   "league": "Super League (Yunanistan)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Levadiakos 5.3 korner kazandı / 5.0 verdi; OFI Crete 3.9 kazandı / 5.4 verdi",
+    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 9.8 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 6.0,
+     "agst5": 4.6,
+     "for10": 5.3,
+     "agst10": 5.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.0,
+     "agst5": 5.8,
+     "for10": 3.9,
+     "agst10": 5.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896700",
    "skip": null
   },
   {
@@ -2176,6 +2740,100 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946976",
+   "skip": null
+  },
+  {
+   "id": "401949766",
+   "home": "Argentinos Juniors",
+   "away": "Gimnasia (Mendoza)",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 9.8,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 39,
+    "11.5": 28
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Argentinos Juniors 5.9 korner kazandı / 4.4 verdi; Gimnasia (Mendoza) 3.5 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.9 vs sezon-10 ort 9.7 → birleşik 9.8",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 6.4,
+     "agst5": 4.2,
+     "for10": 5.9,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 2.8,
+     "agst5": 6.4,
+     "for10": 3.5,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949766",
+   "skip": null
+  },
+  {
+   "id": "401949750",
+   "home": "Deportivo Riestra",
+   "away": "Rosario Central",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 9.7,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 64,
+    "9.5": 51,
+    "10.5": 38,
+    "11.5": 27
+   },
+   "pick": 8.5,
+   "pick_prob": 64,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Deportivo Riestra 3.3 korner kazandı / 5.3 verdi; Rosario Central 6.3 kazandı / 4.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.7 vs sezon-10 ort 9.8 → birleşik 9.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 3.6,
+     "agst5": 6.2,
+     "for10": 3.3,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.4,
+     "agst5": 4.2,
+     "for10": 6.3,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949750",
    "skip": null
   },
   {
@@ -2367,6 +3025,53 @@
    "skip": null
   },
   {
+   "id": "401896800",
+   "home": "Kalamata",
+   "away": "Olympiacos",
+   "date_utc": "2027-01-09T17:30Z",
+   "kickoff_ist": "09.01.2027 20:30",
+   "is_today": false,
+   "league": "Super League (Yunanistan)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 63,
+    "9.5": 50,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 63,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Kalamata 3.0 korner kazandı / 4.9 verdi; Olympiacos 6.8 kazandı / 3.7 verdi",
+    "Son 5 form ağırlığı: beklenen 10.3 vs sezon-10 ort 9.2 → birleşik 9.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 5.0,
+     "for10": 3.0,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.8,
+     "agst5": 3.8,
+     "for10": 6.8,
+     "agst10": 3.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896800",
+   "skip": null
+  },
+  {
    "id": "401946981",
    "home": "São Paulo",
    "away": "Bahia",
@@ -2555,6 +3260,53 @@
    "skip": null
   },
   {
+   "id": "401880672",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.7,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 82,
+    "9.5": 73,
+    "10.5": 62,
+    "11.5": 50
+   },
+   "pick": 10.5,
+   "pick_prob": 62,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Grimsby Town 6.3 korner kazandı / 6.6 verdi; Tranmere Rovers 5.9 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 12.2 → birleşik 11.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.3,
+   "rates": {
+    "home": {
+     "for5": 6.2,
+     "agst5": 6.4,
+     "for10": 6.3,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.2,
+     "for10": 5.9,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880672",
+   "skip": null
+  },
+  {
    "id": "401946978",
    "home": "Grêmio",
    "away": "Red Bull Bragantino",
@@ -2599,6 +3351,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946978",
+   "skip": null
+  },
+  {
+   "id": "401949756",
+   "home": "Huracán",
+   "away": "Banfield",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 9.6,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 62,
+    "9.5": 49,
+    "10.5": 37,
+    "11.5": 26
+   },
+   "pick": 8.5,
+   "pick_prob": 62,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Huracán 5.0 korner kazandı / 4.6 verdi; Banfield 4.3 kazandı / 5.1 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.5 → birleşik 9.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 6.6,
+     "agst5": 3.8,
+     "for10": 5.0,
+     "agst10": 4.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.4,
+     "agst5": 4.8,
+     "for10": 4.3,
+     "agst10": 5.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949756",
    "skip": null
   },
   {
@@ -2790,6 +3589,100 @@
    "skip": null
   },
   {
+   "id": "401900845",
+   "home": "Abha",
+   "away": "Al Fateh",
+   "date_utc": "2027-01-01T12:50Z",
+   "kickoff_ist": "01.01.2027 15:50",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Abha 4.2 korner kazandı / 4.5 verdi; Al Fateh 5.3 kazandı / 7.3 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.7 → birleşik 10.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 5.0,
+     "for10": 4.2,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.4,
+     "agst5": 7.6,
+     "for10": 5.3,
+     "agst10": 7.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900845",
+   "skip": null
+  },
+  {
+   "id": "401880669",
+   "home": "Port Vale",
+   "away": "Fleetwood Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 61,
+    "9.5": 48,
+    "10.5": 36,
+    "11.5": 25
+   },
+   "pick": 8.5,
+   "pick_prob": 61,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Port Vale 5.5 korner kazandı / 3.9 verdi; Fleetwood Town 6.3 kazandı / 3.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.2 vs sezon-10 ort 9.8 → birleşik 9.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 3.0,
+     "for10": 5.5,
+     "agst10": 3.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.8,
+     "for10": 6.3,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880669",
+   "skip": null
+  },
+  {
    "id": "401946980",
    "home": "Novorizontino",
    "away": "Coritiba",
@@ -2881,6 +3774,147 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946975",
+   "skip": null
+  },
+  {
+   "id": "401949782",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Defensa y Justicia",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.6,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Central Córdoba (Santiago del Estero) 5.7 korner kazandı / 4.7 verdi; Defensa y Justicia 3.6 kazandı / 6.8 verdi",
+    "Son 5 form ağırlığı: beklenen 10.8 vs sezon-10 ort 10.4 → birleşik 10.6",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 6.4,
+     "for10": 5.7,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.0,
+     "agst5": 6.6,
+     "for10": 3.6,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949782",
+   "skip": null
+  },
+  {
+   "id": "401949773",
+   "home": "Estudiantes de La Plata",
+   "away": "Boca Juniors",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 61,
+    "9.5": 48,
+    "10.5": 35,
+    "11.5": 25
+   },
+   "pick": 8.5,
+   "pick_prob": 61,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Estudiantes de La Plata 5.2 korner kazandı / 4.3 verdi; Boca Juniors 6.5 kazandı / 3.1 verdi",
+    "Son 5 form ağırlığı: beklenen 9.4 vs sezon-10 ort 9.6 → birleşik 9.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.8,
+     "agst5": 3.0,
+     "for10": 5.2,
+     "agst10": 4.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.0,
+     "agst5": 3.0,
+     "for10": 6.5,
+     "agst10": 3.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949773",
+   "skip": null
+  },
+  {
+   "id": "401949768",
+   "home": "Independiente Rivadavia",
+   "away": "Platense",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 10.5,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 72,
+    "9.5": 61,
+    "10.5": 48,
+    "11.5": 36
+   },
+   "pick": 9.5,
+   "pick_prob": 61,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Independiente Rivadavia 3.7 korner kazandı / 6.5 verdi; Platense 6.9 kazandı / 4.0 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.6 → birleşik 10.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 6.8,
+     "for10": 3.7,
+     "agst10": 6.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 7.0,
+     "agst5": 4.0,
+     "for10": 6.9,
+     "agst10": 4.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949768",
    "skip": null
   },
   {
@@ -2978,53 +4012,6 @@
    "skip": null
   },
   {
-   "id": "401892109",
-   "home": "Auckland FC",
-   "away": "Adelaide United FC",
-   "date_utc": "2027-01-01T04:00Z",
-   "kickoff_ist": "01.01.2027 07:00",
-   "is_today": true,
-   "league": "2026-27 Australian A-League Men, Regular Season",
-   "expected_total": 10.5,
-   "expected_range": "10-11",
-   "probs": {
-    "8.5": 72,
-    "9.5": 60,
-    "10.5": 48,
-    "11.5": 36
-   },
-   "pick": 9.5,
-   "pick_prob": 60,
-   "confidence": "Orta",
-   "reasons": [
-    "Son 10: Auckland FC 4.3 korner kazandı / 5.2 verdi; Adelaide United FC 7.1 kazandı / 4.4 verdi",
-    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.5 → birleşik 10.5",
-    "Veri derinliği: 9 maç (min takımda)"
-   ],
-   "min_data_matches": 9,
-   "form_tension": 0.1,
-   "rates": {
-    "home": {
-     "for5": 4.0,
-     "agst5": 3.8,
-     "for10": 4.3,
-     "agst10": 5.2,
-     "n10": 9,
-     "n5": 5
-    },
-    "away": {
-     "for5": 7.8,
-     "agst5": 5.2,
-     "for10": 7.1,
-     "agst10": 4.4,
-     "n10": 10,
-     "n5": 5
-    }
-   },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401892109",
-   "skip": null
-  },
-  {
    "id": "401880014",
    "home": "Wycombe Wanderers",
    "away": "Leicester City",
@@ -3069,6 +4056,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401880014",
+   "skip": null
+  },
+  {
+   "id": "401949769",
+   "home": "River Plate",
+   "away": "Gimnasia La Plata",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 60,
+    "9.5": 47,
+    "10.5": 35,
+    "11.5": 24
+   },
+   "pick": 8.5,
+   "pick_prob": 60,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: River Plate 5.2 korner kazandı / 3.6 verdi; Gimnasia La Plata 4.4 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 9.0 vs sezon-10 ort 9.8 → birleşik 9.5",
+    "Veri derinliği: 8 maç (min takımda)"
+   ],
+   "min_data_matches": 8,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 2.0,
+     "for10": 5.2,
+     "agst10": 3.6,
+     "n10": 8,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.6,
+     "agst5": 6.8,
+     "for10": 4.4,
+     "agst10": 6.2,
+     "n10": 9,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949769",
    "skip": null
   },
   {
@@ -3163,6 +4197,194 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401879663",
+   "skip": null
+  },
+  {
+   "id": "401900838",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "date_utc": "2027-01-01T14:00Z",
+   "kickoff_ist": "01.01.2027 17:00",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 8.9,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 53,
+    "9.5": 40,
+    "10.5": 28,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Neom SC 4.8 korner kazandı / 3.0 verdi; Al Ahli 4.8 kazandı / 4.9 verdi",
+    "Son 5 form ağırlığı: beklenen 9.1 vs sezon-10 ort 8.8 → birleşik 8.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 3.2,
+     "for10": 4.8,
+     "agst10": 3.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.0,
+     "agst5": 5.8,
+     "for10": 4.8,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900838",
+   "skip": null
+  },
+  {
+   "id": "401880676",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Accrington Stanley 4.0 korner kazandı / 5.0 verdi; Shrewsbury Town 5.5 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.1 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 5.6,
+     "for10": 4.0,
+     "agst10": 5.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 2.8,
+     "for10": 5.5,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880676",
+   "skip": null
+  },
+  {
+   "id": "401880675",
+   "home": "Colchester United",
+   "away": "Rotherham United",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 8.9,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 40,
+    "10.5": 29,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Colchester United 3.2 korner kazandı / 6.9 verdi; Rotherham United 3.8 kazandı / 4.4 verdi",
+    "Son 5 form ağırlığı: beklenen 8.6 vs sezon-10 ort 9.2 → birleşik 8.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 5.8,
+     "for10": 3.2,
+     "agst10": 6.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 4.2,
+     "for10": 3.8,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880675",
+   "skip": null
+  },
+  {
+   "id": "401880671",
+   "home": "Newport County",
+   "away": "Barnet",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 24
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Newport County 5.0 korner kazandı / 3.3 verdi; Barnet 7.5 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 8.9 vs sezon-10 ort 9.7 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 6.2,
+     "agst5": 3.0,
+     "for10": 5.0,
+     "agst10": 3.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 3.8,
+     "for10": 7.5,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880671",
    "skip": null
   },
   {
@@ -3777,6 +4999,100 @@
    "skip": null
   },
   {
+   "id": "401896703",
+   "home": "AEK Athens",
+   "away": "Atromitos",
+   "date_utc": "2027-01-09T17:00Z",
+   "kickoff_ist": "09.01.2027 20:00",
+   "is_today": false,
+   "league": "Super League (Yunanistan)",
+   "expected_total": 9.0,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 41,
+    "10.5": 29,
+    "11.5": 20
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: AEK Athens 5.4 korner kazandı / 3.9 verdi; Atromitos 3.3 kazandı / 4.7 verdi",
+    "Son 5 form ağırlığı: beklenen 9.5 vs sezon-10 ort 8.7 → birleşik 9.0",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 6.2,
+     "agst5": 3.6,
+     "for10": 5.4,
+     "agst10": 3.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 5.4,
+     "for10": 3.3,
+     "agst10": 4.7,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896703",
+   "skip": null
+  },
+  {
+   "id": "401896799",
+   "home": "Iraklis",
+   "away": "Volos NFC",
+   "date_utc": "2027-01-09T18:00Z",
+   "kickoff_ist": "09.01.2027 21:00",
+   "is_today": false,
+   "league": "Super League (Yunanistan)",
+   "expected_total": 8.7,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 50,
+    "9.5": 37,
+    "10.5": 26,
+    "11.5": 17
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Iraklis 2.6 korner kazandı / 4.5 verdi; Volos NFC 3.4 kazandı / 6.0 verdi",
+    "Son 5 form ağırlığı: beklenen 9.3 vs sezon-10 ort 8.2 → birleşik 8.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.1,
+   "rates": {
+    "home": {
+     "for5": 2.6,
+     "agst5": 6.0,
+     "for10": 2.6,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.6,
+     "agst5": 5.4,
+     "for10": 3.4,
+     "agst10": 6.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896799",
+   "skip": null
+  },
+  {
    "id": "401946984",
    "home": "Fluminense",
    "away": "Mirassol",
@@ -3821,6 +5137,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401946984",
+   "skip": null
+  },
+  {
+   "id": "401949755",
+   "home": "Talleres (Córdoba)",
+   "away": "Instituto (Córdoba)",
+   "date_utc": "2027-01-24T20:00Z",
+   "kickoff_ist": "24.01.2027 23:00",
+   "is_today": false,
+   "league": "Liga Profesional (Arjantin)",
+   "expected_total": 8.2,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 44,
+    "9.5": 31,
+    "10.5": 21,
+    "11.5": 13
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Talleres (Córdoba) 4.7 korner kazandı / 4.8 verdi; Instituto (Córdoba) 4.1 kazandı / 3.3 verdi",
+    "Son 5 form ağırlığı: beklenen 7.9 vs sezon-10 ort 8.4 → birleşik 8.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.5,
+   "rates": {
+    "home": {
+     "for5": 4.0,
+     "agst5": 4.6,
+     "for10": 4.7,
+     "agst10": 4.8,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 3.4,
+     "for10": 4.1,
+     "agst10": 3.3,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949755",
    "skip": null
   },
   {
@@ -3920,6 +5283,53 @@
    "skip": null
   },
   {
+   "id": "401880668",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.4,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 71,
+    "9.5": 59,
+    "10.5": 47,
+    "11.5": 35
+   },
+   "pick": 8.5,
+   "pick_prob": 71,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Rochdale 3.0 korner kazandı / 8.1 verdi; Chesterfield 6.8 kazandı / 3.0 verdi",
+    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.4 → birleşik 10.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.0,
+   "rates": {
+    "home": {
+     "for5": 2.8,
+     "agst5": 6.0,
+     "for10": 3.0,
+     "agst10": 8.1,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 3.2,
+     "for10": 6.8,
+     "agst10": 3.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880668",
+   "skip": null
+  },
+  {
    "id": "401880024",
    "home": "Barnsley",
    "away": "Notts County",
@@ -3964,6 +5374,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401880024",
+   "skip": null
+  },
+  {
+   "id": "401880665",
+   "home": "York City",
+   "away": "Salford City",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.4,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 80,
+    "9.5": 70,
+    "10.5": 58,
+    "11.5": 46
+   },
+   "pick": 9.5,
+   "pick_prob": 70,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: York City 6.1 korner kazandı / 4.5 verdi; Salford City 4.8 kazandı / 7.1 verdi",
+    "Son 5 form ağırlığı: beklenen 11.5 vs sezon-10 ort 11.2 → birleşik 11.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.2,
+   "rates": {
+    "home": {
+     "for5": 5.4,
+     "agst5": 5.0,
+     "for10": 6.1,
+     "agst10": 4.5,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 7.8,
+     "for10": 4.8,
+     "agst10": 7.1,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880665",
    "skip": null
   },
   {
@@ -4155,6 +5612,100 @@
    "skip": null
   },
   {
+   "id": "401880667",
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.1,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 68,
+    "9.5": 56,
+    "10.5": 43,
+    "11.5": 32
+   },
+   "pick": 8.5,
+   "pick_prob": 68,
+   "confidence": "Orta",
+   "reasons": [
+    "Son 10: Swindon Town 4.4 korner kazandı / 5.9 verdi; Crawley Town 3.7 kazandı / 6.2 verdi",
+    "Son 5 form ağırlığı: beklenen 10.2 vs sezon-10 ort 10.1 → birleşik 10.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.1,
+   "rates": {
+    "home": {
+     "for5": 4.2,
+     "agst5": 6.2,
+     "for10": 4.4,
+     "agst10": 5.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 6.2,
+     "for10": 3.7,
+     "agst10": 6.2,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880667",
+   "skip": null
+  },
+  {
+   "id": "401880666",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.2,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 68,
+    "10.5": 56,
+    "11.5": 44
+   },
+   "pick": 9.5,
+   "pick_prob": 68,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Walsall 5.7 korner kazandı / 5.3 verdi; Cheltenham Town 3.9 kazandı / 6.8 verdi",
+    "Son 5 form ağırlığı: beklenen 11.7 vs sezon-10 ort 10.8 → birleşik 11.2",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 7.2,
+     "agst5": 5.6,
+     "for10": 5.7,
+     "agst10": 5.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 6.8,
+     "for10": 3.9,
+     "agst10": 6.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880666",
+   "skip": null
+  },
+  {
    "id": "401879660",
    "home": "Millwall",
    "away": "Wolverhampton Wanderers",
@@ -4246,6 +5797,53 @@
     }
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401879662",
+   "skip": null
+  },
+  {
+   "id": "401900840",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "date_utc": "2027-01-01T16:30Z",
+   "kickoff_ist": "01.01.2027 19:30",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 11.1,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 78,
+    "9.5": 67,
+    "10.5": 55,
+    "11.5": 43
+   },
+   "pick": 9.5,
+   "pick_prob": 67,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Al Nassr 7.9 korner kazandı / 4.4 verdi; Al Hilal 7.1 kazandı / 2.0 verdi",
+    "Son 5 form ağırlığı: beklenen 11.7 vs sezon-10 ort 10.7 → birleşik 11.1",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.0,
+   "rates": {
+    "home": {
+     "for5": 9.8,
+     "agst5": 3.8,
+     "for10": 7.9,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 8.8,
+     "agst5": 1.0,
+     "for10": 7.1,
+     "agst10": 2.0,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900840",
    "skip": null
   },
   {
@@ -4531,6 +6129,53 @@
    "skip": null
   },
   {
+   "id": "401880674",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 10.9,
+   "expected_range": "10-11",
+   "probs": {
+    "8.5": 76,
+    "9.5": 64,
+    "10.5": 52,
+    "11.5": 40
+   },
+   "pick": 9.5,
+   "pick_prob": 64,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Crewe Alexandra 4.4 korner kazandı / 6.6 verdi; Oldham Athletic 4.9 kazandı / 5.5 verdi",
+    "Son 5 form ağırlığı: beklenen 11.1 vs sezon-10 ort 10.7 → birleşik 10.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.4,
+   "rates": {
+    "home": {
+     "for5": 4.4,
+     "agst5": 6.8,
+     "for10": 4.4,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.6,
+     "agst5": 5.4,
+     "for10": 4.9,
+     "agst10": 5.5,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880674",
+   "skip": null
+  },
+  {
    "id": "401879665",
    "home": "Birmingham City",
    "away": "Portsmouth",
@@ -4672,6 +6317,53 @@
    "skip": null
   },
   {
+   "id": "401880672",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 11.7,
+   "expected_range": "11-12",
+   "probs": {
+    "8.5": 82,
+    "9.5": 73,
+    "10.5": 62,
+    "11.5": 50
+   },
+   "pick": 10.5,
+   "pick_prob": 62,
+   "confidence": "Yüksek",
+   "reasons": [
+    "Son 10: Grimsby Town 6.3 korner kazandı / 6.6 verdi; Tranmere Rovers 5.9 kazandı / 5.6 verdi",
+    "Son 5 form ağırlığı: beklenen 10.9 vs sezon-10 ort 12.2 → birleşik 11.7",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 1.3,
+   "rates": {
+    "home": {
+     "for5": 6.2,
+     "agst5": 6.4,
+     "for10": 6.3,
+     "agst10": 6.6,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.2,
+     "for10": 5.9,
+     "agst10": 5.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880672",
+   "skip": null
+  },
+  {
    "id": "401880562",
    "home": "Watford",
    "away": "Queens Park Rangers",
@@ -4766,50 +6458,97 @@
    "skip": null
   },
   {
-   "id": "401892109",
-   "home": "Auckland FC",
-   "away": "Adelaide United FC",
-   "date_utc": "2027-01-01T04:00Z",
-   "kickoff_ist": "01.01.2027 07:00",
+   "id": "401900845",
+   "home": "Abha",
+   "away": "Al Fateh",
+   "date_utc": "2027-01-01T12:50Z",
+   "kickoff_ist": "01.01.2027 15:50",
    "is_today": true,
-   "league": "2026-27 Australian A-League Men, Regular Season",
-   "expected_total": 10.5,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 10.6,
    "expected_range": "10-11",
    "probs": {
-    "8.5": 72,
-    "9.5": 60,
-    "10.5": 48,
-    "11.5": 36
+    "8.5": 73,
+    "9.5": 61,
+    "10.5": 49,
+    "11.5": 37
    },
    "pick": 9.5,
-   "pick_prob": 60,
+   "pick_prob": 61,
    "confidence": "Orta",
    "reasons": [
-    "Son 10: Auckland FC 4.3 korner kazandı / 5.2 verdi; Adelaide United FC 7.1 kazandı / 4.4 verdi",
-    "Son 5 form ağırlığı: beklenen 10.4 vs sezon-10 ort 10.5 → birleşik 10.5",
-    "Veri derinliği: 9 maç (min takımda)"
+    "Son 10: Abha 4.2 korner kazandı / 4.5 verdi; Al Fateh 5.3 kazandı / 7.3 verdi",
+    "Son 5 form ağırlığı: beklenen 10.5 vs sezon-10 ort 10.7 → birleşik 10.6",
+    "Veri derinliği: 10 maç (min takımda)"
    ],
-   "min_data_matches": 9,
-   "form_tension": 0.1,
+   "min_data_matches": 10,
+   "form_tension": 0.2,
    "rates": {
     "home": {
      "for5": 4.0,
-     "agst5": 3.8,
-     "for10": 4.3,
-     "agst10": 5.2,
-     "n10": 9,
+     "agst5": 5.0,
+     "for10": 4.2,
+     "agst10": 4.5,
+     "n10": 10,
      "n5": 5
     },
     "away": {
-     "for5": 7.8,
-     "agst5": 5.2,
-     "for10": 7.1,
-     "agst10": 4.4,
+     "for5": 4.4,
+     "agst5": 7.6,
+     "for10": 5.3,
+     "agst10": 7.3,
      "n10": 10,
      "n5": 5
     }
    },
-   "url": "https://www.espn.com/soccer/match/_/gameId/401892109",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900845",
+   "skip": null
+  },
+  {
+   "id": "401880669",
+   "home": "Port Vale",
+   "away": "Fleetwood Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.5,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 61,
+    "9.5": 48,
+    "10.5": 36,
+    "11.5": 25
+   },
+   "pick": 8.5,
+   "pick_prob": 61,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Port Vale 5.5 korner kazandı / 3.9 verdi; Fleetwood Town 6.3 kazandı / 3.8 verdi",
+    "Son 5 form ağırlığı: beklenen 9.2 vs sezon-10 ort 9.8 → birleşik 9.5",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 5.6,
+     "agst5": 3.0,
+     "for10": 5.5,
+     "agst10": 3.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 5.0,
+     "agst5": 4.8,
+     "for10": 6.3,
+     "agst10": 3.8,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880669",
    "skip": null
   },
   {
@@ -4952,9 +6691,206 @@
    },
    "url": "https://www.espn.com/soccer/match/_/gameId/401879663",
    "skip": null
+  },
+  {
+   "id": "401900838",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "date_utc": "2027-01-01T14:00Z",
+   "kickoff_ist": "01.01.2027 17:00",
+   "is_today": true,
+   "league": "Süper Lig (Suudi Arabistan)",
+   "expected_total": 8.9,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 53,
+    "9.5": 40,
+    "10.5": 28,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Neom SC 4.8 korner kazandı / 3.0 verdi; Al Ahli 4.8 kazandı / 4.9 verdi",
+    "Son 5 form ağırlığı: beklenen 9.1 vs sezon-10 ort 8.8 → birleşik 8.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.3,
+   "rates": {
+    "home": {
+     "for5": 3.2,
+     "agst5": 3.2,
+     "for10": 4.8,
+     "agst10": 3.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.0,
+     "agst5": 5.8,
+     "for10": 4.8,
+     "agst10": 4.9,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900838",
+   "skip": null
+  },
+  {
+   "id": "401880676",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 23
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Accrington Stanley 4.0 korner kazandı / 5.0 verdi; Shrewsbury Town 5.5 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 9.8 vs sezon-10 ort 9.1 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.7,
+   "rates": {
+    "home": {
+     "for5": 4.6,
+     "agst5": 5.6,
+     "for10": 4.0,
+     "agst10": 5.0,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 6.6,
+     "agst5": 2.8,
+     "for10": 5.5,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880676",
+   "skip": null
+  },
+  {
+   "id": "401880675",
+   "home": "Colchester United",
+   "away": "Rotherham United",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 8.9,
+   "expected_range": "8-9",
+   "probs": {
+    "8.5": 54,
+    "9.5": 40,
+    "10.5": 29,
+    "11.5": 19
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Colchester United 3.2 korner kazandı / 6.9 verdi; Rotherham United 3.8 kazandı / 4.4 verdi",
+    "Son 5 form ağırlığı: beklenen 8.6 vs sezon-10 ort 9.2 → birleşik 8.9",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.6,
+   "rates": {
+    "home": {
+     "for5": 3.4,
+     "agst5": 5.8,
+     "for10": 3.2,
+     "agst10": 6.9,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 3.8,
+     "agst5": 4.2,
+     "for10": 3.8,
+     "agst10": 4.4,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880675",
+   "skip": null
+  },
+  {
+   "id": "401880671",
+   "home": "Newport County",
+   "away": "Barnet",
+   "date_utc": "2027-01-01T15:00Z",
+   "kickoff_ist": "01.01.2027 18:00",
+   "is_today": true,
+   "league": "2026-27 English League Two, Regular Season",
+   "expected_total": 9.4,
+   "expected_range": "9-10",
+   "probs": {
+    "8.5": 59,
+    "9.5": 46,
+    "10.5": 34,
+    "11.5": 24
+   },
+   "pick": null,
+   "pick_prob": null,
+   "confidence": "Düşük",
+   "reasons": [
+    "Son 10: Newport County 5.0 korner kazandı / 3.3 verdi; Barnet 7.5 kazandı / 3.6 verdi",
+    "Son 5 form ağırlığı: beklenen 8.9 vs sezon-10 ort 9.7 → birleşik 9.4",
+    "Veri derinliği: 10 maç (min takımda)"
+   ],
+   "min_data_matches": 10,
+   "form_tension": 0.8,
+   "rates": {
+    "home": {
+     "for5": 6.2,
+     "agst5": 3.0,
+     "for10": 5.0,
+     "agst10": 3.3,
+     "n10": 10,
+     "n5": 5
+    },
+    "away": {
+     "for5": 4.8,
+     "agst5": 3.8,
+     "for10": 7.5,
+     "agst10": 3.6,
+     "n10": 10,
+     "n5": 5
+    }
+   },
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880671",
+   "skip": null
   }
  ],
- "skipped": [],
+ "skipped": [
+  {
+   "name": "Independiente at Deportivo Madryn",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  },
+  {
+   "name": "Godoy Cruz Antonio Tomba at Racing Club",
+   "reason": "Veri güvenilmez (korner kayıtları eksik/asgari)"
+  }
+ ],
  "limitations": [
   "Korner verileri ESPN açık API'sinden; bazı liglerde eksik kayıt olabilir (bu maçlar elendi).",
   "H2H (karşılıklı maç) korner geçmişi bu veri setinde YOK — modül hesaba katılmadı.",

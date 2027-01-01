@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:29:35.156383+03:00",
+ "generated_at": "2027-01-01T12:54:46.694716+03:00",
  "vectascore_count": 79,
  "matched": 0,
  "double_approved": 0,
@@ -41,6 +41,18 @@
    "cross": null
   },
   {
+   "id": "401880668",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 8.5,
+   "our_prob": 71,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880668",
+   "cross": null
+  },
+  {
    "id": "401882750",
    "home": "Rayo Vallecano",
    "away": "Atlético Madrid",
@@ -74,6 +86,18 @@
    "our_prob": 71,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946983",
+   "cross": null
+  },
+  {
+   "id": "401949771",
+   "home": "Tigre",
+   "away": "Vélez Sarsfield",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 71,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949771",
    "cross": null
   },
   {
@@ -122,6 +146,30 @@
    "our_prob": 70,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880024",
+   "cross": null
+  },
+  {
+   "id": "401880665",
+   "home": "York City",
+   "away": "Salford City",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 9.5,
+   "our_prob": 70,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880665",
+   "cross": null
+  },
+  {
+   "id": "401949753",
+   "home": "Lanús",
+   "away": "San Lorenzo",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 70,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949753",
    "cross": null
   },
   {
@@ -257,6 +305,30 @@
    "cross": null
   },
   {
+   "id": "401880667",
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880667",
+   "cross": null
+  },
+  {
+   "id": "401880666",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 9.5,
+   "our_prob": 68,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880666",
+   "cross": null
+  },
+  {
    "id": "401876361",
    "home": "Toulouse",
    "away": "Angers",
@@ -281,15 +353,27 @@
    "cross": null
   },
   {
-   "id": "401942566",
-   "home": "Atlante",
-   "away": "Puebla",
-   "kickoff_ist": "31.12.2026 18:00",
-   "league": "2026 Club Friendly",
-   "our_pick": 9.5,
-   "our_prob": 67,
+   "id": "401949787",
+   "home": "Sarmiento (Junín)",
+   "away": "Atlético Tucumán",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 68,
    "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401942566",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949787",
+   "cross": null
+  },
+  {
+   "id": "401949752",
+   "home": "Unión (Santa Fe)",
+   "away": "Belgrano (Córdoba)",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 68,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949752",
    "cross": null
   },
   {
@@ -317,6 +401,18 @@
    "cross": null
   },
   {
+   "id": "401900840",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "kickoff_ist": "01.01.2027 19:30",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 9.5,
+   "our_prob": 67,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900840",
+   "cross": null
+  },
+  {
    "id": "401946982",
    "home": "Palmeiras",
    "away": "Fortaleza",
@@ -326,6 +422,18 @@
    "our_prob": 67,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946982",
+   "cross": null
+  },
+  {
+   "id": "401949774",
+   "home": "Newell's Old Boys",
+   "away": "Barracas Central",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 67,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949774",
    "cross": null
   },
   {
@@ -413,6 +521,18 @@
    "cross": null
   },
   {
+   "id": "401892107",
+   "home": "Wellington Phoenix",
+   "away": "Newcastle Jets",
+   "kickoff_ist": "02.01.2027 07:00",
+   "league": "2026-27 Australian A-League Men, Regular Season",
+   "our_pick": 9.5,
+   "our_prob": 65,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401892107",
+   "cross": null
+  },
+  {
    "id": "401880025",
    "home": "AFC Wimbledon",
    "away": "Peterborough United",
@@ -473,6 +593,18 @@
    "cross": null
   },
   {
+   "id": "401880674",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 9.5,
+   "our_prob": 64,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880674",
+   "cross": null
+  },
+  {
    "id": "401876656",
    "home": "Rodez Aveyron",
    "away": "Red Star FC 93",
@@ -482,6 +614,18 @@
    "our_prob": 64,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401876656",
+   "cross": null
+  },
+  {
+   "id": "401896700",
+   "home": "Levadiakos",
+   "away": "OFI Crete",
+   "kickoff_ist": "09.01.2027 18:00",
+   "league": "Super League (Yunanistan)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896700",
    "cross": null
   },
   {
@@ -506,6 +650,30 @@
    "our_prob": 64,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946976",
+   "cross": null
+  },
+  {
+   "id": "401949766",
+   "home": "Argentinos Juniors",
+   "away": "Gimnasia (Mendoza)",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949766",
+   "cross": null
+  },
+  {
+   "id": "401949750",
+   "home": "Deportivo Riestra",
+   "away": "Rosario Central",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 64,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949750",
    "cross": null
   },
   {
@@ -557,6 +725,18 @@
    "cross": null
   },
   {
+   "id": "401896800",
+   "home": "Kalamata",
+   "away": "Olympiacos",
+   "kickoff_ist": "09.01.2027 20:30",
+   "league": "Super League (Yunanistan)",
+   "our_pick": 8.5,
+   "our_prob": 63,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896800",
+   "cross": null
+  },
+  {
    "id": "401946981",
    "home": "São Paulo",
    "away": "Bahia",
@@ -605,6 +785,18 @@
    "cross": null
   },
   {
+   "id": "401880672",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 10.5,
+   "our_prob": 62,
+   "confidence": "Yüksek",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880672",
+   "cross": null
+  },
+  {
    "id": "401946978",
    "home": "Grêmio",
    "away": "Red Bull Bragantino",
@@ -614,6 +806,18 @@
    "our_prob": 62,
    "confidence": "Yüksek",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946978",
+   "cross": null
+  },
+  {
+   "id": "401949756",
+   "home": "Huracán",
+   "away": "Banfield",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 62,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949756",
    "cross": null
   },
   {
@@ -665,6 +869,30 @@
    "cross": null
   },
   {
+   "id": "401900845",
+   "home": "Abha",
+   "away": "Al Fateh",
+   "kickoff_ist": "01.01.2027 15:50",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900845",
+   "cross": null
+  },
+  {
+   "id": "401880669",
+   "home": "Port Vale",
+   "away": "Fleetwood Town",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": 8.5,
+   "our_prob": 61,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880669",
+   "cross": null
+  },
+  {
    "id": "401946980",
    "home": "Novorizontino",
    "away": "Coritiba",
@@ -686,6 +914,42 @@
    "our_prob": 61,
    "confidence": "Orta",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946975",
+   "cross": null
+  },
+  {
+   "id": "401949782",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Defensa y Justicia",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949782",
+   "cross": null
+  },
+  {
+   "id": "401949773",
+   "home": "Estudiantes de La Plata",
+   "away": "Boca Juniors",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 61,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949773",
+   "cross": null
+  },
+  {
+   "id": "401949768",
+   "home": "Independiente Rivadavia",
+   "away": "Platense",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 9.5,
+   "our_prob": 61,
+   "confidence": "Orta",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949768",
    "cross": null
   },
   {
@@ -713,18 +977,6 @@
    "cross": null
   },
   {
-   "id": "401892109",
-   "home": "Auckland FC",
-   "away": "Adelaide United FC",
-   "kickoff_ist": "01.01.2027 07:00",
-   "league": "2026-27 Australian A-League Men, Regular Season",
-   "our_pick": 9.5,
-   "our_prob": 60,
-   "confidence": "Orta",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401892109",
-   "cross": null
-  },
-  {
    "id": "401880014",
    "home": "Wycombe Wanderers",
    "away": "Leicester City",
@@ -734,6 +986,18 @@
    "our_prob": 60,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401880014",
+   "cross": null
+  },
+  {
+   "id": "401949769",
+   "home": "River Plate",
+   "away": "Gimnasia La Plata",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": 8.5,
+   "our_prob": 60,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949769",
    "cross": null
   },
   {
@@ -758,6 +1022,54 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401879663",
+   "cross": null
+  },
+  {
+   "id": "401900838",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "kickoff_ist": "01.01.2027 17:00",
+   "league": "Süper Lig (Suudi Arabistan)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401900838",
+   "cross": null
+  },
+  {
+   "id": "401880676",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880676",
+   "cross": null
+  },
+  {
+   "id": "401880675",
+   "home": "Colchester United",
+   "away": "Rotherham United",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880675",
+   "cross": null
+  },
+  {
+   "id": "401880671",
+   "home": "Newport County",
+   "away": "Barnet",
+   "kickoff_ist": "01.01.2027 18:00",
+   "league": "2026-27 English League Two, Regular Season",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401880671",
    "cross": null
   },
   {
@@ -917,6 +1229,30 @@
    "cross": null
   },
   {
+   "id": "401896703",
+   "home": "AEK Athens",
+   "away": "Atromitos",
+   "kickoff_ist": "09.01.2027 20:00",
+   "league": "Super League (Yunanistan)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896703",
+   "cross": null
+  },
+  {
+   "id": "401896799",
+   "home": "Iraklis",
+   "away": "Volos NFC",
+   "kickoff_ist": "09.01.2027 21:00",
+   "league": "Super League (Yunanistan)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401896799",
+   "cross": null
+  },
+  {
    "id": "401946984",
    "home": "Fluminense",
    "away": "Mirassol",
@@ -926,6 +1262,18 @@
    "our_prob": null,
    "confidence": "Düşük",
    "url": "https://www.espn.com/soccer/match/_/gameId/401946984",
+   "cross": null
+  },
+  {
+   "id": "401949755",
+   "home": "Talleres (Córdoba)",
+   "away": "Instituto (Córdoba)",
+   "kickoff_ist": "24.01.2027 23:00",
+   "league": "Liga Profesional (Arjantin)",
+   "our_pick": null,
+   "our_prob": null,
+   "confidence": "Düşük",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401949755",
    "cross": null
   },
   {
