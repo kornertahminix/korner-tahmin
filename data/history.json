@@ -1187,6 +1187,48 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401880665"
     }
    ]
+  },
+  {
+   "published_at": "2027-01-02T00:31:48.253948+03:00",
+   "note": "Analiz: 3 tahmin",
+   "picks": [
+    {
+     "id": "401875076",
+     "home": "AS Roma",
+     "away": "Frosinone",
+     "kickoff_ist": "02.01.2027 20:00",
+     "league": "Serie A (İtalya)",
+     "pick": 9.5,
+     "pick_prob": 71,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875076"
+    },
+    {
+     "id": "401882754",
+     "home": "Espanyol",
+     "away": "Barcelona",
+     "kickoff_ist": "02.01.2027 23:00",
+     "league": "La Liga (İspanya)",
+     "pick": 9.5,
+     "pick_prob": 69,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882754"
+    },
+    {
+     "id": "401892107",
+     "home": "Wellington Phoenix",
+     "away": "Newcastle Jets",
+     "kickoff_ist": "02.01.2027 07:00",
+     "league": "2026-27 Australian A-League Men, Regular Season",
+     "pick": 9.5,
+     "pick_prob": 65,
+     "confidence": "Yüksek",
+     "expected_range": "10-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401892107"
+    }
+   ]
   }
  ],
  "results": [
@@ -2178,13 +2220,73 @@
    "won": false,
    "score": "1-3",
    "checked_at": "2027-01-01T00:29:32.459863+03:00"
+  },
+  {
+   "id": "401879658",
+   "home": "Southampton",
+   "away": "Cardiff City",
+   "pick": 10.5,
+   "pick_prob": 71,
+   "final_corners": {
+    "Southampton": 4,
+    "Cardiff City": 4
+   },
+   "total": 8,
+   "won": false,
+   "score": "2-1",
+   "checked_at": "2027-01-02T00:31:50.216511+03:00"
+  },
+  {
+   "id": "401879661",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Middlesbrough": 11,
+    "Preston North End": 0
+   },
+   "total": 11,
+   "won": true,
+   "score": "7-1",
+   "checked_at": "2027-01-02T00:31:50.623822+03:00"
+  },
+  {
+   "id": "401880023",
+   "home": "Blackpool",
+   "away": "Doncaster Rovers",
+   "pick": 9.5,
+   "pick_prob": 68,
+   "final_corners": {
+    "Blackpool": 10,
+    "Doncaster Rovers": 6
+   },
+   "total": 16,
+   "won": true,
+   "score": "2-2",
+   "checked_at": "2027-01-02T00:31:50.836317+03:00"
+  },
+  {
+   "id": "401880665",
+   "home": "York City",
+   "away": "Salford City",
+   "pick": 9.5,
+   "pick_prob": 70,
+   "final_corners": {
+    "York City": 9,
+    "Salford City": 6
+   },
+   "total": 15,
+   "won": true,
+   "score": "1-2",
+   "checked_at": "2027-01-02T00:31:50.993770+03:00"
   }
  ],
  "stats": {
-  "total": 66,
-  "won": 30,
-  "lost": 36,
-  "rate": 45,
-  "updated_at": "2027-01-01T12:54:45.548397+03:00"
+  "total": 70,
+  "won": 33,
+  "lost": 37,
+  "rate": 47,
+  "updated_at": "2027-01-02T00:31:51.618671+03:00"
  }
 }
