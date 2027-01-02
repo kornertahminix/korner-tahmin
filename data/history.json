@@ -1229,6 +1229,24 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401892107"
     }
    ]
+  },
+  {
+   "published_at": "2027-01-02T12:37:37.661974+03:00",
+   "note": "Analiz: 1 tahmin",
+   "picks": [
+    {
+     "id": "401880019",
+     "home": "Plymouth Argyle",
+     "away": "Luton Town",
+     "kickoff_ist": "02.01.2027 18:00",
+     "league": "League One (İngiltere)",
+     "pick": 9.5,
+     "pick_prob": 68,
+     "confidence": "Yüksek",
+     "expected_range": "11-12",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401880019"
+    }
+   ]
   }
  ],
  "results": [
@@ -2280,13 +2298,28 @@
    "won": true,
    "score": "1-2",
    "checked_at": "2027-01-02T00:31:50.993770+03:00"
+  },
+  {
+   "id": "401892107",
+   "home": "Wellington Phoenix",
+   "away": "Newcastle Jets",
+   "pick": 9.5,
+   "pick_prob": 65,
+   "final_corners": {
+    "Wellington Phoenix": 4,
+    "Newcastle Jets": 5
+   },
+   "total": 9,
+   "won": false,
+   "score": "2-3",
+   "checked_at": "2027-01-02T12:37:38.481461+03:00"
   }
  ],
  "stats": {
-  "total": 70,
+  "total": 71,
   "won": 33,
-  "lost": 37,
-  "rate": 47,
-  "updated_at": "2027-01-02T00:31:51.618671+03:00"
+  "lost": 38,
+  "rate": 46,
+  "updated_at": "2027-01-02T12:37:38.573723+03:00"
  }
 }
